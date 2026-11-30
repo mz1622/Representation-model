@@ -1,0 +1,21 @@
+profile_id,source_key,original_name,partition,reason
+profile:foodb:foodobs:0890b9a68a692b78,foodb,Brussel-Sprout,train,no observed value on any of the 187 prediction targets
+profile:foodb:foodobs:13bb487740c88b64,foodb,Pea,validation,no observed value on any of the 187 prediction targets
+profile:foodb:foodobs:14934bd84d6c8ada,foodb,Red wine,validation,no observed value on any of the 187 prediction targets
+profile:foodb:foodobs:1e28afae1475fa67,foodb,"Sesame seed, oil",test,no observed value on any of the 187 prediction targets
+profile:foodb:foodobs:414c676e1dc0348f,foodb,"Lime, pure juice",train,no observed value on any of the 187 prediction targets
+profile:foodb:foodobs:4ac92b1cd4d885e1,foodb,"Sesame seed [Black], oil",train,no observed value on any of the 187 prediction targets
+profile:foodb:foodobs:4b9ce023284f291b,foodb,"Grapefruit, raw",test,no observed value on any of the 187 prediction targets
+profile:foodb:foodobs:518075cf92ccdf37,foodb,"Chives, raw",validation,no observed value on any of the 187 prediction targets
+profile:foodb:foodobs:5c497e71ee0e8c9d,foodb,Bell Pepper,train,no observed value on any of the 187 prediction targets
+profile:foodb:foodobs:70884b944c90add0,foodb,"Tangerine, juice from concentrate",train,no observed value on any of the 187 prediction targets
+profile:foodb:foodobs:7f4ac1101136bd5b,foodb,"Curry, powder",test,no observed value on any of the 187 prediction targets
+profile:foodb:foodobs:800f5b4cae3b4786,foodb,"Grapefruit/Pummelo hybrid, pure juice",train,no observed value on any of the 187 prediction targets
+profile:foodb:foodobs:827fd39314ab2f11,foodb,Arabica coffee beverage [Filter],train,no observed value on any of the 187 prediction targets
+profile:foodb:foodobs:86b2de6f08a5f315,foodb,Bell Pepper,train,no observed value on any of the 187 prediction targets
+profile:foodb:foodobs:a8a6bb00ac8fc08e,foodb,"Lemon, juice from concentrate",train,no observed value on any of the 187 prediction targets
+profile:foodb:foodobs:a92e9f2d89222b2a,foodb,"Turmeric, dried",train,no observed value on any of the 187 prediction targets
+profile:foodb:foodobs:aab1ddc4499a9410,foodb,White wine,test,no observed value on any of the 187 prediction targets
+profile:foodb:foodobs:cc3a50c679134ff6,foodb,Onion,test,no observed value on any of the 187 prediction targets
+profile:foodb:foodobs:e1af63271731f439,foodb,Robusta coffee beverage [Filter],test,no observed value on any of the 187 prediction targets
+profile:foodb:foodobs:ef62b2aa592c751c,foodb,Pea,validation,no observed value on any of the 187 prediction targets

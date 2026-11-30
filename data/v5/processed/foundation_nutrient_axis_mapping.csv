@@ -1,0 +1,236 @@
+usda_nutrient_id,usda_nutrient_name,usda_unit,target_axis_id,target_axis_name,mapping_status,mapping_basis,best_value_votes,runner_up_value_votes
+1002,Nitrogen,g,,,unmapped,insufficient_exact_evidence,1,0
+1003,Protein,g,food_prediction_axis:b8ea6435e461b83d,"Protein, total",mapped,reviewed_usda_label_alias,126,1
+1004,Total lipid (fat),g,food_prediction_axis:fce942c5b52581fc,"Fat, total",mapped,reviewed_usda_label_alias,153,0
+1005,"Carbohydrate, by difference",g,,,unmapped,insufficient_exact_evidence,0,0
+1007,Ash,g,food_prediction_axis:3d958def4a1ffe9c,Ash,mapped,exact_canonical_label,147,1
+1008,Energy,kcal,,,unmapped,insufficient_exact_evidence,0,0
+1009,Starch,g,food_prediction_axis:5c2d3799d4770d60,Starch,mapped,exact_canonical_label,36,1
+1010,Sucrose,g,food_prediction_axis:15361b171f2344ee,Sucrose,mapped,exact_canonical_label,39,3
+1011,Glucose,g,food_prediction_axis:b24c4758d25df75f,Glucose,mapped,exact_canonical_label,51,3
+1012,Fructose,g,food_prediction_axis:2d6f41841f59805f,Fructose,mapped,exact_canonical_label,45,2
+1013,Lactose,g,food_prediction_axis:0788e3ad4faf88f1,Lactose,mapped,exact_canonical_label,16,5
+1014,Maltose,g,food_prediction_axis:bf60f43d8d8912be,Maltose,mapped,exact_canonical_label,10,1
+1024,Specific Gravity,sp gr,,,unmapped,insufficient_exact_evidence,0,0
+1032,Citric acid,mg,food_prediction_axis:066c64ff04f7f6c7,Citric acid,mapped,exact_canonical_label,3,0
+1039,Malic acid,mg,food_prediction_axis:76f019e0061f608f,Malic acid,mapped,exact_canonical_label,3,0
+1041,Oxalic acid,mg,food_prediction_axis:673c82da07e24644,Oxalic acid,mapped,exact_canonical_label,0,0
+1043,Pyruvic acid,mg,food_prediction_axis:c244995ccb1c8424,Pyruvic acid,mapped,exact_canonical_label,0,0
+1044,Quinic acid,mg,food_prediction_axis:b60e013709004619,Quinic acid,mapped,exact_canonical_label,0,0
+1050,"Carbohydrate, by summation",g,,,unmapped,insufficient_exact_evidence,1,1
+1051,Water,g,food_prediction_axis:71d46140cd00ea29,Water,mapped,exact_canonical_label,128,1
+1062,Energy,kJ,,,unmapped,insufficient_exact_evidence,0,0
+1063,"Sugars, Total",g,food_prediction_axis:4d0de1fea4017ee5,"Sugars, total",mapped,exact_canonical_label,60,5
+1071,Resistant starch,g,,,unmapped,insufficient_exact_evidence,0,0
+1075,Galactose,g,food_prediction_axis:063a78c2b9608800,Galactose,mapped,exact_canonical_label,16,1
+1076,Raffinose,g,,,unmapped,insufficient_exact_evidence,0,0
+1077,Stachyose,g,,,unmapped,insufficient_exact_evidence,0,0
+1079,"Fiber, total dietary",g,food_prediction_axis:28c1a4e36fc9a189,"Dietary fibre, total",mapped,reviewed_usda_label_alias,76,0
+1082,"Fiber, soluble",g,,,unmapped,insufficient_exact_evidence,1,0
+1084,"Fiber, insoluble",g,,,unmapped,insufficient_exact_evidence,1,0
+1085,Total fat (NLEA),g,food_prediction_axis:fce942c5b52581fc,"Fat, total",mapped,positive_value_recovery_from_frozen_mapping,57,1
+1087,"Calcium, Ca",mg,food_prediction_axis:29f5fc0ce43fccc9,Calcium,mapped,reviewed_usda_label_alias,134,2
+1089,"Iron, Fe",mg,food_prediction_axis:09dd23b950a231a2,Iron,mapped,reviewed_usda_label_alias,126,1
+1090,"Magnesium, Mg",mg,food_prediction_axis:c4ae5b45d70f51e1,Magnesium,mapped,reviewed_usda_label_alias,141,1
+1091,"Phosphorus, P",mg,food_prediction_axis:1f272374ba920938,Phosphorus,mapped,reviewed_usda_label_alias,136,2
+1092,"Potassium, K",mg,food_prediction_axis:ad2d5af0679197f7,Potassium,mapped,reviewed_usda_label_alias,130,1
+1093,"Sodium, Na",mg,food_prediction_axis:ca67907e4a92711a,Sodium,mapped,reviewed_usda_label_alias,111,2
+1094,"Sulfur, S",mg,food_prediction_axis:cc9d412141b00584,Sulfur,mapped,positive_value_recovery_from_frozen_mapping,17,0
+1095,"Zinc, Zn",mg,food_prediction_axis:08f7f6fe051692d9,Zinc,mapped,reviewed_usda_label_alias,151,1
+1097,"Cobalt, Co",µg,,,unmapped,insufficient_exact_evidence,0,0
+1098,"Copper, Cu",mg,food_prediction_axis:1ea7c245ec0584d6,Copper,mapped,reviewed_usda_label_alias,111,3
+1100,"Iodine, I",µg,,,unmapped,insufficient_exact_evidence,0,0
+1101,"Manganese, Mn",mg,food_prediction_axis:82874c45c6956912,Manganese,mapped,reviewed_usda_label_alias,121,2
+1102,"Molybdenum, Mo",µg,food_prediction_axis:a78ff9e88c90d443,Molybdenum,mapped,positive_value_recovery_from_frozen_mapping,31,0
+1103,"Selenium, Se",µg,food_prediction_axis:f41877b2ead0197e,"Selenium, Se",mapped,exact_canonical_label,80,1
+1105,Retinol,µg,food_prediction_axis:edc9e063ef476623,Retinol,mapped,exact_canonical_label,28,1
+1106,"Vitamin A, RAE",µg,food_prediction_axis:edc9e063ef476623,Retinol,mapped,positive_value_recovery_from_frozen_mapping,15,2
+1107,"Carotene, beta",µg,food_prediction_axis:eb7f7ed477ad55c4,"Carotene, beta",mapped,exact_canonical_label,33,2
+1108,"Carotene, alpha",µg,food_prediction_axis:0c039eccef2ef3e2,"Carotene, alpha",mapped,exact_canonical_label,10,1
+1109,Vitamin E (alpha-tocopherol),mg,,,unmapped,insufficient_exact_evidence,1,0
+1110,"Vitamin D (D2 + D3), International Units",IU,,,unmapped,insufficient_exact_evidence,0,0
+1111,Vitamin D2 (ergocalciferol),µg,food_prediction_axis:ef71076683f57c1f,Vitamin D2 (ergocalciferol),mapped,exact_canonical_label,5,3
+1112,Vitamin D3 (cholecalciferol),µg,food_prediction_axis:f36db5dc93bff154,Vitamin D (D2 + D3),mapped,positive_value_recovery_from_frozen_mapping,21,17
+1113,25-hydroxycholecalciferol,µg,,,unmapped,insufficient_exact_evidence,0,0
+1114,Vitamin D (D2 + D3),µg,food_prediction_axis:f36db5dc93bff154,Vitamin D (D2 + D3),mapped,exact_canonical_label,29,17
+1116,Phytoene,µg,food_prediction_axis:d2770e0dc3c404d6,Phytoene,mapped,exact_canonical_label,0,0
+1117,Phytofluene,µg,food_prediction_axis:5c6ee92f9d42440d,Phytofluene,mapped,exact_canonical_label,0,0
+1118,"Carotene, gamma",µg,,,unmapped,insufficient_exact_evidence,0,0
+1119,Zeaxanthin,µg,food_prediction_axis:fac1a7be5a3e30ce,Zeaxanthin,mapped,exact_canonical_label,5,1
+1120,"Cryptoxanthin, beta",µg,food_prediction_axis:ea0dd8064519e6a1,"Cryptoxanthin, beta",mapped,exact_canonical_label,18,0
+1121,Lutein,µg,food_prediction_axis:e8a04298e30402cc,Lutein,mapped,exact_canonical_label,7,2
+1122,Lycopene,µg,food_prediction_axis:c666ca2135388170,Lycopene,mapped,exact_canonical_label,8,1
+1123,Lutein + zeaxanthin,µg,food_prediction_axis:9da7d16045cdad48,Lutein + zeaxanthin,mapped,exact_canonical_label,26,1
+1125,"Tocopherol, beta",mg,food_prediction_axis:f30addaf29162fc5,"Tocopherol, beta",mapped,exact_canonical_label,22,1
+1126,"Tocopherol, gamma",mg,food_prediction_axis:aff9a648a70e03e7,"Tocopherol, gamma",mapped,exact_canonical_label,41,1
+1127,"Tocopherol, delta",mg,food_prediction_axis:86f7f2bc8c49b00d,"Tocopherol, delta",mapped,exact_canonical_label,23,1
+1128,"Tocotrienol, alpha",mg,food_prediction_axis:8853509fcf1e4ff2,"Tocotrienol, alpha",mapped,exact_canonical_label,17,1
+1129,"Tocotrienol, beta",mg,food_prediction_axis:9f68976b1119c8b5,"Tocotrienol, beta",mapped,exact_canonical_label,10,0
+1130,"Tocotrienol, gamma",mg,food_prediction_axis:7c4612482bc2ff2e,"Tocotrienol, gamma",mapped,exact_canonical_label,12,0
+1131,"Tocotrienol, delta",mg,food_prediction_axis:e4d7bb93d226515d,"Tocotrienol, delta",mapped,exact_canonical_label,6,1
+1137,"Boron, B",µg,,,unmapped,insufficient_exact_evidence,0,0
+1146,"Nickel, Ni",µg,,,unmapped,insufficient_exact_evidence,0,0
+1159,cis-beta-Carotene,µg,food_prediction_axis:eb7f7ed477ad55c4,"Carotene, beta",mapped,positive_value_recovery_from_frozen_mapping,7,2
+1160,cis-Lycopene,µg,,,unmapped,insufficient_exact_evidence,1,0
+1161,cis-Lutein/Zeaxanthin,µg,,,unmapped,insufficient_exact_evidence,0,0
+1162,"Vitamin C, total ascorbic acid",mg,,,unmapped,insufficient_exact_evidence,0,0
+1165,Thiamin,mg,food_prediction_axis:6cc39c623e0e6721,Thiamin (vitamin B1),mapped,reviewed_usda_label_alias,90,1
+1166,Riboflavin,mg,food_prediction_axis:1d88e131056c2eb9,Riboflavin (vitamin B2),mapped,reviewed_usda_label_alias,89,1
+1167,Niacin,mg,food_prediction_axis:846a448774946ff1,Niacin,mapped,exact_canonical_label,90,1
+1170,Pantothenic acid,mg,food_prediction_axis:37f412e42dc8c3a6,Pantothenic acid (vitamin B5),mapped,reviewed_usda_label_alias,52,1
+1175,Vitamin B-6,mg,food_prediction_axis:2e807a7169279c61,Vitamin B6 - Pyridoxin,mapped,reviewed_usda_label_alias,1,1
+1176,Biotin,µg,food_prediction_axis:1d9bfa273f4a62c3,Biotin,mapped,exact_canonical_label,23,0
+1177,"Folate, total",µg,food_prediction_axis:81b2530028cd7e54,"Folate, total",mapped,exact_canonical_label,58,2
+1178,Vitamin B-12,µg,food_prediction_axis:3c8b88dbaa8b3496,Cobalamin (vitamin B12),mapped,positive_value_recovery_from_frozen_mapping,41,0
+1180,"Choline, total",mg,food_prediction_axis:545fec292f0969ee,"Choline, total",mapped,exact_canonical_label,27,0
+1183,Vitamin K (Menaquinone-4),µg,,,unmapped,insufficient_exact_evidence,1,0
+1184,Vitamin K (Dihydrophylloquinone),µg,,,unmapped,insufficient_exact_evidence,0,0
+1185,Vitamin K (phylloquinone),µg,,,unmapped,insufficient_exact_evidence,1,0
+1188,5-methyl tetrahydrofolate (5-MTHF),µg,,,unmapped,insufficient_exact_evidence,0,0
+1191,10-Formyl folic acid (10HCOFA),µg,,,unmapped,insufficient_exact_evidence,0,0
+1192,5-Formyltetrahydrofolic acid (5-HCOH4,µg,,,unmapped,insufficient_exact_evidence,0,0
+1194,"Choline, free",mg,food_prediction_axis:271a89e9bde1294b,Choline,mapped,positive_value_recovery_from_frozen_mapping,27,0
+1195,"Choline, from phosphocholine",mg,food_prediction_axis:271a89e9bde1294b,Choline,mapped,positive_value_recovery_from_frozen_mapping,26,2
+1196,"Choline, from phosphotidyl choline",mg,food_prediction_axis:271a89e9bde1294b,Choline,mapped,positive_value_recovery_from_frozen_mapping,25,2
+1197,"Choline, from glycerophosphocholine",mg,food_prediction_axis:271a89e9bde1294b,Choline,mapped,positive_value_recovery_from_frozen_mapping,25,1
+1198,Betaine,mg,food_prediction_axis:923dca298916b0da,Betaine,mapped,exact_canonical_label,25,4
+1199,"Choline, from sphingomyelin",mg,food_prediction_axis:271a89e9bde1294b,Choline,mapped,positive_value_recovery_from_frozen_mapping,20,1
+1210,Tryptophan,g,food_prediction_axis:c8381e45536831ac,Tryptophan,mapped,exact_canonical_label,43,3
+1211,Threonine,g,food_prediction_axis:113880856b438774,Threonine,mapped,exact_canonical_label,39,2
+1212,Isoleucine,g,food_prediction_axis:9363c5c13ece51c7,Isoleucine,mapped,exact_canonical_label,45,3
+1213,Leucine,g,food_prediction_axis:47cbf82a41c0c776,Leucine,mapped,exact_canonical_label,33,2
+1214,Lysine,g,food_prediction_axis:9c5925c6ef552cc2,Lysine,mapped,exact_canonical_label,36,3
+1215,Methionine,g,food_prediction_axis:80c03895f2a3fade,Methionine,mapped,exact_canonical_label,46,3
+1216,Cystine,g,food_prediction_axis:7269712939f68096,Cystine,mapped,exact_canonical_label,17,3
+1217,Phenylalanine,g,food_prediction_axis:a746e173fd3c9ea1,Phenylalanine,mapped,exact_canonical_label,38,2
+1218,Tyrosine,g,food_prediction_axis:23a6afcade890ac4,Tyrosine,mapped,exact_canonical_label,34,4
+1219,Valine,g,food_prediction_axis:9be22121141e4a9f,Valine,mapped,exact_canonical_label,35,3
+1220,Arginine,g,food_prediction_axis:46cb80035c0639e8,Arginine,mapped,exact_canonical_label,33,3
+1221,Histidine,g,food_prediction_axis:ccfbfa3f2e13d229,Histidine,mapped,exact_canonical_label,44,4
+1222,Alanine,g,food_prediction_axis:747d6ce570bcf412,Alanine,mapped,exact_canonical_label,34,3
+1223,Aspartic acid,g,food_prediction_axis:7526bedc2a8b1705,Aspartic acid,mapped,exact_canonical_label,31,1
+1224,Glutamic acid,g,food_prediction_axis:2e9c1f556075f34c,Glutamic acid,mapped,exact_canonical_label,32,0
+1225,Glycine,g,food_prediction_axis:982bc8aed4d7c3b7,Glycine,mapped,exact_canonical_label,35,2
+1226,Proline,g,food_prediction_axis:624ff4f6b1d1abbd,Proline,mapped,exact_canonical_label,33,1
+1227,Serine,g,food_prediction_axis:28e420ed22e26046,Serine,mapped,exact_canonical_label,34,2
+1228,Hydroxyproline,g,food_prediction_axis:79fc2bf4c81b0f01,Hydroxyproline,mapped,exact_canonical_label,5,0
+1232,Cysteine,g,,,unmapped,insufficient_exact_evidence,1,1
+1253,Cholesterol,mg,food_prediction_axis:990ea6aa8d11425d,Cholesterol,mapped,exact_canonical_label,51,1
+1257,"Fatty acids, total trans",g,food_prediction_axis:8a3dbc9dd2e6dec0,"Fatty acids, total trans",mapped,exact_canonical_label,56,3
+1258,"Fatty acids, total saturated",g,food_prediction_axis:8dd333cf1cdcef18,"Fatty acids, total saturated",mapped,exact_canonical_label,66,1
+1259,SFA 4:0,g,food_prediction_axis:3a06ca8cdc883ea2,Butyric acid (4:0),mapped,reviewed_usda_label_alias,36,5
+1260,SFA 6:0,g,food_prediction_axis:ee472d23ce20e448,Hexanoic acid (6:0),mapped,reviewed_usda_label_alias,21,2
+1261,SFA 8:0,g,food_prediction_axis:a72178c2f3a7be20,Octanoic acid (8:0),mapped,reviewed_usda_label_alias,32,3
+1262,SFA 10:0,g,food_prediction_axis:4f89c134b30a17af,Decanoic acid (10:0),mapped,reviewed_usda_label_alias,47,4
+1263,SFA 12:0,g,food_prediction_axis:d5e6e78659b6cb24,Dodecanoic acid (12:0),mapped,reviewed_usda_label_alias,48,4
+1264,SFA 14:0,g,food_prediction_axis:957406ac706e6165,Tetradecanoic acid (14:0),mapped,reviewed_usda_label_alias,60,2
+1265,SFA 16:0,g,food_prediction_axis:539ab4dae51fb89a,Hexadecanoic acid (16:0),mapped,reviewed_usda_label_alias,64,0
+1266,SFA 18:0,g,food_prediction_axis:42675a7654fb76f0,Octadecanoic acid (18:0),mapped,reviewed_usda_label_alias,61,1
+1267,SFA 20:0,g,food_prediction_axis:cc302c9feb758608,Eicosanoic acid (20:0),mapped,reviewed_usda_label_alias,52,5
+1268,MUFA 18:1,g,food_prediction_axis:5c7a35fbdec2ae9b,Octadecenoic acid (18:1; cis/trans unspecified),mapped,reviewed_usda_label_alias,1,0
+1269,PUFA 18:2,g,food_prediction_axis:107a1e9968f781ce,Octadecadienoic acid (18:2; isomer unspecified),mapped,reviewed_usda_label_alias,2,0
+1270,PUFA 18:3,g,food_prediction_axis:2aafa2b6f6b9078a,Octadecatrienoic acid (18:3; isomer unspecified),mapped,reviewed_usda_label_alias,1,0
+1271,PUFA 20:4,g,food_prediction_axis:739713eb394e6e0f,Eicosatetraenoic acid (20:4; isomer unspecified),mapped,reviewed_usda_label_alias,4,1
+1272,PUFA 22:6 n-3 (DHA),g,food_prediction_axis:1db27586081c540e,Docosahexaenoic acid (DHA; 22:6n-3),mapped,positive_value_recovery_from_frozen_mapping,31,4
+1273,SFA 22:0,g,food_prediction_axis:271c058d348f3f11,Docosanoic acid (22:0),mapped,reviewed_usda_label_alias,46,4
+1274,MUFA 14:1,g,food_prediction_axis:5daf65b70c15f6b6,Tetradecenoic acid (14:1; isomer unspecified),mapped,reviewed_usda_label_alias,1,1
+1275,MUFA 16:1,g,food_prediction_axis:3f62a8c657ce6e91,Hexadecenoic acid (16:1; cis/trans unspecified),mapped,reviewed_usda_label_alias,0,0
+1276,PUFA 18:4,g,food_prediction_axis:feef1eb7f146b97e,Octadecatetraenoic acid (18:4; isomer unspecified),mapped,reviewed_usda_label_alias,2,1
+1277,MUFA 20:1,g,food_prediction_axis:da133fa551bb8bfe,Eicosenoic acid (20:1; isomer unspecified),mapped,reviewed_usda_label_alias,32,3
+1278,PUFA 20:5 n-3 (EPA),g,food_prediction_axis:4b83bb05c582885d,Eicosapentaenoic acid (EPA; 20:5n-3),mapped,positive_value_recovery_from_frozen_mapping,39,6
+1279,MUFA 22:1,g,,,unmapped,insufficient_exact_evidence,0,0
+1280,PUFA 22:5 n-3 (DPA),g,food_prediction_axis:c716446cf0c897e0,Docosapentaenoic acid (DPA; 22:5n-3),mapped,positive_value_recovery_from_frozen_mapping,40,4
+1281,TFA 14:1 t,g,,,unmapped,insufficient_exact_evidence,2,1
+1284,Ergosterol,mg,food_prediction_axis:b24f769dd27a126a,Ergosterol,mapped,exact_canonical_label,2,0
+1285,Stigmasterol,mg,food_prediction_axis:dfffa7cc92f46cf3,Stigmasterol,mapped,exact_canonical_label,4,0
+1286,Campesterol,mg,food_prediction_axis:6928d81895afb5c0,Campesterol,mapped,exact_canonical_label,5,0
+1287,Brassicasterol,mg,,,unmapped,insufficient_exact_evidence,0,0
+1288,Beta-sitosterol,mg,food_prediction_axis:d26eab04b38dcbfe,Beta-sitosterol,mapped,exact_canonical_label,5,0
+1289,Campestanol,mg,,,unmapped,insufficient_exact_evidence,0,0
+1292,"Fatty acids, total monounsaturated",g,food_prediction_axis:8be9deebed09d9d7,"Fatty acids, total monounsaturated",mapped,exact_canonical_label,63,1
+1293,"Fatty acids, total polyunsaturated",g,food_prediction_axis:d6c7f2f8d18bee0f,"Fatty acids, total polyunsaturated",mapped,exact_canonical_label,68,2
+1294,Beta-sitostanol,mg,,,unmapped,insufficient_exact_evidence,0,0
+1296,Delta-5-avenasterol,mg,,,unmapped,insufficient_exact_evidence,0,0
+1298,"Phytosterols, other",mg,food_prediction_axis:8f41408669782c92,Phytosterols,mapped,positive_value_recovery_from_frozen_mapping,4,0
+1299,SFA 15:0,g,food_prediction_axis:10d4e9a18324f72d,Pentadecanoic acid (15:0),mapped,reviewed_usda_label_alias,56,8
+1300,SFA 17:0,g,food_prediction_axis:4d9cef92b15e6b19,Heptadecanoic acid (17:0),mapped,reviewed_usda_label_alias,55,7
+1301,SFA 24:0,g,food_prediction_axis:34e39bf5ebce6e5e,Tetracosanoic acid (24:0),mapped,reviewed_usda_label_alias,42,6
+1303,TFA 16:1 t,g,food_prediction_axis:686a096e5332b794,trans-Hexadecenoic acid (16:1 trans),mapped,reviewed_usda_label_alias,3,2
+1304,TFA 18:1 t,g,food_prediction_axis:d718b7a1d8c919c5,trans-Octadecenoic acid (18:1 trans),mapped,reviewed_usda_label_alias,14,4
+1305,TFA 22:1 t,g,food_prediction_axis:606583762c53d05a,trans-Docosenoic acid (22:1 trans),mapped,reviewed_usda_label_alias,1,1
+1306,TFA 18:2 t not further defined,g,food_prediction_axis:8a3dbc9dd2e6dec0,"Fatty acids, total trans",mapped,positive_value_recovery_from_frozen_mapping,43,4
+1311,PUFA 18:2 CLAs,g,food_prediction_axis:a0ecc568c0361a2b,Conjugated linoleic acids (18:2 CLA isomers),mapped,reviewed_usda_label_alias,4,3
+1312,MUFA 24:1 c,g,food_prediction_axis:4ff7e282a5d1ee3f,cis-Tetracosenoic acid (24:1 cis),mapped,reviewed_usda_label_alias,3,2
+1313,"PUFA 20:2 n-6 c,c",g,,,unmapped,insufficient_exact_evidence,5,4
+1314,MUFA 16:1 c,g,,,unmapped,insufficient_exact_evidence,3,2
+1315,MUFA 18:1 c,g,,,unmapped,insufficient_exact_evidence,1,1
+1316,"PUFA 18:2 n-6 c,c",g,food_prediction_axis:9d61a733eb440d4c,Linoleic acid (18:2n-6),mapped,positive_value_recovery_from_frozen_mapping,59,2
+1317,MUFA 22:1 c,g,,,unmapped,insufficient_exact_evidence,2,2
+1321,"PUFA 18:3 n-6 c,c,c",g,,,unmapped,insufficient_exact_evidence,4,4
+1323,MUFA 17:1,g,food_prediction_axis:d0d94909081d2915,Heptadecenoic acid (17:1; isomer unspecified),mapped,reviewed_usda_label_alias,47,4
+1325,PUFA 20:3,g,,,unmapped,insufficient_exact_evidence,0,0
+1329,"Fatty acids, total trans-monoenoic",g,food_prediction_axis:6e0c334e105c32f3,"Fatty acids, total trans-monoenoic",mapped,exact_canonical_label,47,5
+1330,"Fatty acids, total trans-dienoic",g,food_prediction_axis:8a3dbc9dd2e6dec0,"Fatty acids, total trans",mapped,positive_value_recovery_from_frozen_mapping,43,4
+1331,"Fatty acids, total trans-polyenoic",g,food_prediction_axis:8c582ebe464b590b,"Fatty acids, total trans-polyenoic",mapped,exact_canonical_label,4,1
+1332,SFA 13:0,g,,,unmapped,insufficient_exact_evidence,0,0
+1333,MUFA 15:1,g,food_prediction_axis:25c3f66dbdca6e79,Pentadecenoic acid (15:1; isomer unspecified),mapped,reviewed_usda_label_alias,2,1
+1334,PUFA 22:2,g,food_prediction_axis:1db27586081c540e,Docosahexaenoic acid (DHA; 22:6n-3),mapped,positive_value_recovery_from_frozen_mapping,3,1
+1335,SFA 11:0,g,,,unmapped,insufficient_exact_evidence,1,0
+1340,Daidzein,mg,food_prediction_axis:c45e904a81c77333,Daidzein,mapped,exact_canonical_label,0,0
+1341,Genistein,mg,food_prediction_axis:2c10f4b7238515c9,Genistein,mapped,exact_canonical_label,0,0
+1404,"PUFA 18:3 n-3 c,c,c (ALA)",g,,,unmapped,insufficient_exact_evidence,3,2
+1405,PUFA 20:3 n-3,g,food_prediction_axis:463b62d411206ff8,Eicosatrienoic acid (20:3n-3),mapped,reviewed_usda_label_alias,5,3
+1406,PUFA 20:3 n-6,g,food_prediction_axis:62b1a9708a1167e2,Eicosatrienoic acid (20:3n-6),mapped,reviewed_usda_label_alias,4,3
+1407,PUFA 20:4 n-3,g,,,unmapped,insufficient_exact_evidence,0,0
+1408,PUFA 20:4 n-6,g,,,unmapped,insufficient_exact_evidence,0,0
+1409,PUFA 18:3i,g,,,unmapped,insufficient_exact_evidence,0,0
+1411,PUFA 22:4,g,food_prediction_axis:3d1c46b0914f4faf,Docosatetraenoic acid (22:4; isomer unspecified),mapped,reviewed_usda_label_alias,5,3
+1413,MUFA 18:1-11 c (18:1c n-7),g,,,unmapped,insufficient_exact_evidence,0,0
+1414,PUFA 20:3 n-9,g,,,unmapped,insufficient_exact_evidence,0,0
+2000,Total Sugars,g,,,unmapped,insufficient_exact_evidence,0,0
+2003,SFA 5:0,g,,,unmapped,insufficient_exact_evidence,0,0
+2004,SFA 7:0,g,,,unmapped,insufficient_exact_evidence,0,0
+2005,SFA 9:0,g,,,unmapped,insufficient_exact_evidence,0,0
+2006,SFA 21:0,g,,,unmapped,insufficient_exact_evidence,1,0
+2007,SFA 23:0,g,,,unmapped,insufficient_exact_evidence,0,0
+2008,MUFA 12:1,g,,,unmapped,insufficient_exact_evidence,2,1
+2009,MUFA 14:1 c,g,,,unmapped,insufficient_exact_evidence,3,3
+2010,MUFA 17:1 c,g,food_prediction_axis:d0d94909081d2915,Heptadecenoic acid (17:1; isomer unspecified),mapped,positive_value_recovery_from_frozen_mapping,46,3
+2012,MUFA 20:1 c,g,food_prediction_axis:da133fa551bb8bfe,Eicosenoic acid (20:1; isomer unspecified),mapped,positive_value_recovery_from_frozen_mapping,28,4
+2013,TFA 20:1 t,g,,,unmapped,insufficient_exact_evidence,0,0
+2014,MUFA 22:1 n-9,g,,,unmapped,insufficient_exact_evidence,2,1
+2015,MUFA 22:1 n-11,g,,,unmapped,insufficient_exact_evidence,1,0
+2016,PUFA 18:2 c,g,food_prediction_axis:d556b90c1a05a8b9,Isomeric linoleic acids (18:2),mapped,reviewed_usda_label_alias,17,4
+2017,TFA 18:2 t,g,food_prediction_axis:2ea19ac82f9d85de,trans-Linoleic acid (18:2; isomer unspecified),mapped,reviewed_usda_label_alias,1,0
+2018,PUFA 18:3 c,g,food_prediction_axis:724a5d409f355365,Isomeric linolenic acids (18:3),mapped,reviewed_usda_label_alias,3,2
+2019,TFA 18:3 t,g,food_prediction_axis:8c582ebe464b590b,"Fatty acids, total trans-polyenoic",mapped,positive_value_recovery_from_frozen_mapping,4,1
+2020,PUFA 20:3 c,g,food_prediction_axis:cc302c9feb758608,Eicosanoic acid (20:0),mapped,positive_value_recovery_from_frozen_mapping,3,1
+2021,PUFA 22:3,g,,,unmapped,insufficient_exact_evidence,1,1
+2022,PUFA 20:4c,g,food_prediction_axis:cc302c9feb758608,Eicosanoic acid (20:0),mapped,positive_value_recovery_from_frozen_mapping,4,1
+2023,PUFA 20:5c,g,food_prediction_axis:4b83bb05c582885d,Eicosapentaenoic acid (EPA; 20:5n-3),mapped,reviewed_usda_label_alias,34,6
+2024,PUFA 22:5 c,g,food_prediction_axis:c716446cf0c897e0,Docosapentaenoic acid (DPA; 22:5n-3),mapped,reviewed_usda_label_alias,35,4
+2025,PUFA 22:6 c,g,food_prediction_axis:1db27586081c540e,Docosahexaenoic acid (DHA; 22:6n-3),mapped,reviewed_usda_label_alias,26,4
+2026,PUFA 20:2 c,g,food_prediction_axis:1da2f739e39a7303,"cis,cis-Eicosadienoic acid (20:2n-6)",mapped,reviewed_usda_label_alias,5,5
+2028,trans-beta-Carotene,µg,food_prediction_axis:eb7f7ed477ad55c4,"Carotene, beta",mapped,positive_value_recovery_from_frozen_mapping,8,2
+2029,trans-Lycopene,µg,,,unmapped,insufficient_exact_evidence,1,0
+2032,"Cryptoxanthin, alpha",µg,,,unmapped,insufficient_exact_evidence,1,1
+2033,Total dietary fiber (AOAC 2011.25),g,,,unmapped,insufficient_exact_evidence,0,0
+2038,High Molecular Weight Dietary Fiber (HMWDF),g,,,unmapped,insufficient_exact_evidence,0,0
+2047,Energy (Atwater General Factors),kcal,,,unmapped,insufficient_exact_evidence,0,0
+2048,Energy (Atwater Specific Factors),kcal,,,unmapped,insufficient_exact_evidence,0,0
+2049,Daidzin,mg,food_prediction_axis:7119979e500fa161,Daidzin,mapped,exact_canonical_label,0,0
+2050,Genistin,mg,food_prediction_axis:ac665cb2249dc1a6,Genistin,mapped,exact_canonical_label,0,0
+2051,Glycitin,mg,food_prediction_axis:2acafbff40501abc,Glycitin,mapped,exact_canonical_label,0,0
+2052,Delta-7-Stigmastenol,mg,,,unmapped,insufficient_exact_evidence,0,0
+2053,Stigmastadiene,mg,,,unmapped,insufficient_exact_evidence,0,0
+2057,Ergothioneine,mg,,,unmapped,insufficient_exact_evidence,0,0
+2058,Beta-glucan,g,,,unmapped,insufficient_exact_evidence,0,0
+2059,Vitamin D4,µg,,,unmapped,insufficient_exact_evidence,0,0
+2060,Ergosta-7-enol,mg,,,unmapped,insufficient_exact_evidence,0,0
+2061,"Ergosta-7,22-dienol",mg,,,unmapped,insufficient_exact_evidence,0,0
+2062,"Ergosta-5,7-dienol",mg,,,unmapped,insufficient_exact_evidence,0,0
+2063,Verbascose,g,,,unmapped,insufficient_exact_evidence,0,0
+2065,Low Molecular Weight Dietary Fiber (LMWDF),g,,,unmapped,insufficient_exact_evidence,0,0
+2066,Vitamin A,mg,,,unmapped,insufficient_exact_evidence,0,0
+2068,Vitamin E,mg,,,unmapped,insufficient_exact_evidence,0,0
+2069,Glutathione,mg,food_prediction_axis:1d44c3dd27d64a62,Glutathione,mapped,exact_canonical_label,11,0

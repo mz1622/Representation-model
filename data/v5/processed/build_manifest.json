@@ -1,0 +1,264 @@
+{
+  "dataset_version": "global_foodnutrigpt_balanced_source_category_split_v5",
+  "parent_dataset": "global_foodnutrigpt_balanced_source_category_split_v4",
+  "split_fractions": {
+    "train": 0.8,
+    "validation": 0.1,
+    "test": 0.1
+  },
+  "split_seed": 20261115,
+  "official_foundation_release": "2026-10-29",
+  "official_foundation_foods": 424,
+  "foundation_json_sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+  "sr_legacy_zip_sha256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+  "profiles": 76923,
+  "sources": 25,
+  "loss_axes": 187,
+  "identity_policy": "Exact Unicode/case/whitespace-normalized name groups plus USDA NDB links; no fuzzy merge.",
+  "category_policy": "Within-source, exact source-category/code crosswalk into eight broad FoodEx2-aligned strata plus Unlabelled; no food-name or nutrient-value inference.",
+  "maximum_source_fraction_deviation": 0.019793205317577556,
+  "maximum_category_total_variation": 0.12952534191472248,
+  "median_category_total_variation": 0.004469442763628354,
+  "coverage_requirements": {
+    "train": {
+      "observed": 20,
+      "positive": 20
+    },
+    "validation": {
+      "observed": 1,
+      "positive": 1
+    },
+    "test": {
+      "observed": 5,
+      "positive": 5
+    }
+  },
+  "leakage_checks": {
+    "identity_group_overlap": 0,
+    "exact_name_group_overlap": 0,
+    "usda_ndb_overlap": 0
+  },
+  "parent_manifest_sha256": "97e250dd40cf002002619da1c2da0ca2c79eb9c345a46f9022aece8d9709d836",
+  "parent_split_sha256": "56964311269de0b0ff5cd3a91144006a132517b4ddc6976af08ea287554cc613",
+  "active_axes": 229,
+  "axis_coverage_policy": {
+    "train_min_observed_per_active_axis": 1,
+    "train_positive_axis_count_required": 229,
+    "axis_registry_policy": "Preserve the v4 vocabulary. Held-out positive support is required for prediction targets."
+  },
+  "repair_policy": "Remove profiles with no observed prediction target and retain the partition of every other profile",
+  "moved_identity_groups": [],
+  "moved_profiles_by_split": {},
+  "observed_axes_by_split": {
+    "train": 229,
+    "validation": 208,
+    "test": 224
+  },
+  "positive_axes_by_split": {
+    "train": 229,
+    "validation": 203,
+    "test": 223
+  },
+  "minimum_target_observed_by_split": {
+    "train": 26,
+    "validation": 1,
+    "test": 5
+  },
+  "minimum_target_positive_by_split": {
+    "train": 20,
+    "validation": 1,
+    "test": 5
+  },
+  "split_sha256": "0693e1202767c2faa884dda88b64d75f26e96e5bd627afe9254379040cda7f87",
+  "removed_axes": [
+    {
+      "target_axis_id": "food_prediction_axis:418909153f5fb1bd",
+      "canonical_name": "Agmatine",
+      "axis_index": 4,
+      "observed_profiles": 1,
+      "positive_profiles": 1
+    },
+    {
+      "target_axis_id": "food_prediction_axis:f9e1e996b2c04437",
+      "canonical_name": "Allicin",
+      "axis_index": 5,
+      "observed_profiles": 1,
+      "positive_profiles": 1
+    },
+    {
+      "target_axis_id": "food_prediction_axis:402c6339d8ec5561",
+      "canonical_name": "Alliin",
+      "axis_index": 6,
+      "observed_profiles": 1,
+      "positive_profiles": 1
+    },
+    {
+      "target_axis_id": "food_prediction_axis:eec6266950e10bdb",
+      "canonical_name": "Baicalein",
+      "axis_index": 8,
+      "observed_profiles": 1,
+      "positive_profiles": 1
+    },
+    {
+      "target_axis_id": "food_prediction_axis:e2471171be18d22b",
+      "canonical_name": "Chrysin",
+      "axis_index": 17,
+      "observed_profiles": 1,
+      "positive_profiles": 0
+    },
+    {
+      "target_axis_id": "food_prediction_axis:3305212746d7cee7",
+      "canonical_name": "Formic acid",
+      "axis_index": 29,
+      "observed_profiles": 2,
+      "positive_profiles": 1
+    },
+    {
+      "target_axis_id": "food_prediction_axis:28e929c0797b9e09",
+      "canonical_name": "Galangin",
+      "axis_index": 32,
+      "observed_profiles": 13,
+      "positive_profiles": 1
+    },
+    {
+      "target_axis_id": "food_prediction_axis:1592c238b67211d7",
+      "canonical_name": "Glucobrassicin",
+      "axis_index": 38,
+      "observed_profiles": 1,
+      "positive_profiles": 1
+    },
+    {
+      "target_axis_id": "food_prediction_axis:138c68586edd30f6",
+      "canonical_name": "Glucoiberin",
+      "axis_index": 39,
+      "observed_profiles": 1,
+      "positive_profiles": 1
+    },
+    {
+      "target_axis_id": "food_prediction_axis:79e1b0efd2ded5a6",
+      "canonical_name": "Glucoibervirin",
+      "axis_index": 40,
+      "observed_profiles": 1,
+      "positive_profiles": 1
+    },
+    {
+      "target_axis_id": "food_prediction_axis:ab3b3cd1dfccad2c",
+      "canonical_name": "Gluconapin",
+      "axis_index": 41,
+      "observed_profiles": 1,
+      "positive_profiles": 1
+    },
+    {
+      "target_axis_id": "food_prediction_axis:3654dcb8f4d8663d",
+      "canonical_name": "Morin",
+      "axis_index": 59,
+      "observed_profiles": 6,
+      "positive_profiles": 1
+    },
+    {
+      "target_axis_id": "food_prediction_axis:5baab2779c9a8663",
+      "canonical_name": "Phenyllactic acid",
+      "axis_index": 68,
+      "observed_profiles": 1,
+      "positive_profiles": 1
+    },
+    {
+      "target_axis_id": "food_prediction_axis:ff286813cd79106d",
+      "canonical_name": "Piperine",
+      "axis_index": 72,
+      "observed_profiles": 1,
+      "positive_profiles": 1
+    },
+    {
+      "target_axis_id": "food_prediction_axis:1a18502e89eb7975",
+      "canonical_name": "Progoitrin",
+      "axis_index": 73,
+      "observed_profiles": 1,
+      "positive_profiles": 1
+    },
+    {
+      "target_axis_id": "food_prediction_axis:0cf46ee38d7f8ff3",
+      "canonical_name": "Pterostilbene",
+      "axis_index": 75,
+      "observed_profiles": 2,
+      "positive_profiles": 0
+    },
+    {
+      "target_axis_id": "food_prediction_axis:064679cc63705333",
+      "canonical_name": "Rhamnetin",
+      "axis_index": 80,
+      "observed_profiles": 11,
+      "positive_profiles": 0
+    },
+    {
+      "target_axis_id": "food_prediction_axis:578954afd39b9ebb",
+      "canonical_name": "Sinigrin",
+      "axis_index": 85,
+      "observed_profiles": 1,
+      "positive_profiles": 1
+    },
+    {
+      "target_axis_id": "food_prediction_axis:9d318243ac0e7ab3",
+      "canonical_name": "Uric acid",
+      "axis_index": 96,
+      "observed_profiles": 1,
+      "positive_profiles": 1
+    },
+    {
+      "target_axis_id": "food_prediction_axis:5756b2804557872e",
+      "canonical_name": "[6]-Gingerol",
+      "axis_index": 100,
+      "observed_profiles": 11,
+      "positive_profiles": 1
+    },
+    {
+      "target_axis_id": "food_prediction_axis:3588539a05f0512a",
+      "canonical_name": "[6]-Shogaol",
+      "axis_index": 101,
+      "observed_profiles": 1,
+      "positive_profiles": 1
+    },
+    {
+      "target_axis_id": "food_prediction_axis:a254e90181db792a",
+      "canonical_name": "Xylitol",
+      "axis_index": 239,
+      "observed_profiles": 4,
+      "positive_profiles": 1
+    }
+  ],
+  "profiles_without_retained_observations_by_split": {
+    "train": 0,
+    "validation": 0,
+    "test": 0
+  },
+  "profile_counts_by_split": {
+    "train": 62040,
+    "validation": 7431,
+    "test": 7452
+  },
+  "deleted_profiles_by_split": {
+    "train": 10,
+    "validation": 4,
+    "test": 6
+  },
+  "removed_profiles_sha256": "12adc39546d511487c72b9a148a3b4b3039bb6a1028f3b9cce3c8f92cc40080a",
+  "profiles_without_observed_target_by_split": {
+    "train": 0,
+    "validation": 0,
+    "test": 0
+  },
+  "context_axes_losing_positive_coverage": {
+    "train": [],
+    "validation": [
+      "Erythritol"
+    ],
+    "test": [
+      "3,4-Dicaffeoylquinic acid",
+      "Curcumin",
+      "Pyruvic acid",
+      "Sesamin",
+      "Sesamolin",
+      "Erythritol"
+    ]
+  }
+}

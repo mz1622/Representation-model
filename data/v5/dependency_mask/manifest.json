@@ -1,0 +1,27 @@
+{
+  "status": "complete",
+  "version": "infoods_explicit_dependency_mask_v1",
+  "created_utc": "2026-11-17T23:06:17.496753+00:00",
+  "data_manifest_sha256": "f2e492a7fc06256ce1aba2e9bb653019ecc7e29930138d650fb3080c94a4aece",
+  "authority": "FAO/INFOODS component identifiers (tagnames), version 4.0: https://www.fao.org/infoods/infoods/standards-guidelines/food-component-identifiers-tagnames/en/",
+  "accepted_directed_edges": 37,
+  "registered_axes": 44,
+  "supervised_targets": 187,
+  "singleton_targets": 144,
+  "non_singleton_targets": 43,
+  "minimum_mask_size": 1,
+  "maximum_mask_size": 15,
+  "mean_mask_size": 1.46524064171123,
+  "legacy_mean_family_size": 27.240641711229948,
+  "sibling_visibility_checks": 234,
+  "rejected_candidate_groups": 9,
+  "category_used_as_model_input": false,
+  "legacy_mask_family_used_for_masking": false,
+  "policy_rule": "target + all directed ancestors + all directed descendants; siblings remain visible; unregistered axes are singleton",
+  "training_results_used_to_define_edges": false,
+  "artifact_sha256": {
+    "accepted_edges.csv": "29a1d05bc028313523ad34b059cf73cdbe3c1e586ec9b602ecb363a1ca43f708",
+    "target_mask_policy.csv": "8dac615a93620448adb7f5f09e487c846a911f5a123e5febfc66bd6b4a49898b",
+    "rejected_candidates.csv": "0fc7fabb233b21a846ca6174c26e3ccc5ff2aa079c1d8485ed6d9fe11d9461e7"
+  }
+}

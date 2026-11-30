@@ -8,6 +8,7 @@ __pycache__/
 # Source data, derived matrices, cached embeddings, checkpoints, and reports
 data/*
 !data/README.md
+!data/v5/
 output/
 outputs/
 reports/

@@ -1,0 +1,188 @@
+target_axis,target_name,mask_size,mask_axes,mask_names,singleton
+2,Acetic acid,1,2,Acetic acid,True
+4,Apigenin,1,4,Apigenin,True
+5,Benzoic acid,1,5,Benzoic acid,True
+7,Cadaverine,1,7,Cadaverine,True
+8,Caffeic acid,1,8,Caffeic acid,True
+9,Caffeine,1,9,Caffeine,True
+11,Catechin,1,11,Catechin,True
+12,Choline,1,12,Choline,True
+13,Citric acid,1,13,Citric acid,True
+16,Cyanidin,1,16,Cyanidin,True
+17,Daidzein,1,17,Daidzein,True
+19,Delphinidin,1,19,Delphinidin,True
+20,Ellagic acid,1,20,Ellagic acid,True
+21,Epigallocatechin,1,21,Epigallocatechin,True
+23,Ferulic acid,1,23,Ferulic acid,True
+26,Gallic acid,1,26,Gallic acid,True
+28,Genistein,1,28,Genistein,True
+32,Glycitein,1,32,Glycitein,True
+36,Histamine,1,36,Histamine,True
+39,Isorhamnetin,1,39,Isorhamnetin,True
+40,Kaempferol,1,40,Kaempferol,True
+41,Lactic acid,1,41,Lactic acid,True
+42,Lariciresinol,1,42,Lariciresinol,True
+43,Lutein,2,43;159,Lutein; Lutein + zeaxanthin,False
+44,Luteolin,1,44,Luteolin,True
+45,Malic acid,1,45,Malic acid,True
+47,Matairesinol,1,47,Matairesinol,True
+48,Myricetin,1,48,Myricetin,True
+49,Naringenin,1,49,Naringenin,True
+52,Oxalic acid,1,52,Oxalic acid,True
+53,Pelargonidin,1,53,Pelargonidin,True
+54,Peonidin,1,54,Peonidin,True
+58,Pinoresinol,1,58,Pinoresinol,True
+60,Putrescine,1,60,Putrescine,True
+62,Quercetin,1,62,Quercetin,True
+64,Rosmarinic acid,1,64,Rosmarinic acid,True
+65,Secoisolariciresinol,1,65,Secoisolariciresinol,True
+69,Spermine,1,69,Spermine,True
+71,Syringic acid,1,71,Syringic acid,True
+72,Tartaric acid,1,72,Tartaric acid,True
+73,Taurine,1,73,Taurine,True
+74,Theobromine,1,74,Theobromine,True
+77,Tyramine,1,77,Tyramine,True
+78,Vanillic acid,1,78,Vanillic acid,True
+81,p-Coumaric acid,1,81,p-Coumaric acid,True
+82,Alanine,1,82,Alanine,True
+83,Arachidonic acid (20:4n-6),1,83,Arachidonic acid (20:4n-6),True
+84,Arginine,1,84,Arginine,True
+85,Ascorbic acid (vitamin C),1,85,Ascorbic acid (vitamin C),True
+86,Ash,1,86,Ash,True
+87,Aspartic acid,1,87,Aspartic acid,True
+88,Available carbohydrate,1,88,Available carbohydrate,True
+89,Beta-sitosterol,2,89;182,Beta-sitosterol; Phytosterols,False
+90,Betaine,1,90,Betaine,True
+91,Biotin,1,91,Biotin,True
+92,Butyric acid (4:0),2,92;129,"Butyric acid (4:0); Fatty acids, total saturated",False
+93,Calcium,1,93,Calcium,True
+94,Campesterol,2,94;182,Campesterol; Phytosterols,False
+95,"Carotene, alpha",1,95,"Carotene, alpha",True
+96,"Carotene, beta",1,96,"Carotene, beta",True
+97,Cellulose,3,97;109;150,"Cellulose; Dietary fibre, total; Insoluble dietary fibers",False
+98,Chloride,1,98,Chloride,True
+99,Cholecalciferol (vitamin D3),2,99;215,Cholecalciferol (vitamin D3); Vitamin D (D2 + D3),False
+100,Cholesterol,1,100,Cholesterol,True
+101,"Choline, total",1,101,"Choline, total",True
+102,Chromium,1,102,Chromium,True
+103,Cobalamin (vitamin B12),1,103,Cobalamin (vitamin B12),True
+104,Conjugated linoleic acids (18:2 CLA isomers),1,104,Conjugated linoleic acids (18:2 CLA isomers),True
+105,Copper,1,105,Copper,True
+106,"Cryptoxanthin, beta",1,106,"Cryptoxanthin, beta",True
+107,Cystine,1,107,Cystine,True
+108,Decanoic acid (10:0),2,108;129,"Decanoic acid (10:0); Fatty acids, total saturated",False
+109,"Dietary fibre, total",4,97;109;150;157,"Cellulose; Dietary fibre, total; Insoluble dietary fibers; Lignin",False
+110,Docosahexaenoic acid (DHA; 22:6n-3),1,110,Docosahexaenoic acid (DHA; 22:6n-3),True
+111,Docosanoic acid (22:0),2,111;129,"Docosanoic acid (22:0); Fatty acids, total saturated",False
+112,Docosapentaenoic acid (DPA; 22:5n-3),1,112,Docosapentaenoic acid (DPA; 22:5n-3),True
+113,Docosatetraenoic acid (22:4; isomer unspecified),1,113,Docosatetraenoic acid (22:4; isomer unspecified),True
+114,Docosenoic acid (22:1; cis/trans unspecified),1,114,Docosenoic acid (22:1; cis/trans unspecified),True
+115,Dodecanoic acid (12:0),2,115;129,"Dodecanoic acid (12:0); Fatty acids, total saturated",False
+116,Eicosanoic acid (20:0),2,116;129,"Eicosanoic acid (20:0); Fatty acids, total saturated",False
+117,Eicosapentaenoic acid (EPA; 20:5n-3),1,117,Eicosapentaenoic acid (EPA; 20:5n-3),True
+118,Eicosatetraenoic acid (20:4; isomer unspecified),1,118,Eicosatetraenoic acid (20:4; isomer unspecified),True
+119,Eicosatrienoic acid (20:3; isomer unspecified),1,119,Eicosatrienoic acid (20:3; isomer unspecified),True
+120,Eicosatrienoic acid (20:3n-3),1,120,Eicosatrienoic acid (20:3n-3),True
+121,Eicosatrienoic acid (20:3n-6),1,121,Eicosatrienoic acid (20:3n-6),True
+122,Eicosenoic acid (20:1; isomer unspecified),1,122,Eicosenoic acid (20:1; isomer unspecified),True
+125,Ethanol,1,125,Ethanol,True
+126,"Fat, total",1,126,"Fat, total",True
+127,"Fatty acids, total monounsaturated",1,127,"Fatty acids, total monounsaturated",True
+128,"Fatty acids, total polyunsaturated",1,128,"Fatty acids, total polyunsaturated",True
+129,"Fatty acids, total saturated",15,92;108;111;115;116;129;143;145;147;172;176;178;198;199;210,"Butyric acid (4:0); Decanoic acid (10:0); Docosanoic acid (22:0); Dodecanoic acid (12:0); Eicosanoic acid (20:0); Fatty acids, total saturated; Heptadecanoic acid (17:0); Hexadecanoic acid (16:0); Hexanoic acid (6:0); Octadecanoic acid (18:0); Octanoic acid (8:0); Pentadecanoic acid (15:0); Tetracosanoic acid (24:0); Tetradecanoic acid (14:0); Tridecanoic acid (13:0)",False
+130,"Fatty acids, total trans",8,130;131;132;224;225;226;227;228,"Fatty acids, total trans; Fatty acids, total trans-monoenoic; Fatty acids, total trans-polyenoic; trans,trans-Linoleic acid (18:2 trans,trans); trans-Docosenoic acid (22:1 trans); trans-Hexadecenoic acid (16:1 trans); trans-Linoleic acid (18:2; isomer unspecified); trans-Octadecenoic acid (18:1 trans)",False
+131,"Fatty acids, total trans-monoenoic",5,130;131;225;226;228,"Fatty acids, total trans; Fatty acids, total trans-monoenoic; trans-Docosenoic acid (22:1 trans); trans-Hexadecenoic acid (16:1 trans); trans-Octadecenoic acid (18:1 trans)",False
+132,"Fatty acids, total trans-polyenoic",4,130;132;224;227,"Fatty acids, total trans; Fatty acids, total trans-polyenoic; trans,trans-Linoleic acid (18:2 trans,trans); trans-Linoleic acid (18:2; isomer unspecified)",False
+133,"Folate, food",1,133,"Folate, food",True
+134,"Folate, total",1,134,"Folate, total",True
+135,Folic acid,1,135,Folic acid,True
+136,Fructose,2,136;196,"Fructose; Sugars, total",False
+137,Galactose,2,137;196,"Galactose; Sugars, total",False
+138,Glucose,2,138;196,"Glucose; Sugars, total",False
+139,Glutamic acid,1,139,Glutamic acid,True
+140,Glycine,1,140,Glycine,True
+143,Heptadecanoic acid (17:0),2,129;143,"Fatty acids, total saturated; Heptadecanoic acid (17:0)",False
+144,Heptadecenoic acid (17:1; isomer unspecified),1,144,Heptadecenoic acid (17:1; isomer unspecified),True
+145,Hexadecanoic acid (16:0),2,129;145,"Fatty acids, total saturated; Hexadecanoic acid (16:0)",False
+146,Hexadecenoic acid (16:1; cis/trans unspecified),1,146,Hexadecenoic acid (16:1; cis/trans unspecified),True
+147,Hexanoic acid (6:0),2,129;147,"Fatty acids, total saturated; Hexanoic acid (6:0)",False
+148,Histidine,1,148,Histidine,True
+149,Hydroxyproline,1,149,Hydroxyproline,True
+150,Insoluble dietary fibers,4,97;109;150;157,"Cellulose; Dietary fibre, total; Insoluble dietary fibers; Lignin",False
+151,Iron,1,151,Iron,True
+152,Isoleucine,1,152,Isoleucine,True
+153,Isomeric linoleic acids (18:2),1,153,Isomeric linoleic acids (18:2),True
+154,Isomeric linolenic acids (18:3),1,154,Isomeric linolenic acids (18:3),True
+155,Lactose,2,155;196,"Lactose; Sugars, total",False
+156,Leucine,1,156,Leucine,True
+157,Lignin,3,109;150;157,"Dietary fibre, total; Insoluble dietary fibers; Lignin",False
+158,Linoleic acid (18:2n-6),1,158,Linoleic acid (18:2n-6),True
+159,Lutein + zeaxanthin,3,43;80;159,Lutein; Zeaxanthin; Lutein + zeaxanthin,False
+160,Lycopene,1,160,Lycopene,True
+161,Lysine,1,161,Lysine,True
+162,Magnesium,1,162,Magnesium,True
+163,Maltose,2,163;196,"Maltose; Sugars, total",False
+164,Manganese,1,164,Manganese,True
+166,Menaquinone-4,1,166,Menaquinone-4,True
+167,Methionine,1,167,Methionine,True
+168,Molybdenum,1,168,Molybdenum,True
+169,Niacin,1,169,Niacin,True
+170,Nicotinic acid,1,170,Nicotinic acid,True
+171,Octadecadienoic acid (18:2; isomer unspecified),1,171,Octadecadienoic acid (18:2; isomer unspecified),True
+172,Octadecanoic acid (18:0),2,129;172,"Fatty acids, total saturated; Octadecanoic acid (18:0)",False
+173,Octadecatetraenoic acid (18:4; isomer unspecified),1,173,Octadecatetraenoic acid (18:4; isomer unspecified),True
+174,Octadecatrienoic acid (18:3; isomer unspecified),1,174,Octadecatrienoic acid (18:3; isomer unspecified),True
+175,Octadecenoic acid (18:1; cis/trans unspecified),1,175,Octadecenoic acid (18:1; cis/trans unspecified),True
+176,Octanoic acid (8:0),2,129;176,"Fatty acids, total saturated; Octanoic acid (8:0)",False
+177,Pantothenic acid (vitamin B5),1,177,Pantothenic acid (vitamin B5),True
+178,Pentadecanoic acid (15:0),2,129;178,"Fatty acids, total saturated; Pentadecanoic acid (15:0)",False
+179,Pentadecenoic acid (15:1; isomer unspecified),1,179,Pentadecenoic acid (15:1; isomer unspecified),True
+180,Phenylalanine,1,180,Phenylalanine,True
+181,Phosphorus,1,181,Phosphorus,True
+182,Phytosterols,4,89;94;182;194,Beta-sitosterol; Campesterol; Phytosterols; Stigmasterol,False
+183,Potassium,1,183,Potassium,True
+184,Proline,1,184,Proline,True
+185,"Protein, total",1,185,"Protein, total",True
+186,Retinol,1,186,Retinol,True
+187,Riboflavin (vitamin B2),1,187,Riboflavin (vitamin B2),True
+188,"Selenium, Se",1,188,"Selenium, Se",True
+189,Serine,1,189,Serine,True
+190,Sodium,1,190,Sodium,True
+191,Sorbitol,1,191,Sorbitol,True
+192,Starch,1,192,Starch,True
+193,Stearidonic acid,1,193,Stearidonic acid,True
+194,Stigmasterol,2,182;194,Phytosterols; Stigmasterol,False
+195,Sucrose,2,195;196,"Sucrose; Sugars, total",False
+196,"Sugars, total",7,136;137;138;155;163;195;196,"Fructose; Galactose; Glucose; Lactose; Maltose; Sucrose; Sugars, total",False
+197,Sulfur,1,197,Sulfur,True
+198,Tetracosanoic acid (24:0),2,129;198,"Fatty acids, total saturated; Tetracosanoic acid (24:0)",False
+199,Tetradecanoic acid (14:0),2,129;199,"Fatty acids, total saturated; Tetradecanoic acid (14:0)",False
+200,Tetradecenoic acid (14:1; isomer unspecified),1,200,Tetradecenoic acid (14:1; isomer unspecified),True
+201,Thiamin (vitamin B1),1,201,Thiamin (vitamin B1),True
+202,Threonine,1,202,Threonine,True
+203,"Tocopherol, beta",1,203,"Tocopherol, beta",True
+204,"Tocopherol, delta",1,204,"Tocopherol, delta",True
+205,"Tocopherol, gamma",1,205,"Tocopherol, gamma",True
+206,"Tocotrienol, alpha",1,206,"Tocotrienol, alpha",True
+207,"Tocotrienol, beta",1,207,"Tocotrienol, beta",True
+208,"Tocotrienol, delta",1,208,"Tocotrienol, delta",True
+209,"Tocotrienol, gamma",1,209,"Tocotrienol, gamma",True
+210,Tridecanoic acid (13:0),2,129;210,"Fatty acids, total saturated; Tridecanoic acid (13:0)",False
+211,Tryptophan,1,211,Tryptophan,True
+212,Tyrosine,1,212,Tyrosine,True
+213,Valine,1,213,Valine,True
+214,Vitamin B6 - Pyridoxin,1,214,Vitamin B6 - Pyridoxin,True
+215,Vitamin D (D2 + D3),3,99;215;216,Cholecalciferol (vitamin D3); Vitamin D (D2 + D3); Vitamin D2 (ergocalciferol),False
+216,Vitamin D2 (ergocalciferol),2,215;216,Vitamin D (D2 + D3); Vitamin D2 (ergocalciferol),False
+217,Water,1,217,Water,True
+218,Zinc,1,218,Zinc,True
+219,"cis,cis-Eicosadienoic acid (20:2n-6)",1,219,"cis,cis-Eicosadienoic acid (20:2n-6)",True
+220,cis-Docosenoic acid (22:1 cis),1,220,cis-Docosenoic acid (22:1 cis),True
+221,cis-Hexadecenoic acid (16:1 cis),1,221,cis-Hexadecenoic acid (16:1 cis),True
+222,cis-Octadecenoic acid (18:1 cis),1,222,cis-Octadecenoic acid (18:1 cis),True
+223,cis-Tetracosenoic acid (24:1 cis),1,223,cis-Tetracosenoic acid (24:1 cis),True
+224,"trans,trans-Linoleic acid (18:2 trans,trans)",3,130;132;224,"Fatty acids, total trans; Fatty acids, total trans-polyenoic; trans,trans-Linoleic acid (18:2 trans,trans)",False
+225,trans-Docosenoic acid (22:1 trans),3,130;131;225,"Fatty acids, total trans; Fatty acids, total trans-monoenoic; trans-Docosenoic acid (22:1 trans)",False
+226,trans-Hexadecenoic acid (16:1 trans),3,130;131;226,"Fatty acids, total trans; Fatty acids, total trans-monoenoic; trans-Hexadecenoic acid (16:1 trans)",False
+227,trans-Linoleic acid (18:2; isomer unspecified),3,130;132;227,"Fatty acids, total trans; Fatty acids, total trans-polyenoic; trans-Linoleic acid (18:2; isomer unspecified)",False
+228,trans-Octadecenoic acid (18:1 trans),3,130;131;228,"Fatty acids, total trans; Fatty acids, total trans-monoenoic; trans-Octadecenoic acid (18:1 trans)",False

@@ -1,0 +1,23 @@
+target_axis_id,canonical_name,axis_index,observed_profiles,positive_profiles
+food_prediction_axis:418909153f5fb1bd,Agmatine,4,1,1
+food_prediction_axis:f9e1e996b2c04437,Allicin,5,1,1
+food_prediction_axis:402c6339d8ec5561,Alliin,6,1,1
+food_prediction_axis:eec6266950e10bdb,Baicalein,8,1,1
+food_prediction_axis:e2471171be18d22b,Chrysin,17,1,0
+food_prediction_axis:3305212746d7cee7,Formic acid,29,2,1
+food_prediction_axis:28e929c0797b9e09,Galangin,32,13,1
+food_prediction_axis:1592c238b67211d7,Glucobrassicin,38,1,1
+food_prediction_axis:138c68586edd30f6,Glucoiberin,39,1,1
+food_prediction_axis:79e1b0efd2ded5a6,Glucoibervirin,40,1,1
+food_prediction_axis:ab3b3cd1dfccad2c,Gluconapin,41,1,1
+food_prediction_axis:3654dcb8f4d8663d,Morin,59,6,1
+food_prediction_axis:5baab2779c9a8663,Phenyllactic acid,68,1,1
+food_prediction_axis:ff286813cd79106d,Piperine,72,1,1
+food_prediction_axis:1a18502e89eb7975,Progoitrin,73,1,1
+food_prediction_axis:0cf46ee38d7f8ff3,Pterostilbene,75,2,0
+food_prediction_axis:064679cc63705333,Rhamnetin,80,11,0
+food_prediction_axis:578954afd39b9ebb,Sinigrin,85,1,1
+food_prediction_axis:9d318243ac0e7ab3,Uric acid,96,1,1
+food_prediction_axis:5756b2804557872e,[6]-Gingerol,100,11,1
+food_prediction_axis:3588539a05f0512a,[6]-Shogaol,101,1,1
+food_prediction_axis:a254e90181db792a,Xylitol,239,4,1

@@ -1,0 +1,230 @@
+target_axis_id,canonical_name,mask_family,loss_group,pretraining_regression_eligible,foundation_external_test_eligible,train_profile_count,train_positive_profile_count,loss_eligible,training_role,axis_index,median_log1p,positive_median_baseline_log_rmse,scale_log1p
+food_prediction_axis:37dab7afe543ecde,"3,4-Dicaffeoylquinic acid",phenolic_acid,food_metabolome,False,False,3,3,False,context_only,0,0.002047901569398509,0.004151572518929996,0.004151572518929996
+food_prediction_axis:514cf84e91392cf2,"3,5-Dihydroxybenzoic acid",phenolic_acid,food_metabolome,False,False,2,1,False,context_only,1,0.0003499387642879161,0.0,0.0001
+food_prediction_axis:6a3c9ec16f541678,Acetic acid,organic_acid,food_metabolome,True,False,50,50,True,masked_loss_target,2,0.18232155679395465,0.42879726991393924,0.42879726991393924
+food_prediction_axis:eb96757dff98c4f4,Adenosine,nucleotide_or_purine,food_metabolome,False,False,3,3,False,context_only,3,0.009993318295460586,0.03545381574064784,0.03545381574064784
+food_prediction_axis:501ea9490a9ed00b,Apigenin,flavonoid,food_metabolome,True,False,238,70,True,masked_loss_target,4,0.00012999155073226194,0.01073826601440696,0.01073826601440696
+food_prediction_axis:4edb97337b1bf3e6,Benzoic acid,organic_acid,food_metabolome,True,False,89,83,True,masked_loss_target,5,4.7998848036862674e-05,0.04003246333441983,0.04003246333441983
+food_prediction_axis:9f9e265f118cb39c,Biochanin A,isoflavone,food_metabolome,False,False,5,3,False,context_only,6,1.2399923120635534e-05,3.2262112470102795e-05,0.0001
+food_prediction_axis:3ac3a6d5c1a3335c,Cadaverine,nitrogenous_metabolite,food_metabolome,True,False,60,59,True,masked_loss_target,7,0.0008396473974436158,0.01744793906339866,0.01744793906339866
+food_prediction_axis:b98233cce51e93ea,Caffeic acid,phenolic_acid,food_metabolome,True,False,168,144,True,masked_loss_target,8,0.0010444543396200573,0.1364998980094564,0.1364998980094564
+food_prediction_axis:dad8083f361f7eca,Caffeine,alkaloid_or_bioactive,food_metabolome,True,False,11890,1069,True,masked_loss_target,9,0.007968169649176874,0.1583525711645684,0.1583525711645684
+food_prediction_axis:bf552bd56786a09b,Capsaicin,alkaloid_or_bioactive,food_metabolome,False,False,1,1,False,context_only,10,0.33647223662121295,0.0,0.0001
+food_prediction_axis:8180300f78732a9c,Catechin,flavonoid,food_metabolome,True,False,129,85,True,masked_loss_target,11,0.001199280575482097,0.0683717326953827,0.0683717326953827
+food_prediction_axis:271a89e9bde1294b,Choline,nitrogenous_metabolite,food_metabolome,True,False,4235,4151,True,masked_loss_target,12,0.022054990780831327,0.06074068673608225,0.06074068673608225
+food_prediction_axis:066c64ff04f7f6c7,Citric acid,organic_acid,food_metabolome,True,False,290,286,True,masked_loss_target,13,0.20698111918105533,0.31156882178213546,0.31156882178213546
+food_prediction_axis:e0b2491cd9c14dc2,Coumestrol,isoflavone,food_metabolome,False,False,9,5,False,context_only,14,5.499998475000567e-07,1.4941020428646194e-05,0.0001
+food_prediction_axis:50af7f22513518ce,Curcumin,alkaloid_or_bioactive,food_metabolome,False,False,1,1,False,context_only,15,1.3351194807737523,0.0,0.0001
+food_prediction_axis:fe3b01a098aa9746,Cyanidin,anthocyanin,food_metabolome,True,False,100,66,True,masked_loss_target,16,0.004997486760017869,0.10031370845362955,0.10031370845362955
+food_prediction_axis:c45e904a81c77333,Daidzein,isoflavone,food_metabolome,True,False,60,54,True,masked_loss_target,17,0.0019836561110430978,0.015423938331131558,0.015423938331131558
+food_prediction_axis:7119979e500fa161,Daidzin,isoflavone,food_metabolome,True,False,23,21,False,context_only,18,0.011203191549778444,0.026343649012039352,0.026343649012039352
+food_prediction_axis:b23857d4231bb5e4,Delphinidin,anthocyanin,food_metabolome,True,False,66,37,True,masked_loss_target,19,0.0008096721270394528,0.037377410094250295,0.037377410094250295
+food_prediction_axis:0736944caeb4c10d,Ellagic acid,phenolic_acid,food_metabolome,True,False,36,24,True,masked_loss_target,20,0.004689767452117818,0.04915545122571632,0.04915545122571632
+food_prediction_axis:4602a672e43cf97a,Epigallocatechin,flavonoid,food_metabolome,True,False,161,49,True,masked_loss_target,21,0.0011043893257231964,0.014652554115864762,0.014652554115864762
+food_prediction_axis:6fcb2879dfea3ba5,Ethyl gallate,phenolic_acid,food_metabolome,False,False,1,1,False,context_only,22,0.0001784623356500329,0.0,0.0001
+food_prediction_axis:b6b442e1cf3a1a18,Ferulic acid,phenolic_acid,food_metabolome,True,False,153,128,True,masked_loss_target,23,0.0017717625605942057,0.02488902863365825,0.02488902863365825
+food_prediction_axis:8cd6bec1914a13d7,Formononetin,isoflavone,food_metabolome,False,False,9,8,False,context_only,24,4.099991595022975e-06,0.002045685144262131,0.002045685144262131
+food_prediction_axis:1d0edbbd64230e36,Fumaric acid,organic_acid,food_metabolome,False,False,4,2,False,context_only,25,0.13874957602588056,0.1312775611871796,0.1312775611871796
+food_prediction_axis:ea2a96ffe2b856b7,Gallic acid,phenolic_acid,food_metabolome,True,False,103,69,True,masked_loss_target,26,0.0009926571527946837,0.14645831672918302,0.14645831672918302
+food_prediction_axis:b8e32127482c3030,Gallocatechin,flavonoid,food_metabolome,False,False,76,17,False,context_only,27,0.0022573128263114555,0.004495104518106938,0.004495104518106938
+food_prediction_axis:2c10f4b7238515c9,Genistein,isoflavone,food_metabolome,True,False,112,108,True,masked_loss_target,28,0.00037492969258255237,0.026888792098402416,0.026888792098402416
+food_prediction_axis:ac665cb2249dc1a6,Genistin,isoflavone,food_metabolome,True,False,23,20,False,context_only,29,0.018625464123164893,0.029460867299041127,0.029460867299041127
+food_prediction_axis:3a060fc25aa5517c,Gentisic acid,phenolic_acid,food_metabolome,True,False,24,13,False,context_only,30,0.0013990209137073409,0.0009029688862906382,0.0009029688862906382
+food_prediction_axis:1d44c3dd27d64a62,Glutathione,nitrogenous_metabolite,food_metabolome,False,False,11,11,False,context_only,31,0.016168581161583706,0.04067821022496321,0.04067821022496321
+food_prediction_axis:dfdd1b4efd7bd4ce,Glycitein,isoflavone,food_metabolome,True,False,74,38,True,masked_loss_target,32,0.0011618241185956902,0.006229962043694433,0.006229962043694433
+food_prediction_axis:2acafbff40501abc,Glycitin,isoflavone,food_metabolome,True,False,23,22,False,context_only,33,0.0013590760376310078,0.007026497420632552,0.007026497420632552
+food_prediction_axis:0d3d2dc94aea9d7a,Hesperetin,flavonoid,food_metabolome,True,False,92,15,False,context_only,34,0.011879162530077505,0.01102789813527417,0.01102789813527417
+food_prediction_axis:2cec4b8bee515d89,Hesperidin,flavonoid,food_metabolome,False,False,10,9,False,context_only,35,0.02552211440883592,0.6157395813700158,0.6157395813700158
+food_prediction_axis:dae164fa01244567,Histamine,nitrogenous_metabolite,food_metabolome,True,False,196,192,True,masked_loss_target,36,0.00022497467880185751,0.002974553521155475,0.002974553521155475
+food_prediction_axis:52c1bddc03e69f7c,Hypoxanthine,nucleotide_or_purine,food_metabolome,False,False,1,1,False,context_only,37,0.01985164570260113,0.0,0.0001
+food_prediction_axis:fa8c7f0f7097d09e,Inosine,nucleotide_or_purine,food_metabolome,False,False,3,2,False,context_only,38,2.2999735504055597e-05,0.011448074145000679,0.011448074145000679
+food_prediction_axis:5ee784ad39333126,Isorhamnetin,flavonoid,food_metabolome,True,False,105,46,True,masked_loss_target,39,0.000608563937134226,0.017220752668949065,0.017220752668949065
+food_prediction_axis:c3eb967a4e67d627,Kaempferol,flavonoid,food_metabolome,True,False,317,179,True,masked_loss_target,40,0.0005398542524667516,0.015963197190230496,0.015963197190230496
+food_prediction_axis:45338c9ce53869cd,Lactic acid,organic_acid,food_metabolome,True,False,72,71,True,masked_loss_target,41,0.5306282510621704,0.3067881763285121,0.3067881763285121
+food_prediction_axis:99f28c90945c2705,Lariciresinol,lignan,food_metabolome,True,False,29,26,True,masked_loss_target,42,3.599935001562358e-05,0.0029515302414003567,0.0029515302414003567
+food_prediction_axis:e8a04298e30402cc,Lutein,carotenoid,food_metabolome,True,False,71,71,True,masked_loss_target,43,0.0003509384139106235,0.035453831410581574,0.035453831410581574
+food_prediction_axis:067ea3cd8089a45e,Luteolin,flavonoid,food_metabolome,True,False,260,117,True,masked_loss_target,44,0.000581080970568231,0.055222323107479196,0.055222323107479196
+food_prediction_axis:76f019e0061f608f,Malic acid,organic_acid,food_metabolome,True,False,297,296,True,masked_loss_target,45,0.18232155679395465,0.22409840766681086,0.22409840766681086
+food_prediction_axis:236f1f4365a5b3ca,Malvidin,anthocyanin,food_metabolome,False,False,46,11,False,context_only,46,0.012471901495320355,0.027737239793572042,0.027737239793572042
+food_prediction_axis:3454d15f9b928167,Matairesinol,lignan,food_metabolome,True,False,36,22,True,masked_loss_target,47,2.999995500009e-06,0.00743763814046876,0.00743763814046876
+food_prediction_axis:e26e85e3f0cd3772,Myricetin,flavonoid,food_metabolome,True,False,267,126,True,masked_loss_target,48,0.00047345919761818524,0.006006267066723963,0.006006267066723963
+food_prediction_axis:1a0d34fc5592049b,Naringenin,flavonoid,food_metabolome,True,False,97,27,True,masked_loss_target,49,0.005404960038792657,0.2522689812339256,0.2522689812339256
+food_prediction_axis:3c04a6752464ded9,Naringin,flavonoid,food_metabolome,False,False,12,6,False,context_only,50,0.01938103073593384,0.020254579973030328,0.020254579973030328
+food_prediction_axis:57c67f8ebd9e6341,Narirutin,flavonoid,food_metabolome,False,False,8,7,False,context_only,51,0.006295696128440499,0.0028217407434092314,0.0028217407434092314
+food_prediction_axis:673c82da07e24644,Oxalic acid,organic_acid,food_metabolome,True,False,27,20,True,masked_loss_target,52,0.00040491519941338505,0.19867951569019193,0.19867951569019193
+food_prediction_axis:93c1040fc00f51fd,Pelargonidin,anthocyanin,food_metabolome,True,False,62,28,True,masked_loss_target,53,1.9999800002666627e-05,0.0032952340406145124,0.0032952340406145124
+food_prediction_axis:d7f4b968cac8ae83,Peonidin,anthocyanin,food_metabolome,True,False,58,27,True,masked_loss_target,54,0.0006597822957845883,0.005755325644995498,0.005755325644995498
+food_prediction_axis:dd9d630872d9fbbc,Petunidin,anthocyanin,food_metabolome,False,False,48,12,False,context_only,55,0.0164433901096224,0.013411967624605888,0.013411967624605888
+food_prediction_axis:d2770e0dc3c404d6,Phytoene,carotenoid,food_metabolome,False,False,1,1,False,context_only,56,9.999500033330834e-05,0.0,0.0001
+food_prediction_axis:5c6ee92f9d42440d,Phytofluene,carotenoid,food_metabolome,False,False,2,2,False,context_only,57,0.0010316215247214008,0.0008316415220551341,0.0008316415220551341
+food_prediction_axis:6652104fca59c3b0,Pinoresinol,lignan,food_metabolome,True,False,29,25,True,masked_loss_target,58,3.724930620473074e-05,0.006508956790092057,0.006508956790092057
+food_prediction_axis:d72cd89947f94550,Propionic acid,organic_acid,food_metabolome,False,False,8,6,False,context_only,59,0.6931471805599453,0.40018871128431455,0.40018871128431455
+food_prediction_axis:ff8206d2720b685b,Putrescine,nitrogenous_metabolite,food_metabolome,True,False,87,87,True,masked_loss_target,60,0.0005898260184293876,0.02100992309622191,0.02100992309622191
+food_prediction_axis:c244995ccb1c8424,Pyruvic acid,organic_acid,food_metabolome,False,False,4,3,False,context_only,61,0.14496577025018573,0.06383435350146713,0.06383435350146713
+food_prediction_axis:54cad5c854e9bd3b,Quercetin,flavonoid,food_metabolome,True,False,380,282,True,masked_loss_target,62,0.0012292441697173459,0.1264171114014529,0.1264171114014529
+food_prediction_axis:b60e013709004619,Quinic acid,organic_acid,food_metabolome,True,False,28,23,False,context_only,63,0.18232155679395465,0.37119861734779097,0.37119861734779097
+food_prediction_axis:62a647afc66a3a0d,Rosmarinic acid,phenolic_acid,food_metabolome,True,False,39,29,True,masked_loss_target,64,0.47638944802412103,0.538446415086992,0.538446415086992
+food_prediction_axis:a0ff73d2ec6769f7,Secoisolariciresinol,lignan,food_metabolome,True,False,34,28,True,masked_loss_target,65,2.8979580087912684e-05,0.03873836031475781,0.03873836031475781
+food_prediction_axis:a0df63ee011d270a,Sesamin,lignan,food_metabolome,False,False,2,1,False,context_only,66,0.2456851593264891,0.18484973712013542,0.18484973712013542
+food_prediction_axis:85ce7a26fb30c5d6,Sesamolin,lignan,food_metabolome,False,False,2,1,False,context_only,67,0.12569829600553525,0.0,0.0001
+food_prediction_axis:5cd4a63669763e70,Spermidine,nitrogenous_metabolite,food_metabolome,True,False,18,14,False,context_only,68,0.001448949765104487,0.00900208894161249,0.00900208894161249
+food_prediction_axis:04332fe77aefdbb0,Spermine,nitrogenous_metabolite,food_metabolome,True,False,45,43,True,masked_loss_target,69,0.0025766775134498984,0.0019163210789855717,0.0019163210789855717
+food_prediction_axis:1b853c42430e98de,Succinic acid,organic_acid,food_metabolome,False,False,16,16,False,context_only,70,0.09531017980432487,0.109202298381854,0.109202298381854
+food_prediction_axis:2fd61e83548d37f7,Syringic acid,phenolic_acid,food_metabolome,True,False,85,60,True,masked_loss_target,71,0.00046419224610713146,0.009691800627771365,0.009691800627771365
+food_prediction_axis:6010725a40ae5542,Tartaric acid,organic_acid,food_metabolome,True,False,26,26,True,masked_loss_target,72,0.18232155679395465,0.3709476260330724,0.3709476260330724
+food_prediction_axis:6f0b89a2c6850cbc,Taurine,nitrogenous_metabolite,food_metabolome,True,False,36,36,True,masked_loss_target,73,0.00035493599062748024,0.010467330129845147,0.010467330129845147
+food_prediction_axis:1834f4b1ee757b64,Theobromine,alkaloid_or_bioactive,food_metabolome,True,False,11727,783,True,masked_loss_target,74,0.06765864847381481,0.18385795193948062,0.18385795193948062
+food_prediction_axis:9a5b56c16dd0ab3a,Theophylline,alkaloid_or_bioactive,food_metabolome,False,False,3,3,False,context_only,75,0.019165169261010886,0.18309681456787108,0.18309681456787108
+food_prediction_axis:d169bffd543d3c04,Trigonelline,alkaloid_or_bioactive,food_metabolome,False,False,7,7,False,context_only,76,5.999820007199677e-05,0.03563571173553726,0.03563571173553726
+food_prediction_axis:3446908210302e94,Tyramine,nitrogenous_metabolite,food_metabolome,True,False,109,99,True,masked_loss_target,77,0.001998002662673056,0.01684935581838573,0.01684935581838573
+food_prediction_axis:ec94ae6c01905ccb,Vanillic acid,phenolic_acid,food_metabolome,True,False,88,69,True,masked_loss_target,78,0.0005208643241233864,0.010270019013362589,0.010270019013362589
+food_prediction_axis:e6429d77673eb8bb,Xanthine,nucleotide_or_purine,food_metabolome,False,False,2,1,False,context_only,79,0.01985164570260113,0.0,0.0001
+food_prediction_axis:fac1a7be5a3e30ce,Zeaxanthin,carotenoid,food_metabolome,False,False,9,8,False,context_only,80,0.00013999020091457062,0.00013907703867616932,0.00013907703867616932
+food_prediction_axis:910f5373ed4004af,p-Coumaric acid,phenolic_acid,food_metabolome,True,False,163,129,True,masked_loss_target,81,0.0013011531070372118,0.011073996399789128,0.011073996399789128
+food_prediction_axis:747d6ce570bcf412,Alanine,amino_acid,nutrition,True,True,8800,8712,True,masked_loss_target,82,0.46937843385181716,0.36072096792192576,0.36072096792192576
+food_prediction_axis:443efd9b7b247709,Arachidonic acid (20:4n-6),fatty_acid,nutrition,True,False,7134,3607,True,masked_loss_target,83,0.039220713153281295,0.07780264964920133,0.07780264964920133
+food_prediction_axis:46cb80035c0639e8,Arginine,amino_acid,nutrition,True,True,13684,13235,True,masked_loss_target,84,0.4818086746954981,0.40647448360662014,0.40647448360662014
+food_prediction_axis:4496b274698a3c7a,Ascorbic acid (vitamin C),vitamin,nutrition,True,False,524,320,True,masked_loss_target,85,0.005087039048557006,0.05716948601926702,0.05716948601926702
+food_prediction_axis:3d958def4a1ffe9c,Ash,food_matrix,nutrition,True,True,25127,24807,True,masked_loss_target,86,0.6931471805599453,0.5733882204715082,0.5733882204715082
+food_prediction_axis:7526bedc2a8b1705,Aspartic acid,amino_acid,nutrition,True,True,8644,8562,True,masked_loss_target,87,0.7174153108149725,0.45738372387782134,0.45738372387782134
+food_prediction_axis:1b65cca4d64b4c30,Available carbohydrate,macronutrient,nutrition,True,False,4032,3663,True,masked_loss_target,88,2.4595888418037104,1.2702133620372291,1.2702133620372291
+food_prediction_axis:d26eab04b38dcbfe,Beta-sitosterol,sterol,nutrition,True,False,342,241,True,masked_loss_target,89,0.08250122151174369,0.092918589200706,0.092918589200706
+food_prediction_axis:923dca298916b0da,Betaine,amino_acid,nutrition,True,False,4023,3896,True,masked_loss_target,90,0.00608147031586786,0.03207691075075941,0.03207691075075941
+food_prediction_axis:1d9bfa273f4a62c3,Biotin,vitamin,nutrition,True,True,10410,9010,True,masked_loss_target,91,2.999995500009e-06,0.004345136005466232,0.004345136005466232
+food_prediction_axis:3a06ca8cdc883ea2,Butyric acid (4:0),fatty_acid,nutrition,True,True,12608,4437,True,masked_loss_target,92,0.04114194333117518,0.20059517977088362,0.20059517977088362
+food_prediction_axis:29f5fc0ce43fccc9,Calcium,mineral,nutrition,True,True,56621,55650,True,masked_loss_target,93,0.02634977532278202,0.13335877236347188,0.13335877236347188
+food_prediction_axis:6928d81895afb5c0,Campesterol,sterol,nutrition,True,False,288,233,True,masked_loss_target,94,0.007968169649176874,0.040486651382919764,0.040486651382919764
+food_prediction_axis:0c039eccef2ef3e2,"Carotene, alpha",vitamin,nutrition,True,True,15464,3349,True,masked_loss_target,95,1.4999887501124988e-05,0.0006985620036921476,0.0006985620036921476
+food_prediction_axis:eb7f7ed477ad55c4,"Carotene, beta",vitamin,nutrition,True,True,23896,14506,True,masked_loss_target,96,4.099915952297296e-05,0.030304475873167477,0.030304475873167477
+food_prediction_axis:4adffa683517f837,Cellulose,dietary_fibre,nutrition,True,False,63,61,True,masked_loss_target,97,0.6678293725756554,0.9290962512889811,0.9290962512889811
+food_prediction_axis:2b5a7394ca0aebde,Chloride,mineral,nutrition,True,False,1876,1866,True,masked_loss_target,98,0.20212418409013436,0.47896471273034846,0.47896471273034846
+food_prediction_axis:f75602ff0097ca2b,Cholecalciferol (vitamin D3),vitamin,nutrition,True,True,3768,2127,True,masked_loss_target,99,2.039999791920029e-07,1.1958810867456318e-05,0.0001
+food_prediction_axis:990ea6aa8d11425d,Cholesterol,sterol,nutrition,True,True,26966,16431,True,masked_loss_target,100,0.055434706888100586,0.5325423167815018,0.5325423167815018
+food_prediction_axis:545fec292f0969ee,"Choline, total",vitamin,nutrition,True,True,10582,10299,True,masked_loss_target,101,0.022250608934819758,0.05082359664484332,0.05082359664484332
+food_prediction_axis:e8a1f6444c338720,Chromium,mineral,nutrition,True,False,2416,1762,True,masked_loss_target,102,3.09999519500993e-06,0.005661326733870547,0.005661326733870547
+food_prediction_axis:3c8b88dbaa8b3496,Cobalamin (vitamin B12),vitamin,nutrition,True,True,36484,21605,True,masked_loss_target,103,7.899996879501644e-07,9.15553735969701e-06,0.0001
+food_prediction_axis:a0ecc568c0361a2b,Conjugated linoleic acids (18:2 CLA isomers),fatty_acid,nutrition,True,False,591,487,True,masked_loss_target,104,0.02712854898969727,0.1413748150267257,0.1413748150267257
+food_prediction_axis:1ea7c245ec0584d6,Copper,mineral,nutrition,True,True,45147,43857,True,masked_loss_target,105,8.999595024298358e-05,0.01194626843606058,0.01194626843606058
+food_prediction_axis:ea0dd8064519e6a1,"Cryptoxanthin, beta",vitamin,nutrition,True,True,15019,3483,True,masked_loss_target,106,6.999975500114333e-06,0.000287153362068173,0.000287153362068173
+food_prediction_axis:7269712939f68096,Cystine,amino_acid,nutrition,True,False,8625,8499,True,masked_loss_target,107,0.15357908792830066,0.11650598794899865,0.11650598794899865
+food_prediction_axis:4f89c134b30a17af,Decanoic acid (10:0),fatty_acid,nutrition,True,True,20235,10148,True,masked_loss_target,108,0.022739486969489426,0.21685565086384295,0.21685565086384295
+food_prediction_axis:28c1a4e36fc9a189,"Dietary fibre, total",macronutrient,nutrition,True,True,14540,11459,True,masked_loss_target,109,1.0986122886681098,0.7163320305061198,0.7163320305061198
+food_prediction_axis:1db27586081c540e,Docosahexaenoic acid (DHA; 22:6n-3),fatty_acid,nutrition,True,True,16402,4946,True,masked_loss_target,110,0.01158266124306651,0.27568323109651266,0.27568323109651266
+food_prediction_axis:271c058d348f3f11,Docosanoic acid (22:0),fatty_acid,nutrition,True,True,6860,4064,True,masked_loss_target,111,0.009950330853168083,0.13256117423746158,0.13256117423746158
+food_prediction_axis:c716446cf0c897e0,Docosapentaenoic acid (DPA; 22:5n-3),fatty_acid,nutrition,True,True,19731,6166,True,masked_loss_target,112,0.009950330853168083,0.09746530844521953,0.09746530844521953
+food_prediction_axis:3d1c46b0914f4faf,Docosatetraenoic acid (22:4; isomer unspecified),fatty_acid,nutrition,True,False,446,244,True,masked_loss_target,113,0.004987541511039074,0.017810357218176504,0.017810357218176504
+food_prediction_axis:d5a42c165987049d,Docosenoic acid (22:1; cis/trans unspecified),fatty_acid,nutrition,True,False,3847,510,True,masked_loss_target,114,0.006975613736425242,0.3306342285438115,0.3306342285438115
+food_prediction_axis:d5e6e78659b6cb24,Dodecanoic acid (12:0),fatty_acid,nutrition,True,True,23220,14044,True,masked_loss_target,115,0.019802627296179712,0.4344831075364335,0.4344831075364335
+food_prediction_axis:cc302c9feb758608,Eicosanoic acid (20:0),fatty_acid,nutrition,True,True,5650,4639,True,masked_loss_target,116,0.013902905168991422,0.09341067320468786,0.09341067320468786
+food_prediction_axis:4b83bb05c582885d,Eicosapentaenoic acid (EPA; 20:5n-3),fatty_acid,nutrition,True,True,21790,6191,True,masked_loss_target,117,0.005982071677547464,0.22973253805698862,0.22973253805698862
+food_prediction_axis:739713eb394e6e0f,Eicosatetraenoic acid (20:4; isomer unspecified),fatty_acid,nutrition,True,False,4250,1957,True,masked_loss_target,118,0.037295784743696894,0.06841459060164358,0.06841459060164358
+food_prediction_axis:a4195221a826d2a4,Eicosatrienoic acid (20:3; isomer unspecified),fatty_acid,nutrition,True,False,1116,403,True,masked_loss_target,119,0.009950330853168083,0.021197251699466253,0.021197251699466253
+food_prediction_axis:463b62d411206ff8,Eicosatrienoic acid (20:3n-3),fatty_acid,nutrition,True,False,416,185,True,masked_loss_target,120,0.002995508979798479,0.019403971482164786,0.019403971482164786
+food_prediction_axis:62b1a9708a1167e2,Eicosatrienoic acid (20:3n-6),fatty_acid,nutrition,True,False,1326,851,True,masked_loss_target,121,0.010939940038334362,0.016534370922277622,0.016534370922277622
+food_prediction_axis:da133fa551bb8bfe,Eicosenoic acid (20:1; isomer unspecified),fatty_acid,nutrition,True,True,18362,12024,True,masked_loss_target,122,0.026641930946421175,0.17582244030499672,0.17582244030499672
+food_prediction_axis:b24f769dd27a126a,Ergosterol,sterol,nutrition,False,False,9,9,False,context_only,123,0.05391984198943043,0.010923110650144657,0.010923110650144657
+food_prediction_axis:1843363cdb80258a,Erythritol,carbohydrate,nutrition,False,False,2,1,False,context_only,124,1.5686159179138452,0.0,0.0001
+food_prediction_axis:237a67482d390e1d,Ethanol,ethanol,nutrition,True,False,19506,486,True,masked_loss_target,125,2.2925347571405443,1.0787400492713517,1.0787400492713517
+food_prediction_axis:fce942c5b52581fc,"Fat, total",macronutrient,nutrition,True,True,28321,27157,True,masked_loss_target,126,1.7732559976634952,1.1658642872660872,1.1658642872660872
+food_prediction_axis:8be9deebed09d9d7,"Fatty acids, total monounsaturated",fatty_acid,nutrition,True,True,22583,21294,True,masked_loss_target,127,1.0739780077097487,0.9226141847265763,0.9226141847265763
+food_prediction_axis:d6c7f2f8d18bee0f,"Fatty acids, total polyunsaturated",fatty_acid,nutrition,True,True,22616,21498,True,masked_loss_target,128,0.5947070696967508,0.7496303477301529,0.7496303477301529
+food_prediction_axis:8dd333cf1cdcef18,"Fatty acids, total saturated",fatty_acid,nutrition,True,True,23338,22138,True,masked_loss_target,129,0.9555114450274363,0.890776056852319,0.890776056852319
+food_prediction_axis:8a3dbc9dd2e6dec0,"Fatty acids, total trans",fatty_acid,nutrition,True,True,6475,4170,True,masked_loss_target,130,0.12221763272424921,0.3719392100514495,0.3719392100514495
+food_prediction_axis:6e0c334e105c32f3,"Fatty acids, total trans-monoenoic",fatty_acid,nutrition,True,True,2971,2497,True,masked_loss_target,131,0.08250122151174369,0.365424991687537,0.365424991687537
+food_prediction_axis:8c582ebe464b590b,"Fatty acids, total trans-polyenoic",fatty_acid,nutrition,True,False,2691,1997,True,masked_loss_target,132,0.025667746748577788,0.14738745575037754,0.14738745575037754
+food_prediction_axis:97854f3cb0aae64c,"Folate, food",vitamin,nutrition,True,False,17875,16413,True,masked_loss_target,133,1.2999915500732324e-05,7.848392005264388e-05,0.0001
+food_prediction_axis:81b2530028cd7e54,"Folate, total",vitamin,nutrition,True,True,22014,20519,True,masked_loss_target,134,1.5999872001365315e-05,0.0005065225765414517,0.0005065225765414517
+food_prediction_axis:388dfe41a433ce61,Folic acid,vitamin,nutrition,True,False,19387,9418,True,masked_loss_target,135,1.699985550163765e-05,0.00017589900164472974,0.00017589900164472974
+food_prediction_axis:2d6f41841f59805f,Fructose,carbohydrate,nutrition,True,True,10918,7473,True,masked_loss_target,136,0.4700036292457356,0.7054715979563791,0.7054715979563791
+food_prediction_axis:063a78c2b9608800,Galactose,carbohydrate,nutrition,True,True,8014,1460,True,masked_loss_target,137,0.039220713153281295,0.2503433769049128,0.2503433769049128
+food_prediction_axis:b24c4758d25df75f,Glucose,carbohydrate,nutrition,True,True,11148,8268,True,masked_loss_target,138,0.4762341789963716,0.6853573127628115,0.6853573127628115
+food_prediction_axis:2e9c1f556075f34c,Glutamic acid,amino_acid,nutrition,True,True,8858,8777,True,masked_loss_target,139,1.2237754316221157,0.5952243861028826,0.5952243861028826
+food_prediction_axis:982bc8aed4d7c3b7,Glycine,amino_acid,nutrition,True,True,13569,13110,True,masked_loss_target,140,0.37431837911132765,0.3601226535813726,0.3601226535813726
+food_prediction_axis:b7bea31376865356,Glycogen,carbohydrate,nutrition,False,False,6,6,False,context_only,141,0.7884573603642702,0.2541466504116308,0.2541466504116308
+food_prediction_axis:536cc4addc30e18a,Heneicosapentaenoic acid (21:5),fatty_acid,nutrition,False,False,84,14,False,context_only,142,0.019802627296179712,0.0997104212303959,0.0997104212303959
+food_prediction_axis:4d9cef92b15e6b19,Heptadecanoic acid (17:0),fatty_acid,nutrition,True,True,6397,4844,True,masked_loss_target,143,0.028587456851912555,0.09103912146921225,0.09103912146921225
+food_prediction_axis:d0d94909081d2915,Heptadecenoic acid (17:1; isomer unspecified),fatty_acid,nutrition,True,True,6044,3668,True,masked_loss_target,144,0.019802627296179712,0.061155185178900354,0.061155185178900354
+food_prediction_axis:539ab4dae51fb89a,Hexadecanoic acid (16:0),fatty_acid,nutrition,True,True,19635,18911,True,masked_loss_target,145,0.6678293725756554,0.6812463953479915,0.6812463953479915
+food_prediction_axis:3f62a8c657ce6e91,Hexadecenoic acid (16:1; cis/trans unspecified),fatty_acid,nutrition,True,False,4712,3814,True,masked_loss_target,146,0.0657877405380031,0.26563034723415807,0.26563034723415807
+food_prediction_axis:ee472d23ce20e448,Hexanoic acid (6:0),fatty_acid,nutrition,True,True,17908,5187,True,masked_loss_target,147,0.04018178963283184,0.15836015698726544,0.15836015698726544
+food_prediction_axis:ccfbfa3f2e13d229,Histidine,amino_acid,nutrition,True,True,8891,8769,True,masked_loss_target,148,0.27002713721306015,0.2553334927654462,0.2553334927654462
+food_prediction_axis:79fc2bf4c81b0f01,Hydroxyproline,amino_acid,nutrition,True,False,1792,1334,True,masked_loss_target,149,0.13540463700620295,0.09711717723514185,0.09711717723514185
+food_prediction_axis:f266479a0f2be3fd,Insoluble dietary fibers,dietary_fibre,nutrition,True,False,159,145,True,masked_loss_target,150,1.1200475693881746,0.6789380847792487,0.6789380847792487
+food_prediction_axis:09dd23b950a231a2,Iron,mineral,nutrition,True,True,50325,49028,True,masked_loss_target,151,0.0009995003330835331,0.00822244145519908,0.00822244145519908
+food_prediction_axis:9363c5c13ece51c7,Isoleucine,amino_acid,nutrition,True,True,8899,8772,True,masked_loss_target,152,0.4193680132771558,0.3055189740892754,0.3055189740892754
+food_prediction_axis:d556b90c1a05a8b9,Isomeric linoleic acids (18:2),fatty_acid,nutrition,True,False,115,114,True,masked_loss_target,153,0.3824982841584043,0.98280144889125,0.98280144889125
+food_prediction_axis:724a5d409f355365,Isomeric linolenic acids (18:3),fatty_acid,nutrition,True,False,139,104,True,masked_loss_target,154,0.08340087256795889,0.3252885357090538,0.3252885357090538
+food_prediction_axis:0788e3ad4faf88f1,Lactose,carbohydrate,nutrition,True,True,11635,3499,True,masked_loss_target,155,0.6307395788139645,0.7494581151584412,0.7494581151584412
+food_prediction_axis:47cbf82a41c0c776,Leucine,amino_acid,nutrition,True,True,8898,8809,True,masked_loss_target,156,0.6688544879909007,0.4206212093160632,0.4206212093160632
+food_prediction_axis:08810083123b67e7,Lignin,dietary_fibre,nutrition,True,False,59,46,True,masked_loss_target,157,0.2585032414205358,1.0140571067144417,1.0140571067144417
+food_prediction_axis:9d61a733eb440d4c,Linoleic acid (18:2n-6),fatty_acid,nutrition,True,True,7657,7349,True,masked_loss_target,158,0.4350239103497088,0.7538960015808273,0.7538960015808273
+food_prediction_axis:9da7d16045cdad48,Lutein + zeaxanthin,vitamin,nutrition,True,False,6934,4740,True,masked_loss_target,159,4.899879953921489e-05,0.001350793416404056,0.001350793416404056
+food_prediction_axis:c666ca2135388170,Lycopene,vitamin,nutrition,True,False,13226,1360,True,masked_loss_target,160,0.0008096721270394528,0.0046902101143555044,0.0046902101143555044
+food_prediction_axis:9c5925c6ef552cc2,Lysine,amino_acid,nutrition,True,True,8921,8829,True,masked_loss_target,161,0.5347374438123036,0.4692878853359646,0.4692878853359646
+food_prediction_axis:c4ae5b45d70f51e1,Magnesium,mineral,nutrition,True,True,46772,46075,True,masked_loss_target,162,0.020782539182528502,0.054187461337450726,0.054187461337450726
+food_prediction_axis:bf60f43d8d8912be,Maltose,carbohydrate,nutrition,True,True,11656,5017,True,masked_loss_target,163,0.20701416938432615,0.5331064684405021,0.5331064684405021
+food_prediction_axis:82874c45c6956912,Manganese,mineral,nutrition,True,True,23282,22298,True,masked_loss_target,164,0.00012999155073226194,0.004433937502274942,0.004433937502274942
+food_prediction_axis:ef50808889dbf9ba,Mannitol,carbohydrate,nutrition,False,False,14,11,False,context_only,165,0.6931471805599453,0.3892206422147475,0.3892206422147475
+food_prediction_axis:53d0b4a4cb57ede9,Menaquinone-4,vitamin,nutrition,True,False,97,84,True,masked_loss_target,166,5.076539613868997e-06,8.795119979394651e-06,0.0001
+food_prediction_axis:80c03895f2a3fade,Methionine,amino_acid,nutrition,True,True,8921,8753,True,masked_loss_target,167,0.21002315491655646,0.22014945723767274,0.22014945723767274
+food_prediction_axis:a78ff9e88c90d443,Molybdenum,mineral,nutrition,True,True,1064,865,True,masked_loss_target,168,6.499978875091541e-06,0.00012831151043177718,0.00012831151043177718
+food_prediction_axis:846a448774946ff1,Niacin,vitamin,nutrition,True,True,30873,29727,True,masked_loss_target,169,0.001416995587392603,0.012787582186116257,0.012787582186116257
+food_prediction_axis:5a553f7aac597141,Nicotinic acid,vitamin,nutrition,True,False,6955,6593,True,masked_loss_target,170,0.0016985566355814771,0.042947549436885855,0.042947549436885855
+food_prediction_axis:107a1e9968f781ce,Octadecadienoic acid (18:2; isomer unspecified),fatty_acid,nutrition,True,False,4974,4778,True,masked_loss_target,171,0.35767444427181594,0.7696362630773271,0.7696362630773271
+food_prediction_axis:42675a7654fb76f0,Octadecanoic acid (18:0),fatty_acid,nutrition,True,True,19571,18359,True,masked_loss_target,172,0.3435897043900769,0.5218078228964578,0.5218078228964578
+food_prediction_axis:feef1eb7f146b97e,Octadecatetraenoic acid (18:4; isomer unspecified),fatty_acid,nutrition,True,False,3932,343,True,masked_loss_target,173,0.009950330853168083,0.12835405564909133,0.12835405564909133
+food_prediction_axis:2aafa2b6f6b9078a,Octadecatrienoic acid (18:3; isomer unspecified),fatty_acid,nutrition,True,False,4876,4479,True,masked_loss_target,174,0.048790164169432,0.24463146466517646,0.24463146466517646
+food_prediction_axis:5c7a35fbdec2ae9b,Octadecenoic acid (18:1; cis/trans unspecified),fatty_acid,nutrition,True,False,4953,4745,True,masked_loss_target,175,0.9301936370431464,0.9489740367245276,0.9489740367245276
+food_prediction_axis:a72178c2f3a7be20,Octanoic acid (8:0),fatty_acid,nutrition,True,True,18853,6873,True,masked_loss_target,176,0.027615167032973367,0.2403848194991595,0.2403848194991595
+food_prediction_axis:37f412e42dc8c3a6,Pantothenic acid (vitamin B5),vitamin,nutrition,True,True,20751,19625,True,masked_loss_target,177,0.00040191921964840915,0.0017756136822590473,0.0017756136822590473
+food_prediction_axis:10d4e9a18324f72d,Pentadecanoic acid (15:0),fatty_acid,nutrition,True,True,7650,4755,True,masked_loss_target,178,0.014888612493750654,0.06243607403633237,0.06243607403633237
+food_prediction_axis:25c3f66dbdca6e79,Pentadecenoic acid (15:1; isomer unspecified),fatty_acid,nutrition,True,False,5256,426,True,masked_loss_target,179,0.008959741371471902,0.12490800288533066,0.12490800288533066
+food_prediction_axis:a746e173fd3c9ea1,Phenylalanine,amino_acid,nutrition,True,True,8928,8815,True,masked_loss_target,180,0.4388998841944018,0.28347411455341975,0.28347411455341975
+food_prediction_axis:1f272374ba920938,Phosphorus,mineral,nutrition,True,True,47855,46856,True,masked_loss_target,181,0.11332868530700317,0.1305388775845746,0.1305388775845746
+food_prediction_axis:8f41408669782c92,Phytosterols,sterol,nutrition,True,False,316,206,True,masked_loss_target,182,0.02029258323935411,0.09504352985890828,0.09504352985890828
+food_prediction_axis:ad2d5af0679197f7,Potassium,mineral,nutrition,True,True,48554,47980,True,masked_loss_target,183,0.1988508587451652,0.20574737097923765,0.20574737097923765
+food_prediction_axis:624ff4f6b1d1abbd,Proline,amino_acid,nutrition,True,True,8825,8728,True,masked_loss_target,184,0.5525278492890747,0.31718700881508555,0.31718700881508555
+food_prediction_axis:b8ea6435e461b83d,"Protein, total",macronutrient,nutrition,True,True,27151,26288,True,masked_loss_target,185,2.1412419425852827,0.9997265515231193,0.9997265515231193
+food_prediction_axis:edc9e063ef476623,Retinol,vitamin,nutrition,True,True,31688,16790,True,masked_loss_target,186,2.3999712004607916e-05,0.001644239289020939,0.001644239289020939
+food_prediction_axis:1d88e131056c2eb9,Riboflavin (vitamin B2),vitamin,nutrition,True,True,38316,36601,True,masked_loss_target,187,0.00011999280057594817,0.0017241947940372176,0.0017241947940372176
+food_prediction_axis:f41877b2ead0197e,"Selenium, Se",mineral,nutrition,True,True,36335,33560,True,masked_loss_target,188,6.299980155083348e-06,0.00015502484613656953,0.00015502484613656953
+food_prediction_axis:28e420ed22e26046,Serine,amino_acid,nutrition,True,True,8790,8696,True,masked_loss_target,189,0.4593217808988751,0.282376117445651,0.282376117445651
+food_prediction_axis:ca67907e4a92711a,Sodium,mineral,nutrition,True,True,32803,31935,True,masked_loss_target,190,0.09075436326846414,0.3204664740732197,0.3204664740732197
+food_prediction_axis:71566222a2a81a5a,Sorbitol,carbohydrate,nutrition,True,False,76,49,True,masked_loss_target,191,0.6931471805599453,0.8070733787378934,0.8070733787378934
+food_prediction_axis:5c2d3799d4770d60,Starch,carbohydrate,nutrition,True,True,8906,5619,True,masked_loss_target,192,2.6461747973841225,1.3730183277633852,1.3730183277633852
+food_prediction_axis:f9f2a14e7c511ae4,Stearidonic acid,fatty_acid,nutrition,True,False,1298,40,True,masked_loss_target,193,0.25182194839484545,0.3057685321250711,0.3057685321250711
+food_prediction_axis:dfffa7cc92f46cf3,Stigmasterol,sterol,nutrition,True,False,341,188,True,masked_loss_target,194,0.004987541511039074,0.026151451031171377,0.026151451031171377
+food_prediction_axis:15361b171f2344ee,Sucrose,carbohydrate,nutrition,True,True,7489,5154,True,masked_loss_target,195,0.9282193027394289,1.2023334907067786,1.2023334907067786
+food_prediction_axis:4d0de1fea4017ee5,"Sugars, total",carbohydrate,nutrition,True,True,18330,16077,True,masked_loss_target,196,1.536867219599265,1.1293634599267126,1.1293634599267126
+food_prediction_axis:cc9d412141b00584,Sulfur,mineral,nutrition,True,False,112,112,True,masked_loss_target,197,0.13102826240640408,0.11711558114544335,0.11711558114544335
+food_prediction_axis:34e39bf5ebce6e5e,Tetracosanoic acid (24:0),fatty_acid,nutrition,True,True,4589,2654,True,masked_loss_target,198,0.007968169649176874,0.07706305079336682,0.07706305079336682
+food_prediction_axis:957406ac706e6165,Tetradecanoic acid (14:0),fatty_acid,nutrition,True,True,18911,15936,True,masked_loss_target,199,0.0916671885258238,0.36392357085074445,0.36392357085074445
+food_prediction_axis:5daf65b70c15f6b6,Tetradecenoic acid (14:1; isomer unspecified),fatty_acid,nutrition,True,False,6791,3979,True,masked_loss_target,200,0.022739486969489426,0.08718253709023267,0.08718253709023267
+food_prediction_axis:6cc39c623e0e6721,Thiamin (vitamin B1),vitamin,nutrition,True,True,40204,38168,True,masked_loss_target,201,7.999680017065643e-05,0.0014331922976078212,0.0014331922976078212
+food_prediction_axis:113880856b438774,Threonine,amino_acid,nutrition,True,True,8891,8803,True,masked_loss_target,202,0.38662202030668447,0.2946944425858325,0.2946944425858325
+food_prediction_axis:f30addaf29162fc5,"Tocopherol, beta",vitamin,nutrition,True,True,7652,4761,True,masked_loss_target,203,3.9999200021332696e-05,0.00028623240023246347,0.00028623240023246347
+food_prediction_axis:86f7f2bc8c49b00d,"Tocopherol, delta",vitamin,nutrition,True,True,7607,4284,True,masked_loss_target,204,6.999755011432734e-05,0.0013999659747021558,0.0013999659747021558
+food_prediction_axis:aff9a648a70e03e7,"Tocopherol, gamma",vitamin,nutrition,True,True,9008,7227,True,masked_loss_target,205,0.00023147320788487527,0.0055869540736089365,0.0055869540736089365
+food_prediction_axis:8853509fcf1e4ff2,"Tocotrienol, alpha",vitamin,nutrition,True,True,5333,3552,True,masked_loss_target,206,2.089978159304327e-05,0.0005759587890694083,0.0005759587890694083
+food_prediction_axis:9f68976b1119c8b5,"Tocotrienol, beta",vitamin,nutrition,True,True,1266,255,True,masked_loss_target,207,0.0001699855516374579,0.00047450273200208575,0.00047450273200208575
+food_prediction_axis:e4d7bb93d226515d,"Tocotrienol, delta",vitamin,nutrition,True,False,1244,80,True,masked_loss_target,208,6.499787509316205e-05,0.0003202110572915975,0.0003202110572915975
+food_prediction_axis:7c4612482bc2ff2e,"Tocotrienol, gamma",vitamin,nutrition,True,True,1248,458,True,masked_loss_target,209,4.9998750041665106e-05,0.0006066840475346775,0.0006066840475346775
+food_prediction_axis:c0eec953792af56f,Tridecanoic acid (13:0),fatty_acid,nutrition,True,False,839,42,True,masked_loss_target,210,0.003992021269537453,0.01844361862395793,0.01844361862395793
+food_prediction_axis:c8381e45536831ac,Tryptophan,amino_acid,nutrition,True,True,16061,15386,True,masked_loss_target,211,0.10436001532424277,0.11229361472593759,0.11229361472593759
+food_prediction_axis:23a6afcade890ac4,Tyrosine,amino_acid,nutrition,True,True,8837,8719,True,masked_loss_target,212,0.3393253056036194,0.2563782281303803,0.2563782281303803
+food_prediction_axis:9be22121141e4a9f,Valine,amino_acid,nutrition,True,True,8902,8810,True,masked_loss_target,213,0.47530201938351035,0.32161375181067803,0.32161375181067803
+food_prediction_axis:2e807a7169279c61,Vitamin B6 - Pyridoxin,vitamin,nutrition,True,False,1904,1772,True,masked_loss_target,214,9.999500033330834e-05,0.005708016027699342,0.005708016027699342
+food_prediction_axis:f36db5dc93bff154,Vitamin D (D2 + D3),vitamin,nutrition,True,True,28862,13482,True,masked_loss_target,215,3.999999200000213e-07,2.1238437603352933e-05,0.0001
+food_prediction_axis:ef71076683f57c1f,Vitamin D2 (ergocalciferol),vitamin,nutrition,True,True,6261,1202,True,masked_loss_target,216,6.999999755000011e-08,3.6505807197436728e-06,0.0001
+food_prediction_axis:71d46140cd00ea29,Water,food_matrix,nutrition,True,True,31313,31084,True,masked_loss_target,217,4.187880440576535,1.0888014606853056,1.0888014606853056
+food_prediction_axis:08f7f6fe051692d9,Zinc,mineral,nutrition,True,True,49024,47939,True,masked_loss_target,218,0.0007697037020898381,0.009117572356434275,0.009117572356434275
+food_prediction_axis:1da2f739e39a7303,"cis,cis-Eicosadienoic acid (20:2n-6)",fatty_acid,nutrition,True,False,1368,712,True,masked_loss_target,219,0.009950330853168083,0.050873988361296585,0.050873988361296585
+food_prediction_axis:5f32dec5b53a70fb,cis-Docosenoic acid (22:1 cis),fatty_acid,nutrition,True,False,321,147,True,masked_loss_target,220,0.001998002662673056,0.019828734045358953,0.019828734045358953
+food_prediction_axis:380131d2bc1a380c,cis-Hexadecenoic acid (16:1 cis),fatty_acid,nutrition,True,False,405,397,True,masked_loss_target,221,0.1231021971339834,0.16293077627484714,0.16293077627484714
+food_prediction_axis:8fd899053e59d0fc,cis-Octadecenoic acid (18:1 cis),fatty_acid,nutrition,True,False,791,789,True,masked_loss_target,222,1.391530627915137,0.7935056839668554,0.7935056839668554
+food_prediction_axis:4ff7e282a5d1ee3f,cis-Tetracosenoic acid (24:1 cis),fatty_acid,nutrition,True,False,579,252,True,masked_loss_target,223,0.002995508979798479,0.039584997644227585,0.039584997644227585
+food_prediction_axis:3f53588cb3878c31,"trans,trans-Linoleic acid (18:2 trans,trans)",fatty_acid,nutrition,True,False,169,161,True,masked_loss_target,224,0.03149866705937099,0.08662211051047787,0.08662211051047787
+food_prediction_axis:606583762c53d05a,trans-Docosenoic acid (22:1 trans),fatty_acid,nutrition,True,False,326,35,True,masked_loss_target,225,0.0009995003330835331,0.002953605747554153,0.002953605747554153
+food_prediction_axis:686a096e5332b794,trans-Hexadecenoic acid (16:1 trans),fatty_acid,nutrition,True,False,402,243,True,masked_loss_target,226,0.012422398065910063,0.02116525469711046,0.02116525469711046
+food_prediction_axis:2ea19ac82f9d85de,trans-Linoleic acid (18:2; isomer unspecified),fatty_acid,nutrition,True,False,424,372,True,masked_loss_target,227,0.025667746748577788,0.07906668443341529,0.07906668443341529
+food_prediction_axis:d718b7a1d8c919c5,trans-Octadecenoic acid (18:1 trans),fatty_acid,nutrition,True,False,903,792,True,masked_loss_target,228,0.15785771998224282,0.48886394851114157,0.48886394851114157

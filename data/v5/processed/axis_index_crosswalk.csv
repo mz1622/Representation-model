@@ -1,0 +1,252 @@
+target_axis_id,canonical_name,old_axis_index,axis_index
+food_prediction_axis:37dab7afe543ecde,"3,4-Dicaffeoylquinic acid",0,0
+food_prediction_axis:514cf84e91392cf2,"3,5-Dihydroxybenzoic acid",1,1
+food_prediction_axis:6a3c9ec16f541678,Acetic acid,2,2
+food_prediction_axis:eb96757dff98c4f4,Adenosine,3,3
+food_prediction_axis:418909153f5fb1bd,Agmatine,4,
+food_prediction_axis:f9e1e996b2c04437,Allicin,5,
+food_prediction_axis:402c6339d8ec5561,Alliin,6,
+food_prediction_axis:501ea9490a9ed00b,Apigenin,7,4
+food_prediction_axis:eec6266950e10bdb,Baicalein,8,
+food_prediction_axis:4edb97337b1bf3e6,Benzoic acid,9,5
+food_prediction_axis:9f9e265f118cb39c,Biochanin A,10,6
+food_prediction_axis:3ac3a6d5c1a3335c,Cadaverine,11,7
+food_prediction_axis:b98233cce51e93ea,Caffeic acid,12,8
+food_prediction_axis:dad8083f361f7eca,Caffeine,13,9
+food_prediction_axis:bf552bd56786a09b,Capsaicin,14,10
+food_prediction_axis:8180300f78732a9c,Catechin,15,11
+food_prediction_axis:271a89e9bde1294b,Choline,16,12
+food_prediction_axis:e2471171be18d22b,Chrysin,17,
+food_prediction_axis:066c64ff04f7f6c7,Citric acid,18,13
+food_prediction_axis:e0b2491cd9c14dc2,Coumestrol,19,14
+food_prediction_axis:50af7f22513518ce,Curcumin,20,15
+food_prediction_axis:fe3b01a098aa9746,Cyanidin,21,16
+food_prediction_axis:c45e904a81c77333,Daidzein,22,17
+food_prediction_axis:7119979e500fa161,Daidzin,23,18
+food_prediction_axis:b23857d4231bb5e4,Delphinidin,24,19
+food_prediction_axis:0736944caeb4c10d,Ellagic acid,25,20
+food_prediction_axis:4602a672e43cf97a,Epigallocatechin,26,21
+food_prediction_axis:6fcb2879dfea3ba5,Ethyl gallate,27,22
+food_prediction_axis:b6b442e1cf3a1a18,Ferulic acid,28,23
+food_prediction_axis:3305212746d7cee7,Formic acid,29,
+food_prediction_axis:8cd6bec1914a13d7,Formononetin,30,24
+food_prediction_axis:1d0edbbd64230e36,Fumaric acid,31,25
+food_prediction_axis:28e929c0797b9e09,Galangin,32,
+food_prediction_axis:ea2a96ffe2b856b7,Gallic acid,33,26
+food_prediction_axis:b8e32127482c3030,Gallocatechin,34,27
+food_prediction_axis:2c10f4b7238515c9,Genistein,35,28
+food_prediction_axis:ac665cb2249dc1a6,Genistin,36,29
+food_prediction_axis:3a060fc25aa5517c,Gentisic acid,37,30
+food_prediction_axis:1592c238b67211d7,Glucobrassicin,38,
+food_prediction_axis:138c68586edd30f6,Glucoiberin,39,
+food_prediction_axis:79e1b0efd2ded5a6,Glucoibervirin,40,
+food_prediction_axis:ab3b3cd1dfccad2c,Gluconapin,41,
+food_prediction_axis:1d44c3dd27d64a62,Glutathione,42,31
+food_prediction_axis:dfdd1b4efd7bd4ce,Glycitein,43,32
+food_prediction_axis:2acafbff40501abc,Glycitin,44,33
+food_prediction_axis:0d3d2dc94aea9d7a,Hesperetin,45,34
+food_prediction_axis:2cec4b8bee515d89,Hesperidin,46,35
+food_prediction_axis:dae164fa01244567,Histamine,47,36
+food_prediction_axis:52c1bddc03e69f7c,Hypoxanthine,48,37
+food_prediction_axis:fa8c7f0f7097d09e,Inosine,49,38
+food_prediction_axis:5ee784ad39333126,Isorhamnetin,50,39
+food_prediction_axis:c3eb967a4e67d627,Kaempferol,51,40
+food_prediction_axis:45338c9ce53869cd,Lactic acid,52,41
+food_prediction_axis:99f28c90945c2705,Lariciresinol,53,42
+food_prediction_axis:e8a04298e30402cc,Lutein,54,43
+food_prediction_axis:067ea3cd8089a45e,Luteolin,55,44
+food_prediction_axis:76f019e0061f608f,Malic acid,56,45
+food_prediction_axis:236f1f4365a5b3ca,Malvidin,57,46
+food_prediction_axis:3454d15f9b928167,Matairesinol,58,47
+food_prediction_axis:3654dcb8f4d8663d,Morin,59,
+food_prediction_axis:e26e85e3f0cd3772,Myricetin,60,48
+food_prediction_axis:1a0d34fc5592049b,Naringenin,61,49
+food_prediction_axis:3c04a6752464ded9,Naringin,62,50
+food_prediction_axis:57c67f8ebd9e6341,Narirutin,63,51
+food_prediction_axis:673c82da07e24644,Oxalic acid,64,52
+food_prediction_axis:93c1040fc00f51fd,Pelargonidin,65,53
+food_prediction_axis:d7f4b968cac8ae83,Peonidin,66,54
+food_prediction_axis:dd9d630872d9fbbc,Petunidin,67,55
+food_prediction_axis:5baab2779c9a8663,Phenyllactic acid,68,
+food_prediction_axis:d2770e0dc3c404d6,Phytoene,69,56
+food_prediction_axis:5c6ee92f9d42440d,Phytofluene,70,57
+food_prediction_axis:6652104fca59c3b0,Pinoresinol,71,58
+food_prediction_axis:ff286813cd79106d,Piperine,72,
+food_prediction_axis:1a18502e89eb7975,Progoitrin,73,
+food_prediction_axis:d72cd89947f94550,Propionic acid,74,59
+food_prediction_axis:0cf46ee38d7f8ff3,Pterostilbene,75,
+food_prediction_axis:ff8206d2720b685b,Putrescine,76,60
+food_prediction_axis:c244995ccb1c8424,Pyruvic acid,77,61
+food_prediction_axis:54cad5c854e9bd3b,Quercetin,78,62
+food_prediction_axis:b60e013709004619,Quinic acid,79,63
+food_prediction_axis:064679cc63705333,Rhamnetin,80,
+food_prediction_axis:62a647afc66a3a0d,Rosmarinic acid,81,64
+food_prediction_axis:a0ff73d2ec6769f7,Secoisolariciresinol,82,65
+food_prediction_axis:a0df63ee011d270a,Sesamin,83,66
+food_prediction_axis:85ce7a26fb30c5d6,Sesamolin,84,67
+food_prediction_axis:578954afd39b9ebb,Sinigrin,85,
+food_prediction_axis:5cd4a63669763e70,Spermidine,86,68
+food_prediction_axis:04332fe77aefdbb0,Spermine,87,69
+food_prediction_axis:1b853c42430e98de,Succinic acid,88,70
+food_prediction_axis:2fd61e83548d37f7,Syringic acid,89,71
+food_prediction_axis:6010725a40ae5542,Tartaric acid,90,72
+food_prediction_axis:6f0b89a2c6850cbc,Taurine,91,73
+food_prediction_axis:1834f4b1ee757b64,Theobromine,92,74
+food_prediction_axis:9a5b56c16dd0ab3a,Theophylline,93,75
+food_prediction_axis:d169bffd543d3c04,Trigonelline,94,76
+food_prediction_axis:3446908210302e94,Tyramine,95,77
+food_prediction_axis:9d318243ac0e7ab3,Uric acid,96,
+food_prediction_axis:ec94ae6c01905ccb,Vanillic acid,97,78
+food_prediction_axis:e6429d77673eb8bb,Xanthine,98,79
+food_prediction_axis:fac1a7be5a3e30ce,Zeaxanthin,99,80
+food_prediction_axis:5756b2804557872e,[6]-Gingerol,100,
+food_prediction_axis:3588539a05f0512a,[6]-Shogaol,101,
+food_prediction_axis:910f5373ed4004af,p-Coumaric acid,102,81
+food_prediction_axis:747d6ce570bcf412,Alanine,103,82
+food_prediction_axis:443efd9b7b247709,Arachidonic acid (20:4n-6),104,83
+food_prediction_axis:46cb80035c0639e8,Arginine,105,84
+food_prediction_axis:4496b274698a3c7a,Ascorbic acid (vitamin C),106,85
+food_prediction_axis:3d958def4a1ffe9c,Ash,107,86
+food_prediction_axis:7526bedc2a8b1705,Aspartic acid,108,87
+food_prediction_axis:1b65cca4d64b4c30,Available carbohydrate,109,88
+food_prediction_axis:d26eab04b38dcbfe,Beta-sitosterol,110,89
+food_prediction_axis:923dca298916b0da,Betaine,111,90
+food_prediction_axis:1d9bfa273f4a62c3,Biotin,112,91
+food_prediction_axis:3a06ca8cdc883ea2,Butyric acid (4:0),113,92
+food_prediction_axis:29f5fc0ce43fccc9,Calcium,114,93
+food_prediction_axis:6928d81895afb5c0,Campesterol,115,94
+food_prediction_axis:0c039eccef2ef3e2,"Carotene, alpha",116,95
+food_prediction_axis:eb7f7ed477ad55c4,"Carotene, beta",117,96
+food_prediction_axis:4adffa683517f837,Cellulose,118,97
+food_prediction_axis:2b5a7394ca0aebde,Chloride,119,98
+food_prediction_axis:f75602ff0097ca2b,Cholecalciferol (vitamin D3),120,99
+food_prediction_axis:990ea6aa8d11425d,Cholesterol,121,100
+food_prediction_axis:545fec292f0969ee,"Choline, total",122,101
+food_prediction_axis:e8a1f6444c338720,Chromium,123,102
+food_prediction_axis:3c8b88dbaa8b3496,Cobalamin (vitamin B12),124,103
+food_prediction_axis:a0ecc568c0361a2b,Conjugated linoleic acids (18:2 CLA isomers),125,104
+food_prediction_axis:1ea7c245ec0584d6,Copper,126,105
+food_prediction_axis:ea0dd8064519e6a1,"Cryptoxanthin, beta",127,106
+food_prediction_axis:7269712939f68096,Cystine,128,107
+food_prediction_axis:4f89c134b30a17af,Decanoic acid (10:0),129,108
+food_prediction_axis:28c1a4e36fc9a189,"Dietary fibre, total",130,109
+food_prediction_axis:1db27586081c540e,Docosahexaenoic acid (DHA; 22:6n-3),131,110
+food_prediction_axis:271c058d348f3f11,Docosanoic acid (22:0),132,111
+food_prediction_axis:c716446cf0c897e0,Docosapentaenoic acid (DPA; 22:5n-3),133,112
+food_prediction_axis:3d1c46b0914f4faf,Docosatetraenoic acid (22:4; isomer unspecified),134,113
+food_prediction_axis:d5a42c165987049d,Docosenoic acid (22:1; cis/trans unspecified),135,114
+food_prediction_axis:d5e6e78659b6cb24,Dodecanoic acid (12:0),136,115
+food_prediction_axis:cc302c9feb758608,Eicosanoic acid (20:0),137,116
+food_prediction_axis:4b83bb05c582885d,Eicosapentaenoic acid (EPA; 20:5n-3),138,117
+food_prediction_axis:739713eb394e6e0f,Eicosatetraenoic acid (20:4; isomer unspecified),139,118
+food_prediction_axis:a4195221a826d2a4,Eicosatrienoic acid (20:3; isomer unspecified),140,119
+food_prediction_axis:463b62d411206ff8,Eicosatrienoic acid (20:3n-3),141,120
+food_prediction_axis:62b1a9708a1167e2,Eicosatrienoic acid (20:3n-6),142,121
+food_prediction_axis:da133fa551bb8bfe,Eicosenoic acid (20:1; isomer unspecified),143,122
+food_prediction_axis:b24f769dd27a126a,Ergosterol,144,123
+food_prediction_axis:1843363cdb80258a,Erythritol,145,124
+food_prediction_axis:237a67482d390e1d,Ethanol,146,125
+food_prediction_axis:fce942c5b52581fc,"Fat, total",147,126
+food_prediction_axis:8be9deebed09d9d7,"Fatty acids, total monounsaturated",148,127
+food_prediction_axis:d6c7f2f8d18bee0f,"Fatty acids, total polyunsaturated",149,128
+food_prediction_axis:8dd333cf1cdcef18,"Fatty acids, total saturated",150,129
+food_prediction_axis:8a3dbc9dd2e6dec0,"Fatty acids, total trans",151,130
+food_prediction_axis:6e0c334e105c32f3,"Fatty acids, total trans-monoenoic",152,131
+food_prediction_axis:8c582ebe464b590b,"Fatty acids, total trans-polyenoic",153,132
+food_prediction_axis:97854f3cb0aae64c,"Folate, food",154,133
+food_prediction_axis:81b2530028cd7e54,"Folate, total",155,134
+food_prediction_axis:388dfe41a433ce61,Folic acid,156,135
+food_prediction_axis:2d6f41841f59805f,Fructose,157,136
+food_prediction_axis:063a78c2b9608800,Galactose,158,137
+food_prediction_axis:b24c4758d25df75f,Glucose,159,138
+food_prediction_axis:2e9c1f556075f34c,Glutamic acid,160,139
+food_prediction_axis:982bc8aed4d7c3b7,Glycine,161,140
+food_prediction_axis:b7bea31376865356,Glycogen,162,141
+food_prediction_axis:536cc4addc30e18a,Heneicosapentaenoic acid (21:5),163,142
+food_prediction_axis:4d9cef92b15e6b19,Heptadecanoic acid (17:0),164,143
+food_prediction_axis:d0d94909081d2915,Heptadecenoic acid (17:1; isomer unspecified),165,144
+food_prediction_axis:539ab4dae51fb89a,Hexadecanoic acid (16:0),166,145
+food_prediction_axis:3f62a8c657ce6e91,Hexadecenoic acid (16:1; cis/trans unspecified),167,146
+food_prediction_axis:ee472d23ce20e448,Hexanoic acid (6:0),168,147
+food_prediction_axis:ccfbfa3f2e13d229,Histidine,169,148
+food_prediction_axis:79fc2bf4c81b0f01,Hydroxyproline,170,149
+food_prediction_axis:f266479a0f2be3fd,Insoluble dietary fibers,171,150
+food_prediction_axis:09dd23b950a231a2,Iron,172,151
+food_prediction_axis:9363c5c13ece51c7,Isoleucine,173,152
+food_prediction_axis:d556b90c1a05a8b9,Isomeric linoleic acids (18:2),174,153
+food_prediction_axis:724a5d409f355365,Isomeric linolenic acids (18:3),175,154
+food_prediction_axis:0788e3ad4faf88f1,Lactose,176,155
+food_prediction_axis:47cbf82a41c0c776,Leucine,177,156
+food_prediction_axis:08810083123b67e7,Lignin,178,157
+food_prediction_axis:9d61a733eb440d4c,Linoleic acid (18:2n-6),179,158
+food_prediction_axis:9da7d16045cdad48,Lutein + zeaxanthin,180,159
+food_prediction_axis:c666ca2135388170,Lycopene,181,160
+food_prediction_axis:9c5925c6ef552cc2,Lysine,182,161
+food_prediction_axis:c4ae5b45d70f51e1,Magnesium,183,162
+food_prediction_axis:bf60f43d8d8912be,Maltose,184,163
+food_prediction_axis:82874c45c6956912,Manganese,185,164
+food_prediction_axis:ef50808889dbf9ba,Mannitol,186,165
+food_prediction_axis:53d0b4a4cb57ede9,Menaquinone-4,187,166
+food_prediction_axis:80c03895f2a3fade,Methionine,188,167
+food_prediction_axis:a78ff9e88c90d443,Molybdenum,189,168
+food_prediction_axis:846a448774946ff1,Niacin,190,169
+food_prediction_axis:5a553f7aac597141,Nicotinic acid,191,170
+food_prediction_axis:107a1e9968f781ce,Octadecadienoic acid (18:2; isomer unspecified),192,171
+food_prediction_axis:42675a7654fb76f0,Octadecanoic acid (18:0),193,172
+food_prediction_axis:feef1eb7f146b97e,Octadecatetraenoic acid (18:4; isomer unspecified),194,173
+food_prediction_axis:2aafa2b6f6b9078a,Octadecatrienoic acid (18:3; isomer unspecified),195,174
+food_prediction_axis:5c7a35fbdec2ae9b,Octadecenoic acid (18:1; cis/trans unspecified),196,175
+food_prediction_axis:a72178c2f3a7be20,Octanoic acid (8:0),197,176
+food_prediction_axis:37f412e42dc8c3a6,Pantothenic acid (vitamin B5),198,177
+food_prediction_axis:10d4e9a18324f72d,Pentadecanoic acid (15:0),199,178
+food_prediction_axis:25c3f66dbdca6e79,Pentadecenoic acid (15:1; isomer unspecified),200,179
+food_prediction_axis:a746e173fd3c9ea1,Phenylalanine,201,180
+food_prediction_axis:1f272374ba920938,Phosphorus,202,181
+food_prediction_axis:8f41408669782c92,Phytosterols,203,182
+food_prediction_axis:ad2d5af0679197f7,Potassium,204,183
+food_prediction_axis:624ff4f6b1d1abbd,Proline,205,184
+food_prediction_axis:b8ea6435e461b83d,"Protein, total",206,185
+food_prediction_axis:edc9e063ef476623,Retinol,207,186
+food_prediction_axis:1d88e131056c2eb9,Riboflavin (vitamin B2),208,187
+food_prediction_axis:f41877b2ead0197e,"Selenium, Se",209,188
+food_prediction_axis:28e420ed22e26046,Serine,210,189
+food_prediction_axis:ca67907e4a92711a,Sodium,211,190
+food_prediction_axis:71566222a2a81a5a,Sorbitol,212,191
+food_prediction_axis:5c2d3799d4770d60,Starch,213,192
+food_prediction_axis:f9f2a14e7c511ae4,Stearidonic acid,214,193
+food_prediction_axis:dfffa7cc92f46cf3,Stigmasterol,215,194
+food_prediction_axis:15361b171f2344ee,Sucrose,216,195
+food_prediction_axis:4d0de1fea4017ee5,"Sugars, total",217,196
+food_prediction_axis:cc9d412141b00584,Sulfur,218,197
+food_prediction_axis:34e39bf5ebce6e5e,Tetracosanoic acid (24:0),219,198
+food_prediction_axis:957406ac706e6165,Tetradecanoic acid (14:0),220,199
+food_prediction_axis:5daf65b70c15f6b6,Tetradecenoic acid (14:1; isomer unspecified),221,200
+food_prediction_axis:6cc39c623e0e6721,Thiamin (vitamin B1),222,201
+food_prediction_axis:113880856b438774,Threonine,223,202
+food_prediction_axis:f30addaf29162fc5,"Tocopherol, beta",224,203
+food_prediction_axis:86f7f2bc8c49b00d,"Tocopherol, delta",225,204
+food_prediction_axis:aff9a648a70e03e7,"Tocopherol, gamma",226,205
+food_prediction_axis:8853509fcf1e4ff2,"Tocotrienol, alpha",227,206
+food_prediction_axis:9f68976b1119c8b5,"Tocotrienol, beta",228,207
+food_prediction_axis:e4d7bb93d226515d,"Tocotrienol, delta",229,208
+food_prediction_axis:7c4612482bc2ff2e,"Tocotrienol, gamma",230,209
+food_prediction_axis:c0eec953792af56f,Tridecanoic acid (13:0),231,210
+food_prediction_axis:c8381e45536831ac,Tryptophan,232,211
+food_prediction_axis:23a6afcade890ac4,Tyrosine,233,212
+food_prediction_axis:9be22121141e4a9f,Valine,234,213
+food_prediction_axis:2e807a7169279c61,Vitamin B6 - Pyridoxin,235,214
+food_prediction_axis:f36db5dc93bff154,Vitamin D (D2 + D3),236,215
+food_prediction_axis:ef71076683f57c1f,Vitamin D2 (ergocalciferol),237,216
+food_prediction_axis:71d46140cd00ea29,Water,238,217
+food_prediction_axis:a254e90181db792a,Xylitol,239,
+food_prediction_axis:08f7f6fe051692d9,Zinc,240,218
+food_prediction_axis:1da2f739e39a7303,"cis,cis-Eicosadienoic acid (20:2n-6)",241,219
+food_prediction_axis:5f32dec5b53a70fb,cis-Docosenoic acid (22:1 cis),242,220
+food_prediction_axis:380131d2bc1a380c,cis-Hexadecenoic acid (16:1 cis),243,221
+food_prediction_axis:8fd899053e59d0fc,cis-Octadecenoic acid (18:1 cis),244,222
+food_prediction_axis:4ff7e282a5d1ee3f,cis-Tetracosenoic acid (24:1 cis),245,223
+food_prediction_axis:3f53588cb3878c31,"trans,trans-Linoleic acid (18:2 trans,trans)",246,224
+food_prediction_axis:606583762c53d05a,trans-Docosenoic acid (22:1 trans),247,225
+food_prediction_axis:686a096e5332b794,trans-Hexadecenoic acid (16:1 trans),248,226
+food_prediction_axis:2ea19ac82f9d85de,trans-Linoleic acid (18:2; isomer unspecified),249,227
+food_prediction_axis:d718b7a1d8c919c5,trans-Octadecenoic acid (18:1 trans),250,228
