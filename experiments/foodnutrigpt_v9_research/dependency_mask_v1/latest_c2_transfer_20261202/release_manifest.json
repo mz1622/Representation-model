@@ -1,0 +1,271 @@
+{
+  "version": "latest_c2_transfer_20261202",
+  "parent_research_commit": "95911621794a4a88e9f1bf51290fd7d147f9aa71",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 110,
+      "sha256": "46a72f8cf3f7a71593c8e69077abd2d21f49b1ad9e93faa0169a93ff23120375"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 273,
+      "sha256": "cee35e477452b48f843d27ea7cb458751c384ad378d1ebdad5a9e9b4f26b7756"
+    },
+    {
+      "path": "axis_metrics/sparse_axis_metrics_10_0.csv",
+      "bytes": 12392,
+      "sha256": "23f6378fe0dddc5a1e00b10f48c6f42a6f57018815f7ab2acc449d0e0b5d2569"
+    },
+    {
+      "path": "axis_metrics/sparse_axis_metrics_10_1.csv",
+      "bytes": 12399,
+      "sha256": "4df443de4a61a64ef79804cce3ed1ceb244d1103fe33ed15d5e6c2979a504258"
+    },
+    {
+      "path": "axis_metrics/sparse_axis_metrics_10_2.csv",
+      "bytes": 12400,
+      "sha256": "af3ec0da639d9b7db367154f0144192672f520ae0a230fa2e66d7fe8e0bd92e4"
+    },
+    {
+      "path": "axis_metrics/sparse_axis_metrics_20_0.csv",
+      "bytes": 12462,
+      "sha256": "32c13370d2e50c8e3c7e6c9845c651e9b343b547fbd8d6159e59cc6c139ad204"
+    },
+    {
+      "path": "axis_metrics/sparse_axis_metrics_20_1.csv",
+      "bytes": 12443,
+      "sha256": "cca50087c40809ccc2407922c8c093f0714635dac32199238dbd578f0f5fb299"
+    },
+    {
+      "path": "axis_metrics/sparse_axis_metrics_20_2.csv",
+      "bytes": 12441,
+      "sha256": "5661c2b798793764476740e3ba368d6327f7918defa98b6af225d63d05a296d1"
+    },
+    {
+      "path": "axis_metrics/sparse_axis_metrics_40_0.csv",
+      "bytes": 12495,
+      "sha256": "dad96ecd5933097c7ebe991496257d276f557c0640e3767a9b6d367ebe3ff3d7"
+    },
+    {
+      "path": "axis_metrics/sparse_axis_metrics_40_1.csv",
+      "bytes": 12491,
+      "sha256": "240aa9822801879b50c6d6daa195cabdb4eaf48667294c9c77dc490701bf50c3"
+    },
+    {
+      "path": "axis_metrics/sparse_axis_metrics_40_2.csv",
+      "bytes": 12478,
+      "sha256": "52a4b5951946462acf33c01b2dcf71cb2297864f855cd0c52ac3ce6908734681"
+    },
+    {
+      "path": "axis_metrics/sparse_axis_metrics_5_0.csv",
+      "bytes": 12365,
+      "sha256": "231f87d783e8b7cca75caba427e4266d7d9914ffab7aa6f9f7977551276fe638"
+    },
+    {
+      "path": "axis_metrics/sparse_axis_metrics_5_1.csv",
+      "bytes": 12387,
+      "sha256": "ca1f2a8061d3fab65993cfc79693babc5731b4044bba1323b761a88a3b4a0800"
+    },
+    {
+      "path": "axis_metrics/sparse_axis_metrics_5_2.csv",
+      "bytes": 12359,
+      "sha256": "d68e43d0e68b36b1624a19828971bb50e39adfd623bec8d9de207c72796f9a25"
+    },
+    {
+      "path": "axis_metrics/sparse_axis_metrics_all_-1.csv",
+      "bytes": 12520,
+      "sha256": "0b86a2ecc19d754ec5e2d88ea1ab6832ae91c7f135d9eaf764bc93494378e02d"
+    },
+    {
+      "path": "axis_metrics/taiwan_axis_metrics_0.csv",
+      "bytes": 5358,
+      "sha256": "42e95222e6351cab522496ced88a7c12884bd14570be3a74388649e061bfd495"
+    },
+    {
+      "path": "axis_metrics/taiwan_axis_metrics_128.csv",
+      "bytes": 5318,
+      "sha256": "301419492e8f58cc1501280ada8708bcde92145ea53da8361759515219af3497"
+    },
+    {
+      "path": "axis_metrics/taiwan_axis_metrics_32.csv",
+      "bytes": 5354,
+      "sha256": "13599f29754765cb95f8e3accbca2f44d7cfc23137fdff4ea706b9768968ebce"
+    },
+    {
+      "path": "axis_metrics/taiwan_axis_metrics_8.csv",
+      "bytes": 5316,
+      "sha256": "8ee2ea9c01a0612f84d7894f6ebe296b5d4fb50eec50a88120fff7d54d148ecf"
+    },
+    {
+      "path": "baseline_provenance.json",
+      "bytes": 1251,
+      "sha256": "6855e6537dfa8824168b5a978ba42bbfe22923ad07eae7d9600a159bcd727733"
+    },
+    {
+      "path": "code/evaluate_latest_c2_sparse_v1.py",
+      "bytes": 6712,
+      "sha256": "01d8d54b03ef28994fc2edc9aee0e5aaa94697fcd527ccdb937e393218cb2800"
+    },
+    {
+      "path": "code/evaluate_latest_c2_taiwan_v1.py",
+      "bytes": 8221,
+      "sha256": "d2e2d78f9bee90ed5f7a8103f9274ddc21d75e9cb532954356f537a36538f970"
+    },
+    {
+      "path": "code/snapshot/scripts/run_balanced_dependency_sparse_v1.py",
+      "bytes": 11291,
+      "sha256": "fe9d9cbf02a8494f815018cb28295f67ec1353c5acc1e3be434ecd4c8c46eacb"
+    },
+    {
+      "path": "code/snapshot/scripts/run_dependency_mask_sparse_observation_v2.py",
+      "bytes": 8927,
+      "sha256": "2195fc0a07045341f2efc28a8f5216a089f6838dd437f27dfb57e961f9d640f7"
+    },
+    {
+      "path": "code/snapshot/scripts/run_taiwan_deduplicated_v5_finetune_v1.py",
+      "bytes": 11017,
+      "sha256": "1b31122c8ab506a0f17213628746782082217d7d64986aef5331f2218c5a9fac"
+    },
+    {
+      "path": "code/snapshot/src/foodcomp/__init__.py",
+      "bytes": 143,
+      "sha256": "06979532308daa0bd5526c4f7a211adbac20d35e67fa3fbe3e1fb841275a6902"
+    },
+    {
+      "path": "code/snapshot/src/foodcomp/dependency_mask_analysis_v1.py",
+      "bytes": 11036,
+      "sha256": "6e3d08a20512203cbd99d6bdb8f128b943fe9438a39afdb2cfca7d7ff8831b61"
+    },
+    {
+      "path": "code/snapshot/src/foodcomp/dependency_mask_v1.py",
+      "bytes": 13371,
+      "sha256": "f6b9460adb7eefc3b000b0b1b7f4eebbea7eee8f6a8485294e6cf40a355b598d"
+    },
+    {
+      "path": "code/snapshot/src/foodcomp/research_dependency_mask_v1.py",
+      "bytes": 23456,
+      "sha256": "685c12bc5d5a879004f9245997ce09ca308642b7a650495d014b3a586fc317a0"
+    },
+    {
+      "path": "code/snapshot/src/foodcomp/research_no_foodname_v1.py",
+      "bytes": 13028,
+      "sha256": "cb7519d27bb055ef784e85552ce8e0fdfdfe1704ac479176659dd51770fdafcc"
+    },
+    {
+      "path": "code/snapshot/src/foodcomp/research_no_foodname_v16.py",
+      "bytes": 8049,
+      "sha256": "d497f3d3594d2e63c8e98e63a71871e09eb2e68a85f4f9f184f4f71803d52a60"
+    },
+    {
+      "path": "code/snapshot/src/foodcomp/research_no_foodname_v7.py",
+      "bytes": 5106,
+      "sha256": "554c37ca9da28a5b3dd56ede7c791f6079e4cc653868bb25c19c784cb2cc63cb"
+    },
+    {
+      "path": "code/snapshot/src/foodcomp/research_r0.py",
+      "bytes": 18733,
+      "sha256": "076a8474e0709aa6788a655807ed0644114bf5253c233949b7182d1a5d7453d2"
+    },
+    {
+      "path": "code/snapshot/src/foodcomp/taiwan_deduplicated_v1.py",
+      "bytes": 5575,
+      "sha256": "c67a0021d2a660dc49d8569e3943fde82a4441a5f3d212c070e27c085976ea80"
+    },
+    {
+      "path": "code/snapshot_manifest.json",
+      "bytes": 3758,
+      "sha256": "4e4cac745258e9c0a5fd06ade962dd609bf05239e3d7acb2c455bdf2e733a307"
+    },
+    {
+      "path": "code/summarize_latest_c2_transfer_v1.py",
+      "bytes": 7526,
+      "sha256": "349e150a89b1ac95f6a011327037a5ed97c587542a5162538d255616e9e5cbf1"
+    },
+    {
+      "path": "fewer_observations_comparison.csv",
+      "bytes": 795,
+      "sha256": "3bd6ba6a5d39dee2e7033a2dce5dfb6bcdc34b534d49c2c019f6fdb7a7c5bac3"
+    },
+    {
+      "path": "fewer_observations_manifest.json",
+      "bytes": 1124,
+      "sha256": "625bff198fe5b4bb3e045a9aca5e6331e585d465227ed5a421221cd0aa15b78b"
+    },
+    {
+      "path": "fewer_observations_runs.csv",
+      "bytes": 856,
+      "sha256": "21fead887e4a371c3e3e8feee98aa0aea0bcb748d93165da706c09cb6942d2c0"
+    },
+    {
+      "path": "figures/fewer_observations.png",
+      "bytes": 179453,
+      "sha256": "eb6b89087380244b5705cccbd34ccbebe0d4ff6bda1694d4c534c017430a5ec0"
+    },
+    {
+      "path": "figures/fewer_observations.svg",
+      "bytes": 38510,
+      "sha256": "37c082307abf8ff6d12f32769409d47dcfd7e9bc30c61a990a7bbf6d97874b55"
+    },
+    {
+      "path": "figures/taiwan_zero_few_shot.png",
+      "bytes": 195137,
+      "sha256": "32ca49b6a485bd44a37a20e5859b8ef000c11634187bb4ae13cba9d1799c132b"
+    },
+    {
+      "path": "figures/taiwan_zero_few_shot.svg",
+      "bytes": 52088,
+      "sha256": "b9c5ea63ecf0bc41e2866f80d39dace82879f7486e4b89b919954eff9dafdbbe"
+    },
+    {
+      "path": "latest_fewer_observations.csv",
+      "bytes": 358,
+      "sha256": "71089cd3b434291061469d24af9351d4129b22884139695fd19eae359c497f4e"
+    },
+    {
+      "path": "latest_taiwan_results.csv",
+      "bytes": 242,
+      "sha256": "a31e90a6c2cd7035495de32d16bb2c288671cc5f9b2bd5deb444e02d864d571f"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6539,
+      "sha256": "7aa0d833accaf26a1b129d285424ddb02e21c91b4575fd8bece7652ab9dd4e80"
+    },
+    {
+      "path": "release_verification.json",
+      "bytes": 496,
+      "sha256": "b330d1223dc3c6d65006d11c51194be17b549a4eb079d17aad04991c6bec3dc3"
+    },
+    {
+      "path": "results.json",
+      "bytes": 4086,
+      "sha256": "3181d3efc5b1d8799b0d929e6e1e8bf2b43b1b1d3f4bdccbf34e2eedcdb6cfdf"
+    },
+    {
+      "path": "taiwan_comparison.csv",
+      "bytes": 928,
+      "sha256": "ffc3ef8378859b5eacb1a5372f38ea96f1ec006455e5b4f6946fd88363711f22"
+    },
+    {
+      "path": "taiwan_manifest.json",
+      "bytes": 2971,
+      "sha256": "bae044802cc150f3961cb89f5dccff44aa9aba1fa3bb3e92c3ea60ace74677c1"
+    },
+    {
+      "path": "training_history/training_history_128.csv",
+      "bytes": 892,
+      "sha256": "6cad8ad9aa34e16ebd9acdf14466ee42916d0d500e089eb819b397a8572c93fa"
+    },
+    {
+      "path": "training_history/training_history_32.csv",
+      "bytes": 887,
+      "sha256": "94fa90979c0ea0475f2296fd32e778ee562e7d625f07835482f01e18ca59422b"
+    },
+    {
+      "path": "training_history/training_history_8.csv",
+      "bytes": 888,
+      "sha256": "f5ce8cf635adbef928cf711bd9bec9d399efd3b9d2177d196bcdaab2b2cbefc9"
+    }
+  ]
+}

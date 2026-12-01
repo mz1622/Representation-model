@@ -1,0 +1,28 @@
+{
+  "baseline_estimators_retrained_this_release": false,
+  "inputs": [
+    {
+      "project_relative_path": "paper/results/knn_distance_seed20261027_20261120_v3_sparse.csv",
+      "sha256": "76c0e596574971dfb92523de7c568f698175087c89aaa2d973bc1c7d98c64f98"
+    },
+    {
+      "project_relative_path": "paper/results/knn_distance_seed20261027_20261120_v3_few_shots.csv",
+      "sha256": "3a5579dcda65c0001602ca656909427bdad07189a03c893ab8623b0e03d07f3d"
+    },
+    {
+      "project_relative_path": "paper/results/knn_distance_seed20261027_20261120_v3_manifest.json",
+      "sha256": "13e24b9827b6d1318ecea810eeb832769dc8ff1071a86ae894b402a04ddd8920"
+    },
+    {
+      "project_relative_path": "paper/results/validation_complete_seed20261027_20261120.csv",
+      "sha256": "a2f87249b9a9058b60aec6f17acf778a9f3485951378f8cd18e4bf8e95da7fef"
+    }
+  ],
+  "data_manifest_sha256": "f2e492a7fc06256ce1aba2e9bb653019ecc7e29930138d650fb3080c94a4aece",
+  "split_sha256": "0693e1202767c2faa884dda88b64d75f26e96e5bd627afe9254379040cda7f87",
+  "policy_manifest_sha256": "28e859bc91c33ce22f40edb5160cf09f4662b6ccec2142c1376aff61db82e9b5",
+  "comparison_files": [
+    "fewer_observations_comparison.csv",
+    "taiwan_comparison.csv"
+  ]
+}

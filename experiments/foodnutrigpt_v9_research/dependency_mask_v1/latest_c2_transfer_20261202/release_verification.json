@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "sparse_cases": 13,
+  "sparse_axes_per_case": 187,
+  "taiwan_cases": 4,
+  "taiwan_axes_per_case": 80,
+  "fewshot_training_runs": 3,
+  "epochs_per_fewshot_run": 20,
+  "code_parses": true,
+  "local_code_imports_resolved": true,
+  "csv_outputs_are_aggregate_only": true,
+  "weights_raw_food_data_and_individual_predictions_included": false,
+  "figures_reproduced_from_published_csv": true,
+  "reproduced_png_pixels_identical": true,
+  "svg_xml_valid": true
+}

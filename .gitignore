@@ -116,3 +116,7 @@ experiments/foodnutrigpt_v9_research/dependency_mask_v1/paper_tree_external_v1/a
 # Aggregate GFRP results and matched UMAP figures. A local allowlist excludes caches.
 !experiments/foodnutrigpt_v9_research/dependency_mask_v1/gfrp_loss_comparison_20261201/
 !experiments/foodnutrigpt_v9_research/dependency_mask_v1/gfrp_loss_comparison_20261201/**
+
+# Aggregate sparse-observation and Taiwan transfer results for the latest model.
+!experiments/foodnutrigpt_v9_research/dependency_mask_v1/latest_c2_transfer_20261202/
+!experiments/foodnutrigpt_v9_research/dependency_mask_v1/latest_c2_transfer_20261202/**

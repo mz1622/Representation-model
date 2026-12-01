@@ -1,0 +1,29 @@
+{
+  "status": "complete",
+  "checkpoint_sha256": "3cd4c21056cc2d9533057c18807f87a817de8dd6b20bd1e95fe87b1bb903602d",
+  "checkpoint_epoch": 10,
+  "prediction_readout": "second-pass target-token GEP",
+  "profiles": 7452,
+  "jobs": 209930,
+  "axes": 187,
+  "data_sha256": "f2e492a7fc06256ce1aba2e9bb653019ecc7e29930138d650fb3080c94a4aece",
+  "split_sha256": "0693e1202767c2faa884dda88b64d75f26e96e5bd627afe9254379040cda7f87",
+  "mask_sha256": "28e859bc91c33ce22f40edb5160cf09f4662b6ccec2142c1376aff61db82e9b5",
+  "budgets": [
+    5,
+    10,
+    20,
+    40,
+    "all"
+  ],
+  "finite_mask_repeats": 3,
+  "mask_rule": "same visible_for_repeat function and profile-axis order as the full external paper analysis",
+  "profile_selection": "all profiles with an observed target, including zero visible context",
+  "code_sha256": "01d8d54b03ef28994fc2edc9aee0e5aaa94697fcd527ccdb937e393218cb2800",
+  "all_recomputed_minus_main_result": {
+    "mae": 0.0,
+    "rmse": 0.0
+  },
+  "job_keys_sha256": "9aac749ba3679cd3a66976efe083f74cb3dac618c1b6086972290aacaad34231",
+  "elapsed_seconds": 101.42199999999957
+}

@@ -1,0 +1,91 @@
+{
+  "status": "complete",
+  "checkpoint_sha256": "3cd4c21056cc2d9533057c18807f87a817de8dd6b20bd1e95fe87b1bb903602d",
+  "checkpoint_epoch": 10,
+  "prediction_readout": "second-pass target-token GEP",
+  "data_sha256": "f2e492a7fc06256ce1aba2e9bb653019ecc7e29930138d650fb3080c94a4aece",
+  "mask_sha256": "28e859bc91c33ce22f40edb5160cf09f4662b6ccec2142c1376aff61db82e9b5",
+  "overlap_ledger_sha256": "0155ea74f6da9c2682c405cb4c3f2dde02b8531503046ac45a6e7e825679e9af",
+  "clean_profiles": 691,
+  "test_profiles": 500,
+  "fewshot_pool_profiles": 191,
+  "axes": 80,
+  "jobs": 29814,
+  "test_rows_sha256": "190251517cc6546963a17e45020a960351d1e0409642867073cf1230fe6436bc",
+  "fewshot_subset_hashes": {
+    "8": "144619bf43bfad9bd75042e7aa190c1d8360fa6eb17b42f30efe711300e0c33a",
+    "32": "e8d24c8a0b0b4497fb3dbc4563f07035c26ef8a296c4cba0dcc9166d1e12b8bf",
+    "128": "aab7e7f660c5a4db2734439cefbb6074fa4d1d96b5afa2dd8c6523fd83671429"
+  },
+  "shots": [
+    0,
+    8,
+    32,
+    128
+  ],
+  "fine_tuning": {
+    "epochs": 20,
+    "optimizer": "AdamW",
+    "learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "gradient_clip_norm": 1,
+    "batch_size": 128,
+    "objective": "0.5 first-pass GEP MAE + 0.5 second-pass GEP MAE, axis-balanced",
+    "auxiliary_gepc_loss_used": false,
+    "normalization": "frozen original training scales",
+    "checkpoint_selection": "fixed final fine-tuning epoch 20",
+    "independent_restart_for_each_shot_count": true,
+    "test_used_for_training_or_selection": false
+  },
+  "training_runs_per_shot_count": 1,
+  "code_sha256": "d2e2d78f9bee90ed5f7a8103f9274ddc21d75e9cb532954356f537a36538f970",
+  "restored_reference_metric_differences": {
+    "mae": 1.1102230246251565e-16,
+    "rmse": 0.0
+  },
+  "results": [
+    {
+      "shots": 0,
+      "mae": 0.1916153043853846,
+      "rmse": 0.36546087896456786,
+      "training_profiles": 0,
+      "training_jobs": 0
+    },
+    {
+      "shots": 8,
+      "mae": 0.18522161225235512,
+      "rmse": 0.3645537953873679,
+      "training_profiles": 8,
+      "training_jobs": 499
+    },
+    {
+      "shots": 32,
+      "mae": 0.18039618837648863,
+      "rmse": 0.3562268085384004,
+      "training_profiles": 32,
+      "training_jobs": 2018
+    },
+    {
+      "shots": 128,
+      "mae": 0.17073530451919122,
+      "rmse": 0.3457198441614153,
+      "training_profiles": 128,
+      "training_jobs": 7763
+    }
+  ],
+  "fine_tuned_checkpoints": {
+    "8": {
+      "sha256": "6ecfd6cf6ac2bcf10b8a8e91b2ec27c3c29ab3933440ff31ba7c961d2a372842",
+      "filename": "fewshot_8_final.pt"
+    },
+    "32": {
+      "sha256": "a2b252b1d45ec8bbe11492d83c7f341d50d8a530dc98e72faa890e504c3b1a35",
+      "filename": "fewshot_32_final.pt"
+    },
+    "128": {
+      "sha256": "1462f0287baa6c46886b7539068e45ae546e73d17df8498cb5dfdab380066d38",
+      "filename": "fewshot_128_final.pt"
+    }
+  },
+  "elapsed_seconds": 107.46900000000005
+}

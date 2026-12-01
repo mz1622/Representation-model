@@ -1,0 +1,80 @@
+{
+  "files": [
+    {
+      "path": "code/evaluate_latest_c2_sparse_v1.py",
+      "origin": "project_source/scripts/evaluate_latest_c2_sparse_v1.py",
+      "sha256": "01d8d54b03ef28994fc2edc9aee0e5aaa94697fcd527ccdb937e393218cb2800"
+    },
+    {
+      "path": "code/evaluate_latest_c2_taiwan_v1.py",
+      "origin": "project_source/scripts/evaluate_latest_c2_taiwan_v1.py",
+      "sha256": "d2e2d78f9bee90ed5f7a8103f9274ddc21d75e9cb532954356f537a36538f970"
+    },
+    {
+      "path": "code/snapshot/scripts/run_balanced_dependency_sparse_v1.py",
+      "origin": "training_source_v1/scripts/run_balanced_dependency_sparse_v1.py",
+      "sha256": "fe9d9cbf02a8494f815018cb28295f67ec1353c5acc1e3be434ecd4c8c46eacb"
+    },
+    {
+      "path": "code/snapshot/scripts/run_dependency_mask_sparse_observation_v2.py",
+      "origin": "training_source_v1/scripts/run_dependency_mask_sparse_observation_v2.py",
+      "sha256": "2195fc0a07045341f2efc28a8f5216a089f6838dd437f27dfb57e961f9d640f7"
+    },
+    {
+      "path": "code/snapshot/scripts/run_taiwan_deduplicated_v5_finetune_v1.py",
+      "origin": "training_source_v1/scripts/run_taiwan_deduplicated_v5_finetune_v1.py",
+      "sha256": "1b31122c8ab506a0f17213628746782082217d7d64986aef5331f2218c5a9fac"
+    },
+    {
+      "path": "code/snapshot/src/foodcomp/__init__.py",
+      "origin": "training_source_v1/src/foodcomp/__init__.py",
+      "sha256": "06979532308daa0bd5526c4f7a211adbac20d35e67fa3fbe3e1fb841275a6902"
+    },
+    {
+      "path": "code/snapshot/src/foodcomp/dependency_mask_analysis_v1.py",
+      "origin": "training_source_v1/src/foodcomp/dependency_mask_analysis_v1.py",
+      "sha256": "6e3d08a20512203cbd99d6bdb8f128b943fe9438a39afdb2cfca7d7ff8831b61"
+    },
+    {
+      "path": "code/snapshot/src/foodcomp/dependency_mask_v1.py",
+      "origin": "training_source_v1/src/foodcomp/dependency_mask_v1.py",
+      "sha256": "f6b9460adb7eefc3b000b0b1b7f4eebbea7eee8f6a8485294e6cf40a355b598d"
+    },
+    {
+      "path": "code/snapshot/src/foodcomp/research_dependency_mask_v1.py",
+      "origin": "training_source_v1/src/foodcomp/research_dependency_mask_v1.py",
+      "sha256": "685c12bc5d5a879004f9245997ce09ca308642b7a650495d014b3a586fc317a0"
+    },
+    {
+      "path": "code/snapshot/src/foodcomp/research_no_foodname_v1.py",
+      "origin": "training_source_v1/src/foodcomp/research_no_foodname_v1.py",
+      "sha256": "cb7519d27bb055ef784e85552ce8e0fdfdfe1704ac479176659dd51770fdafcc"
+    },
+    {
+      "path": "code/snapshot/src/foodcomp/research_no_foodname_v16.py",
+      "origin": "training_source_v1/src/foodcomp/research_no_foodname_v16.py",
+      "sha256": "d497f3d3594d2e63c8e98e63a71871e09eb2e68a85f4f9f184f4f71803d52a60"
+    },
+    {
+      "path": "code/snapshot/src/foodcomp/research_no_foodname_v7.py",
+      "origin": "training_source_v1/src/foodcomp/research_no_foodname_v7.py",
+      "sha256": "554c37ca9da28a5b3dd56ede7c791f6079e4cc653868bb25c19c784cb2cc63cb"
+    },
+    {
+      "path": "code/snapshot/src/foodcomp/research_r0.py",
+      "origin": "training_source_v1/src/foodcomp/research_r0.py",
+      "sha256": "076a8474e0709aa6788a655807ed0644114bf5253c233949b7182d1a5d7453d2"
+    },
+    {
+      "path": "code/snapshot/src/foodcomp/taiwan_deduplicated_v1.py",
+      "origin": "training_source_v1/src/foodcomp/taiwan_deduplicated_v1.py",
+      "sha256": "c67a0021d2a660dc49d8569e3943fde82a4441a5f3d212c070e27c085976ea80"
+    },
+    {
+      "path": "code/summarize_latest_c2_transfer_v1.py",
+      "origin": "project_source/scripts/summarize_latest_c2_transfer_v1.py",
+      "sha256": "349e150a89b1ac95f6a011327037a5ed97c587542a5162538d255616e9e5cbf1"
+    }
+  ],
+  "local_imports_resolved": true
+}
