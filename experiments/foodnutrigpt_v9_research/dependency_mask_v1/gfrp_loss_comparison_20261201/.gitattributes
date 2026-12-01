@@ -1,0 +1,2 @@
+# Preserve file hashes of the captured source and exported analysis artifacts.
+* -text -filter whitespace=cr-at-eol

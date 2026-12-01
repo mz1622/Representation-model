@@ -1,0 +1,29 @@
+{
+  "checkpoint_sha256": "d39a1463a77a30f7aba8e8aade1bb1d7c4f16639663c3bd5e947e646dfbb222f",
+  "parent_checkpoint_sha256": "a6e538cd0569e757b6583a93eee191482ca31515a79f434a935755b434316a39",
+  "epochs_trained": 20,
+  "selected_epoch": 10,
+  "internal_validation_mae": 0.2344503705056709,
+  "verification": {
+    "all_checkpoint_tensors_bitwise_equal": true,
+    "checkpoint_tensor_max_absolute_difference": 0.0,
+    "first_cls_arrays_bitwise_equal": true,
+    "first_cls_max_absolute_difference": 0.0,
+    "metric_absolute_differences": {
+      "mae": 1.9622655167417236e-09,
+      "rmse": 3.014615557184186e-09,
+      "silhouette": 0.0
+    },
+    "tolerance": 1e-06,
+    "metrics_reproduced_within_tolerance": true,
+    "same_selected_epoch": true
+  },
+  "file_verification": {
+    "best_checkpoint_file_identical": true,
+    "final_checkpoint_file_identical": true,
+    "best_checkpoint_sha256": "d39a1463a77a30f7aba8e8aade1bb1d7c4f16639663c3bd5e947e646dfbb222f",
+    "final_checkpoint_sha256": "b3bd08c221ab9cadb376cb50d8f87f555ae2d91395f84065e192a0bb8f3fa212",
+    "all_20_epoch_checkpoints_retained": true,
+    "source_files_unchanged_since_start": true
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "status": "complete",
+  "profiles": 1634,
+  "dimensions": 192,
+  "category_counts": {
+    "Meat, fish & eggs": 561,
+    "Vegetables, legumes & nuts": 429,
+    "Grains & starchy staples": 317,
+    "Sugars & fats": 175,
+    "Dairy & milk": 85,
+    "Fruit & juices": 67
+  },
+  "cohort_sha256": "8a89ce60b1de65f51315fc21635052d642154d69fa14c9f3a9e0717d254a1b8b",
+  "umap": {
+    "n_neighbors": 10,
+    "min_dist": 0.02,
+    "n_components": 2,
+    "metric": "euclidean",
+    "random_state": 20261115,
+    "n_jobs": 1,
+    "low_memory": true,
+    "spread": 1.0,
+    "repulsion_strength": 1.0,
+    "negative_sample_rate": 5,
+    "init": "spectral",
+    "n_epochs": null,
+    "learning_rate": 1.0
+  },
+  "umap_version": "0.5.7",
+  "preprocessing": "per-profile L2 normalization of the 192D representation",
+  "labels_used_for_umap_fitting": false,
+  "coordinates_fit_separately_per_representation": true,
+  "silhouette_space": "original 192D, cosine distance, mean six binary category-versus-rest scores",
+  "representations": {
+    "original_first": {
+      "label": "Original objective | first pass",
+      "silhouette": 0.11108665894995319,
+      "recomputed_silhouette": 0.11108654737472534,
+      "embedding_sha256": "b0e3c5b588695f673853c0dd6dd4b3c0bdd6b92ad81dfb512bc53d2dd0e32ea3"
+    },
+    "original_second": {
+      "label": "Original objective | second pass",
+      "silhouette": 0.06662987771392721,
+      "recomputed_silhouette": 0.06662990897893906,
+      "embedding_sha256": "a19b1a2dca25d87c08200bc7d496233c2efabcf6aa7b36525d18b04dacb39d2a"
+    },
+    "c2_first": {
+      "label": "With 0.25 C2 | first pass",
+      "silhouette": 0.09467945043036624,
+      "recomputed_silhouette": 0.09467941522598267,
+      "embedding_sha256": "708171cdf4fde4165e2b354a97077a8651988fdaa0604790b4d885c443f2142a"
+    },
+    "c2_second": {
+      "label": "With 0.25 C2 | second pass",
+      "silhouette": 0.08898780158401016,
+      "recomputed_silhouette": 0.0889877900481224,
+      "embedding_sha256": "aebfd0c31a4b1bd4d4d4d3f70ba013c7d1823592e18e0c9e264417c1af394a51"
+    },
+    "pca": {
+      "label": "PCA",
+      "silhouette": 0.07513739177271953,
+      "recomputed_silhouette": 0.07513739168643951,
+      "embedding_sha256": "86c372de8e79db01d0d267642c9bda85adbfaf840c8c332589e1c326ab741720"
+    },
+    "random": {
+      "label": "Random",
+      "silhouette": 0.0001418688945918858,
+      "recomputed_silhouette": 0.00014187062333803624,
+      "embedding_sha256": "d6010972703bceb351c96d9663d986fe43695a0393007788136f446d1fdc3985"
+    }
+  },
+  "data_sha256": "f2e492a7fc06256ce1aba2e9bb653019ecc7e29930138d650fb3080c94a4aece",
+  "split_sha256": "0693e1202767c2faa884dda88b64d75f26e96e5bd627afe9254379040cda7f87",
+  "mask_sha256": "28e859bc91c33ce22f40edb5160cf09f4662b6ccec2142c1376aff61db82e9b5"
+}

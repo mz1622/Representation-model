@@ -112,3 +112,7 @@ experiments/foodnutrigpt_v9_research/dependency_mask_v1/paper_tree_external_v1/*
 experiments/foodnutrigpt_v9_research/dependency_mask_v1/paper_tree_external_v1/artifacts/*
 !experiments/foodnutrigpt_v9_research/dependency_mask_v1/paper_tree_external_v1/artifacts/*.csv
 !experiments/foodnutrigpt_v9_research/dependency_mask_v1/paper_tree_external_v1/artifacts/*.json
+
+# Aggregate GFRP results and matched UMAP figures. A local allowlist excludes caches.
+!experiments/foodnutrigpt_v9_research/dependency_mask_v1/gfrp_loss_comparison_20261201/
+!experiments/foodnutrigpt_v9_research/dependency_mask_v1/gfrp_loss_comparison_20261201/**

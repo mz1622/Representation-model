@@ -5,6 +5,14 @@ The model receives standardized food text and optionally observed composition
 values, then reconstructs masked nutrition and food-metabolome axes. The goal is
 not to reproduce a particular database's reporting convention.
 
+## Latest experiments
+
+[GFRP loss comparison and matched UMAP views, December 2026](experiments/foodnutrigpt_v9_research/dependency_mask_v1/gfrp_loss_comparison_20261201/)
+records the original-objective reproduction and the additional second-pass FOOD
+objective on the frozen V5 split, together with a ledger of recent experiments.
+The directory contains aggregate results, figures, plotting coordinates, and
+the training source snapshot.
+
 ## Status
 
 The current completed result is a frozen V8 source-native baseline:

@@ -1,0 +1,16 @@
+*
+!.gitignore
+!.gitattributes
+!README.md
+!*.csv
+!*.csv.gz
+!*.json
+!figures/
+figures/*
+!figures/*.png
+!figures/*.svg
+!code/
+code/**
+!code/**/
+!code/**/*.py
+!code/**/*.json

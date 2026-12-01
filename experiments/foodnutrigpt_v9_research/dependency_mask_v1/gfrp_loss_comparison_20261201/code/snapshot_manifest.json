@@ -1,0 +1,102 @@
+[
+  {
+    "file": "src/foodcomp/__init__.py",
+    "sha256": "06979532308daa0bd5526c4f7a211adbac20d35e67fa3fbe3e1fb841275a6902"
+  },
+  {
+    "file": "src/foodcomp/constants.py",
+    "sha256": "0f38d2c501b53d7dd5f2787432af017cff7a26f6efe26fb7840b886d4cb38b44"
+  },
+  {
+    "file": "scripts/analyze_original_gfrp_quarter_c2_v1.py",
+    "sha256": "103256e0fe3cbb670ae143011714b84e9d55178c0db1d91bd4776e1712147cff"
+  },
+  {
+    "file": "src/foodcomp/research_r0.py",
+    "sha256": "076a8474e0709aa6788a655807ed0644114bf5253c233949b7182d1a5d7453d2"
+  },
+  {
+    "file": "src/foodcomp/research_dependency_mask_v1.py",
+    "sha256": "685c12bc5d5a879004f9245997ce09ca308642b7a650495d014b3a586fc317a0"
+  },
+  {
+    "file": "src/foodcomp/research_no_foodname_v16.py",
+    "sha256": "d497f3d3594d2e63c8e98e63a71871e09eb2e68a85f4f9f184f4f71803d52a60"
+  },
+  {
+    "file": "src/foodcomp/research_no_foodname_v7.py",
+    "sha256": "554c37ca9da28a5b3dd56ede7c791f6079e4cc653868bb25c19c784cb2cc63cb"
+  },
+  {
+    "file": "src/foodcomp/research_no_foodname_v1.py",
+    "sha256": "cb7519d27bb055ef784e85552ce8e0fdfdfe1704ac479176659dd51770fdafcc"
+  },
+  {
+    "file": "src/foodcomp/dependency_mask_v1.py",
+    "sha256": "f6b9460adb7eefc3b000b0b1b7f4eebbea7eee8f6a8485294e6cf40a355b598d"
+  },
+  {
+    "file": "src/foodcomp/dependency_mask_analysis_v1.py",
+    "sha256": "6e3d08a20512203cbd99d6bdb8f128b943fe9438a39afdb2cfca7d7ff8831b61"
+  },
+  {
+    "file": "scripts/analyze_gfrp_training_routes_v1.py",
+    "sha256": "0bda1bfea65985132df938b26f63ebf0ab92fceffcb7159a1ff010d2b70c3a8e"
+  },
+  {
+    "file": "scripts/analyze_macro_n28_representation_silhouette_v1.py",
+    "sha256": "ef41b01ef90ea997fe4ca44b76a1193b051c4fd566f720e7da3d347c622250ec"
+  },
+  {
+    "file": "scripts/analyze_gepc_global_macro_umap_v1.py",
+    "sha256": "1ad015a7f3d25c2638ed9308c255563f8d130881867d4023f2af27fe08fb9982"
+  },
+  {
+    "file": "scripts/plot_dependency_mask_umap_v2.py",
+    "sha256": "04d5298a58511ac5eb889aa2c1362e0eb766cc83eca5307ef9be3041659db60a"
+  },
+  {
+    "file": "src/foodcomp/foodex2_umap_v1.py",
+    "sha256": "69f891e4ec61de073ceabd67ac1b421bdc3768c00b807aefd0d05032ce56d5ec"
+  },
+  {
+    "file": "src/foodcomp/foundation_representation_evidence_v1.py",
+    "sha256": "93072faa5ea6e39a469df4b89aea2381c7cfcb7949002b17adfc729caf8b00f7"
+  },
+  {
+    "file": "scripts/analyze_macro_n28_all_profile_silhouette_v1.py",
+    "sha256": "5312b17e4ec1c29d4da0ad689cd3104983e669e1e577133f21fd098eeccb68de"
+  },
+  {
+    "file": "scripts/analyze_gfrp_umap_grid_v1.py",
+    "sha256": "2d27f63b6568db372c6e5464cc261464540279e9825e458591ec4464e2478ffd"
+  },
+  {
+    "file": "scripts/analyze_original_gfrp_reproduction_v1.py",
+    "sha256": "c7c0fde39656a6401433c78e49041f2a171ff2e4a5763b6a29ce2429a1f93fee"
+  },
+  {
+    "file": "scripts/run_gfrp_four_term_v1.py",
+    "sha256": "0d80fd62743d9624bb6cd65eba7eb16096ce7c97b2df8991181b7f6fef317078"
+  },
+  {
+    "file": "scripts/run_balanced_dependency_gfrp_second_pass_v1.py",
+    "sha256": "216f21ff785c9ac7de5cdf5cc69595e1938aa27a446240ab29e1d059adde216c"
+  },
+  {
+    "file": "scripts/run_gfrp_joint_food_v1.py",
+    "sha256": "fb53d39907211d671a586a1fa7eb96ad497fd1a427e5bb5e497d25b8555e35a8"
+  },
+  {
+    "file": "scripts/run_gfrp_training_routes_v1.py",
+    "sha256": "5f94b5b89b73ad9e86b92a35bbf5dbc659778911ab45f7094d02ae95c6abdc2c"
+  },
+  {
+    "file": "scripts/run_original_gfrp_quarter_c2_v1.py",
+    "sha256": "c18a055d196f20784a67bf460d7ba9e62cd3a8f28d939ab20e10f6d14e56afc4"
+  },
+  {
+    "file": "scripts/run_original_gfrp_reproduction_v1.py",
+    "sha256": "d73ab9e1cd2d3411f446a8967689ffe1c5144059437187c71ecdae88df0c0143"
+  }
+]
