@@ -1,0 +1,85 @@
+{
+  "local_imports_resolved": true,
+  "files": [
+    {
+      "path": "code/compare_development_umap_controls_grid_v1.py",
+      "origin": "project_source/scripts/compare_development_umap_controls_grid_v1.py",
+      "sha256": "498585af56f80050f2d652aab691f756ccdf11de89126530d2c505d0120334fe"
+    },
+    {
+      "path": "code/plot_latest_c2_development_umap_v1.py",
+      "origin": "project_source/scripts/plot_latest_c2_development_umap_v1.py",
+      "sha256": "547d5dcfdb03aff5395b575406c1c0e63f05029b28e90db29bbfc2e62738247e"
+    },
+    {
+      "path": "code/snapshot/paper/figures/build_results_overview_landscape_v1.py",
+      "origin": "paper/figures/build_results_overview_landscape_v1.py",
+      "sha256": "02b78d0b5ce68d964f7c71c21f3f6759e490a4177eadf98abb04e8e325fba6e5"
+    },
+    {
+      "path": "code/snapshot/scripts/analyze_gepc_global_macro_umap_v1.py",
+      "origin": "training_source_v1/scripts/analyze_gepc_global_macro_umap_v1.py",
+      "sha256": "1ad015a7f3d25c2638ed9308c255563f8d130881867d4023f2af27fe08fb9982"
+    },
+    {
+      "path": "code/snapshot/scripts/analyze_macro_n28_representation_silhouette_v1.py",
+      "origin": "training_source_v1/scripts/analyze_macro_n28_representation_silhouette_v1.py",
+      "sha256": "ef41b01ef90ea997fe4ca44b76a1193b051c4fd566f720e7da3d347c622250ec"
+    },
+    {
+      "path": "code/snapshot/scripts/plot_dependency_mask_umap_v2.py",
+      "origin": "training_source_v1/scripts/plot_dependency_mask_umap_v2.py",
+      "sha256": "04d5298a58511ac5eb889aa2c1362e0eb766cc83eca5307ef9be3041659db60a"
+    },
+    {
+      "path": "code/snapshot/src/foodcomp/__init__.py",
+      "origin": "training_source_v1/src/foodcomp/__init__.py",
+      "sha256": "06979532308daa0bd5526c4f7a211adbac20d35e67fa3fbe3e1fb841275a6902"
+    },
+    {
+      "path": "code/snapshot/src/foodcomp/dependency_mask_analysis_v1.py",
+      "origin": "training_source_v1/src/foodcomp/dependency_mask_analysis_v1.py",
+      "sha256": "6e3d08a20512203cbd99d6bdb8f128b943fe9438a39afdb2cfca7d7ff8831b61"
+    },
+    {
+      "path": "code/snapshot/src/foodcomp/dependency_mask_v1.py",
+      "origin": "training_source_v1/src/foodcomp/dependency_mask_v1.py",
+      "sha256": "f6b9460adb7eefc3b000b0b1b7f4eebbea7eee8f6a8485294e6cf40a355b598d"
+    },
+    {
+      "path": "code/snapshot/src/foodcomp/foodex2_umap_v1.py",
+      "origin": "training_source_v1/src/foodcomp/foodex2_umap_v1.py",
+      "sha256": "69f891e4ec61de073ceabd67ac1b421bdc3768c00b807aefd0d05032ce56d5ec"
+    },
+    {
+      "path": "code/snapshot/src/foodcomp/foundation_representation_evidence_v1.py",
+      "origin": "training_source_v1/src/foodcomp/foundation_representation_evidence_v1.py",
+      "sha256": "93072faa5ea6e39a469df4b89aea2381c7cfcb7949002b17adfc729caf8b00f7"
+    },
+    {
+      "path": "code/snapshot/src/foodcomp/research_dependency_mask_v1.py",
+      "origin": "training_source_v1/src/foodcomp/research_dependency_mask_v1.py",
+      "sha256": "685c12bc5d5a879004f9245997ce09ca308642b7a650495d014b3a586fc317a0"
+    },
+    {
+      "path": "code/snapshot/src/foodcomp/research_no_foodname_v1.py",
+      "origin": "training_source_v1/src/foodcomp/research_no_foodname_v1.py",
+      "sha256": "cb7519d27bb055ef784e85552ce8e0fdfdfe1704ac479176659dd51770fdafcc"
+    },
+    {
+      "path": "code/snapshot/src/foodcomp/research_no_foodname_v16.py",
+      "origin": "training_source_v1/src/foodcomp/research_no_foodname_v16.py",
+      "sha256": "d497f3d3594d2e63c8e98e63a71871e09eb2e68a85f4f9f184f4f71803d52a60"
+    },
+    {
+      "path": "code/snapshot/src/foodcomp/research_no_foodname_v7.py",
+      "origin": "training_source_v1/src/foodcomp/research_no_foodname_v7.py",
+      "sha256": "554c37ca9da28a5b3dd56ede7c791f6079e4cc653868bb25c19c784cb2cc63cb"
+    },
+    {
+      "path": "code/snapshot/src/foodcomp/research_r0.py",
+      "origin": "training_source_v1/src/foodcomp/research_r0.py",
+      "sha256": "076a8474e0709aa6788a655807ed0644114bf5253c233949b7182d1a5d7453d2"
+    }
+  ]
+}

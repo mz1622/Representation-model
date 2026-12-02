@@ -1,0 +1,2 @@
+# Preserve source and analysis checksums without line-ending conversion.
+* -text -filter whitespace=cr-at-eol

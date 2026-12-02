@@ -1,0 +1,164 @@
+{
+  "status": "complete",
+  "stage": "complete",
+  "profiles": 14451,
+  "dimensions": 192,
+  "representation_pass": 2,
+  "cohort_sha256": "ea0037ee9c5e3b53ade053d164a84afd8d38015e02ffbaae813a96be8e773b0e",
+  "category_counts": {
+    "Grains & starchy staples": 2816,
+    "Vegetables, legumes & nuts": 3650,
+    "Fruit & juices": 502,
+    "Meat, fish & eggs": 5171,
+    "Dairy & milk": 662,
+    "Sugars & fats": 1650
+  },
+  "included_profiles": {
+    "train": 12804,
+    "internal_validation": 1647,
+    "total": 14451
+  },
+  "checkpoint_sha256": "3cd4c21056cc2d9533057c18807f87a817de8dd6b20bd1e95fe87b1bb903602d",
+  "food_embedding_sha256": "16165a570c5387ffd5474be81b1574bcd00114a6905fa53d16a83eb4c497ceb6",
+  "data_sha256": "f2e492a7fc06256ce1aba2e9bb653019ecc7e29930138d650fb3080c94a4aece",
+  "split_sha256": "0693e1202767c2faa884dda88b64d75f26e96e5bd627afe9254379040cda7f87",
+  "mask_sha256": "28e859bc91c33ce22f40edb5160cf09f4662b6ccec2142c1376aff61db82e9b5",
+  "minimum_observed_axes": 28,
+  "other_or_unlabelled_included": false,
+  "base_umap": {
+    "n_neighbors": 10,
+    "min_dist": 0.02,
+    "n_components": 2,
+    "metric": "euclidean",
+    "random_state": 20261115,
+    "n_jobs": 1,
+    "low_memory": true,
+    "spread": 1.0,
+    "repulsion_strength": 1.0,
+    "negative_sample_rate": 5,
+    "init": "spectral",
+    "n_epochs": null,
+    "learning_rate": 1.0
+  },
+  "umap_version": "0.5.7",
+  "random_seed": 20262115,
+  "grid": {
+    "n_neighbors": [
+      10,
+      30,
+      75,
+      150
+    ],
+    "min_dist": [
+      0.0,
+      0.02,
+      0.1
+    ]
+  },
+  "second_stage_repulsion_and_negative_sample_rate": [
+    [
+      2.0,
+      5
+    ],
+    [
+      4.0,
+      5
+    ],
+    [
+      1.0,
+      15
+    ],
+    [
+      2.0,
+      15
+    ]
+  ],
+  "second_stage_anchor": "highest 2D mean binary one-versus-rest silhouette in the first grid",
+  "ranking": [
+    "mean_ovr_silhouette_2d",
+    "macro_neighbor_purity_15_2d"
+  ],
+  "metric_definition": "exact full-cohort six binary one-versus-rest silhouettes, averaged equally",
+  "training_performed": false,
+  "labels_used_for_umap_fitting": false,
+  "labels_used_for_exploratory_layout_ranking": true,
+  "profile_order_fixed": true,
+  "original_representation_unchanged_during_grid": true,
+  "paper_renderer_sha256": "02b78d0b5ce68d964f7c71c21f3f6759e490a4177eadf98abb04e8e325fba6e5",
+  "code_sha256": "498585af56f80050f2d652aab691f756ccdf11de89126530d2c505d0120334fe",
+  "pca_builder_code_sha256": "ef41b01ef90ea997fe4ca44b76a1193b051c4fd566f720e7da3d347c622250ec",
+  "metric_matches_sklearn_on_validation_arrays": true,
+  "pca": {
+    "fit_profiles": 62040,
+    "fit_uses_training_only": true,
+    "input_features": 458,
+    "components": 192,
+    "missing_values": "training observed normalized-value median including zeros",
+    "standardization": "training-only StandardScaler on filled values, then append unstandardized observation indicators",
+    "solver": "randomized",
+    "iterated_power": 7,
+    "explained_variance_fraction": 0.972295880317688,
+    "embedding_sha256": "192e8aa4a2366be00892d55ec6286338e43e5bc301ec501b430987fd5bac5b3d"
+  },
+  "random": {
+    "distribution": "independent N(0,1), one 192D vector per fixed cohort profile",
+    "embedding_sha256": "261e83e59e1d16d8de1479fbed5f437c375b0b7709bf8e6586fcc5a117176d1f"
+  },
+  "first_grid_best": {
+    "setting": "food_n30_d0",
+    "phase": "neighbour_distance_grid",
+    "n_neighbors": 30,
+    "min_dist": 0.0,
+    "repulsion_strength": 1.0,
+    "negative_sample_rate": 5,
+    "spread": 1.0,
+    "mean_ovr_silhouette_2d": 0.12979192199073467,
+    "macro_neighbor_purity_15_2d": 0.7142387173338042,
+    "seconds": 7.452999999997701
+  },
+  "chosen_setting": {
+    "setting": "food_n30_d0",
+    "phase": "neighbour_distance_grid",
+    "n_neighbors": 30,
+    "min_dist": 0.0,
+    "repulsion_strength": 1.0,
+    "negative_sample_rate": 5,
+    "spread": 1.0,
+    "mean_ovr_silhouette_2d": 0.12979192199073467,
+    "macro_neighbor_purity_15_2d": 0.7142387173338042,
+    "seconds": 7.452999999997701
+  },
+  "chosen_umap": {
+    "n_neighbors": 30,
+    "min_dist": 0.0,
+    "n_components": 2,
+    "metric": "euclidean",
+    "random_state": 20261115,
+    "n_jobs": 1,
+    "low_memory": true,
+    "spread": 1.0,
+    "repulsion_strength": 1.0,
+    "negative_sample_rate": 5,
+    "init": "spectral",
+    "n_epochs": null,
+    "learning_rate": 1.0
+  },
+  "original_space_silhouettes": [
+    {
+      "method": "FoodFormer second pass",
+      "mean_ovr_cosine_silhouette_192d": 0.09444210561870531
+    },
+    {
+      "method": "PCA",
+      "mean_ovr_cosine_silhouette_192d": 0.08741061054223835
+    },
+    {
+      "method": "Random",
+      "mean_ovr_cosine_silhouette_192d": -9.197901458454551e-06
+    }
+  ],
+  "layout_count": 20,
+  "food_layout_count": 16,
+  "original_192d_food_embedding_sha256_after": "16165a570c5387ffd5474be81b1574bcd00114a6905fa53d16a83eb4c497ceb6",
+  "elapsed_seconds": 194.75
+}

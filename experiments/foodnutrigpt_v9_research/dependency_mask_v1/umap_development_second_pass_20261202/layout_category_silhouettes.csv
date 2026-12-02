@@ -1,0 +1,121 @@
+setting,category,silhouette_2d
+food_baseline,Grains & starchy staples,-0.0018535697618919404
+food_baseline,"Vegetables, legumes & nuts",0.1124407019108943
+food_baseline,Fruit & juices,0.12727102722207065
+food_baseline,"Meat, fish & eggs",0.4043038376685897
+food_baseline,Dairy & milk,0.0953813577567582
+food_baseline,Sugars & fats,-0.012448507772807755
+pca_baseline,Grains & starchy staples,0.003858832244475496
+pca_baseline,"Vegetables, legumes & nuts",0.020495726227932092
+pca_baseline,Fruit & juices,0.054716301607499226
+pca_baseline,"Meat, fish & eggs",0.34520099549303557
+pca_baseline,Dairy & milk,0.08857950157837331
+pca_baseline,Sugars & fats,-0.010961963284707098
+random_baseline,Grains & starchy staples,0.003340841960997924
+random_baseline,"Vegetables, legumes & nuts",-0.0016859635889031163
+random_baseline,Fruit & juices,-0.013148069897585187
+random_baseline,"Meat, fish & eggs",0.0017491758139176524
+random_baseline,Dairy & milk,-0.014925823328921919
+random_baseline,Sugars & fats,-0.002725558446058287
+food_n10_d0,Grains & starchy staples,-0.0008063636268014824
+food_n10_d0,"Vegetables, legumes & nuts",0.11437044117037755
+food_n10_d0,Fruit & juices,0.10506411623128213
+food_n10_d0,"Meat, fish & eggs",0.4114738360406479
+food_n10_d0,Dairy & milk,0.11790498711655917
+food_n10_d0,Sugars & fats,-0.0178890046290262
+food_n10_d0.1,Grains & starchy staples,-0.00435248780773655
+food_n10_d0.1,"Vegetables, legumes & nuts",0.1149416911393563
+food_n10_d0.1,Fruit & juices,0.10291970051968913
+food_n10_d0.1,"Meat, fish & eggs",0.40426096226975766
+food_n10_d0.1,Dairy & milk,0.09389959887870901
+food_n10_d0.1,Sugars & fats,-0.022594925013564016
+food_n30_d0,Grains & starchy staples,0.019956472217730063
+food_n30_d0,"Vegetables, legumes & nuts",0.11823673289260887
+food_n30_d0,Fruit & juices,0.13153675987370841
+food_n30_d0,"Meat, fish & eggs",0.4780204158107514
+food_n30_d0,Dairy & milk,0.04281918315275296
+food_n30_d0,Sugars & fats,-0.011818032003143615
+food_n30_d0.02,Grains & starchy staples,0.016362884453028675
+food_n30_d0.02,"Vegetables, legumes & nuts",0.1154534935162552
+food_n30_d0.02,Fruit & juices,0.12688449122538797
+food_n30_d0.02,"Meat, fish & eggs",0.4844999493200913
+food_n30_d0.02,Dairy & milk,0.038039637430682435
+food_n30_d0.02,Sugars & fats,-0.0153216955399562
+food_n30_d0.1,Grains & starchy staples,0.010956504344920211
+food_n30_d0.1,"Vegetables, legumes & nuts",0.11219165955996575
+food_n30_d0.1,Fruit & juices,0.13504702916968417
+food_n30_d0.1,"Meat, fish & eggs",0.47635167052280136
+food_n30_d0.1,Dairy & milk,0.03835649071827659
+food_n30_d0.1,Sugars & fats,-0.02185128906789829
+food_n75_d0,Grains & starchy staples,0.010319552838206939
+food_n75_d0,"Vegetables, legumes & nuts",0.11275756547555085
+food_n75_d0,Fruit & juices,0.07924504958971006
+food_n75_d0,"Meat, fish & eggs",0.5292235420681504
+food_n75_d0,Dairy & milk,-0.010750587210402026
+food_n75_d0,Sugars & fats,0.012823358060506105
+food_n75_d0.02,Grains & starchy staples,0.006920182096144842
+food_n75_d0.02,"Vegetables, legumes & nuts",0.10847252156879915
+food_n75_d0.02,Fruit & juices,0.0813172503532519
+food_n75_d0.02,"Meat, fish & eggs",0.53469973363027
+food_n75_d0.02,Dairy & milk,-0.011531896612709917
+food_n75_d0.02,Sugars & fats,0.0023321011286981472
+food_n75_d0.1,Grains & starchy staples,0.0037476349908675934
+food_n75_d0.1,"Vegetables, legumes & nuts",0.11250698277277461
+food_n75_d0.1,Fruit & juices,0.07213770302129327
+food_n75_d0.1,"Meat, fish & eggs",0.5089629873044904
+food_n75_d0.1,Dairy & milk,-0.006879269335146954
+food_n75_d0.1,Sugars & fats,0.005718063779653147
+food_n150_d0,Grains & starchy staples,0.003216111190591937
+food_n150_d0,"Vegetables, legumes & nuts",0.10652595638674883
+food_n150_d0,Fruit & juices,0.0746850482457954
+food_n150_d0,"Meat, fish & eggs",0.5626921067896824
+food_n150_d0,Dairy & milk,-0.03140512949934925
+food_n150_d0,Sugars & fats,-0.04866179008915941
+food_n150_d0.02,Grains & starchy staples,0.0011398959684993755
+food_n150_d0.02,"Vegetables, legumes & nuts",0.10720300329054869
+food_n150_d0.02,Fruit & juices,0.0603944664286459
+food_n150_d0.02,"Meat, fish & eggs",0.5590037762224326
+food_n150_d0.02,Dairy & milk,-0.03438623059847022
+food_n150_d0.02,Sugars & fats,-0.043822103552557855
+food_n150_d0.1,Grains & starchy staples,-0.0015894360239980163
+food_n150_d0.1,"Vegetables, legumes & nuts",0.11093565921819257
+food_n150_d0.1,Fruit & juices,0.06243729140006869
+food_n150_d0.1,"Meat, fish & eggs",0.5311844192377841
+food_n150_d0.1,Dairy & milk,-0.026091716110490843
+food_n150_d0.1,Sugars & fats,-0.04418070140074537
+food_repulsion2_negative5,Grains & starchy staples,0.01620820574350087
+food_repulsion2_negative5,"Vegetables, legumes & nuts",0.11564550166714868
+food_repulsion2_negative5,Fruit & juices,0.13284184969984747
+food_repulsion2_negative5,"Meat, fish & eggs",0.4531258774869739
+food_repulsion2_negative5,Dairy & milk,0.02366720878007548
+food_repulsion2_negative5,Sugars & fats,-0.01256746636966377
+food_repulsion4_negative5,Grains & starchy staples,0.010574708425948005
+food_repulsion4_negative5,"Vegetables, legumes & nuts",0.1260594573473763
+food_repulsion4_negative5,Fruit & juices,0.11583495717971592
+food_repulsion4_negative5,"Meat, fish & eggs",0.42631068300232056
+food_repulsion4_negative5,Dairy & milk,0.06167148666900066
+food_repulsion4_negative5,Sugars & fats,-0.013433283242703046
+food_repulsion1_negative15,Grains & starchy staples,0.015737423488842623
+food_repulsion1_negative15,"Vegetables, legumes & nuts",0.11794165908077565
+food_repulsion1_negative15,Fruit & juices,0.1268428711450104
+food_repulsion1_negative15,"Meat, fish & eggs",0.43505815998722325
+food_repulsion1_negative15,Dairy & milk,0.040247798919476115
+food_repulsion1_negative15,Sugars & fats,-0.01570537710389717
+food_repulsion2_negative15,Grains & starchy staples,0.007707355999759579
+food_repulsion2_negative15,"Vegetables, legumes & nuts",0.11531363323309049
+food_repulsion2_negative15,Fruit & juices,0.12004256041239345
+food_repulsion2_negative15,"Meat, fish & eggs",0.41351643353188694
+food_repulsion2_negative15,Dairy & milk,0.06376235086331983
+food_repulsion2_negative15,Sugars & fats,-0.009148778630215902
+pca_selected,Grains & starchy staples,0.03146639009998369
+pca_selected,"Vegetables, legumes & nuts",0.09917149725713996
+pca_selected,Fruit & juices,0.07336487155012432
+pca_selected,"Meat, fish & eggs",0.40609726576005317
+pca_selected,Dairy & milk,0.037015190546877484
+pca_selected,Sugars & fats,-0.05777944406282286
+random_selected,Grains & starchy staples,-0.0037199964966424114
+random_selected,"Vegetables, legumes & nuts",0.0011900991605733212
+random_selected,Fruit & juices,-0.004482782421960217
+random_selected,"Meat, fish & eggs",0.0031937301443212152
+random_selected,Dairy & milk,-0.007899561056123413
+random_selected,Sugars & fats,-0.011563745452690706
