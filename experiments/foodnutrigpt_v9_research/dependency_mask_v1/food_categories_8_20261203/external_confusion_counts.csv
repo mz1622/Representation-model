@@ -1,0 +1,25 @@
+method,actual_category,Meat,"Grains, legumes, nuts and oilseeds",Vegetables,Fish and seafood,Fruit,Dairy,Fats and oils,Sugar and desserts
+CLS,Meat,573,1,0,12,0,3,3,0
+CLS,"Grains, legumes, nuts and oilseeds",1,535,13,1,7,4,6,20
+CLS,Vegetables,0,16,257,1,36,1,0,6
+CLS,Fish and seafood,0,0,1,265,0,0,0,0
+CLS,Fruit,0,3,16,0,135,0,0,8
+CLS,Dairy,0,0,1,0,2,161,1,11
+CLS,Fats and oils,0,0,0,1,1,0,101,3
+CLS,Sugar and desserts,0,5,1,0,3,2,0,73
+Token_mean,Meat,571,1,1,13,0,3,3,0
+Token_mean,"Grains, legumes, nuts and oilseeds",1,514,25,1,12,6,7,21
+Token_mean,Vegetables,0,13,259,0,41,0,0,4
+Token_mean,Fish and seafood,1,0,0,265,0,0,0,0
+Token_mean,Fruit,0,4,13,0,134,0,0,11
+Token_mean,Dairy,0,0,1,0,0,155,4,16
+Token_mean,Fats and oils,0,0,0,1,0,0,104,1
+Token_mean,Sugar and desserts,0,4,0,0,3,8,0,69
+PCA,Meat,568,4,0,13,0,1,6,0
+PCA,"Grains, legumes, nuts and oilseeds",5,508,15,1,21,7,8,22
+PCA,Vegetables,0,11,254,1,50,0,0,1
+PCA,Fish and seafood,3,0,0,262,0,1,0,0
+PCA,Fruit,0,2,16,0,139,0,0,5
+PCA,Dairy,0,0,5,0,2,160,3,6
+PCA,Fats and oils,0,0,1,2,1,0,101,1
+PCA,Sugar and desserts,0,3,0,0,5,7,0,69

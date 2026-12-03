@@ -1,14 +1,5 @@
 {
-  "matched_plot_count": 6,
-  "points_per_plot": 1634,
-  "no_profile_identifiers_in_coordinates": true,
-  "original_umap_max_absolute_difference": {
-    "original_first": 0.0,
-    "pca": 0.0,
-    "random": 0.0
-  },
-  "png_figures_reproduced_byte_for_byte_from_public_coordinates": true,
-  "source_snapshot_file_count": 25,
+  "source_snapshot_file_count": 15,
   "source_snapshot_hashes_match": true,
   "all_python_sources_parse": true,
   "both_training_entrypoints_import_and_show_help": true,

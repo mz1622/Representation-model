@@ -11,8 +11,7 @@
     "first_cls_max_absolute_difference": 0.0,
     "metric_absolute_differences": {
       "mae": 1.9622655167417236e-09,
-      "rmse": 3.014615557184186e-09,
-      "silhouette": 0.0
+      "rmse": 3.014615557184186e-09
     },
     "tolerance": 1e-06,
     "metrics_reproduced_within_tolerance": true,

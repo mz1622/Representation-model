@@ -22,40 +22,15 @@ normalization, masking, task sampling, and optimizer settings are unchanged.
 | Internal-validation GEP MAE | 0.234450 | 0.235488 |
 | External GEP MAE | 0.270703 | 0.273632 |
 | External GEP RMSE | 0.511880 | 0.511684 |
-| First-pass CLS silhouette | 0.111087 | 0.094679 |
-| Second-pass CLS silhouette | 0.066630 | 0.088988 |
 
-The added objective increases second-pass category separation, while first-pass
-separation decreases. External GEP MAE increases by 1.08%. RMSE decreases by
-0.04%. The original objective retains the lowest GEP MAE and the highest
-single-pass CLS silhouette in this comparison.
+The additional objective increases external GEP MAE by 1.08% and decreases RMSE by 0.04%.
 
 The original objective was retrained for all 20 epochs. Both the selected and
 final checkpoint files match the original files byte for byte. The extracted
 first-pass CLS arrays also match exactly. See
 [reproduction verification](reproduction_verification.json).
 
-## Matched UMAP views
-
-All panels use the same 1,634 external profiles with at least 28 observed
-variables and labels in six food categories. The input is a 192-dimensional
-representation normalized to unit length. Each representation is projected
-separately with `n_neighbors=10`, `min_dist=0.02`, and Euclidean distance.
-Category labels supply the colours. UMAP fitting receives representation vectors.
-The displayed silhouettes are calculated in the original 192-dimensional
-space using cosine distance, averaging six category-versus-rest scores.
-
-![Original objective and additional C2 objective, both passes](figures/umap_loss_comparison.png)
-
-[Vector version](figures/umap_loss_comparison.svg). Individual panels are also
-available in [figures](figures/).
-
-The training-fitted PCA and random controls use the same profiles, dimensions,
-projection configuration, colours, and scoring rule.
-
-![PCA and random controls](figures/umap_controls.png)
-
-![Original-space category silhouettes](figures/silhouette_comparison.png)
+See the [eight-category analysis](../food_categories_8_20261203/) for the current food category results.
 
 ## Evaluation and files
 
@@ -70,24 +45,9 @@ The reported prediction readout is the second-pass target-token GEP head.
   identifies its prediction head and checkpoint selection criterion.
 - Per-axis errors for the [original objective](original_axis_metrics.csv) and
   [additional C2 objective](quarter_c2_axis_metrics.csv).
-- [Per-category silhouettes](category_silhouettes.csv) for both passes of the
-  new model.
-- [UMAP coordinates](umap_coordinates.csv.gz), containing anonymous point
-  ordinals, category labels, and two-dimensional plotting coordinates.
-- [Projection configuration and hashes](umap_manifest.json) and
-  [training protocol](protocol.json).
+- [Training protocol](protocol.json).
 
-This release contains derived analyses, figures, and code. Raw composition
-records, model checkpoints, per-profile predictions, and 192-dimensional
-embedding matrices remain outside the release.
-
-## Reproducing the figures and training
-
-From this directory, redraw the figures from the published coordinates with:
-
-```bash
-python code/build_umap.py --render-only . --output-dir rerendered_figures
-```
+## Training source
 
 The [source snapshot](code/snapshot/) contains the exact training entry points
 and their local Python dependencies. [Hashes](code/snapshot_manifest.json)

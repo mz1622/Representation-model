@@ -11,56 +11,6 @@
       "sha256": "0583a12c5d3b06b05a5c5d6f33507695cb058e797c0e8aba933c943618978d0b"
     },
     {
-      "path": "category_silhouettes.csv",
-      "bytes": 537,
-      "sha256": "2fe6393aa90a035e974bdc407de24349a24a12b76a37695f52056342b215d135"
-    },
-    {
-      "path": "code/build_umap.py",
-      "bytes": 8317,
-      "sha256": "014aa17366248100c44119f6092fdd262a62ee99c8b5a64e90ccb34b7ad95778"
-    },
-    {
-      "path": "code/snapshot/scripts/analyze_gepc_global_macro_umap_v1.py",
-      "bytes": 20900,
-      "sha256": "1ad015a7f3d25c2638ed9308c255563f8d130881867d4023f2af27fe08fb9982"
-    },
-    {
-      "path": "code/snapshot/scripts/analyze_gfrp_training_routes_v1.py",
-      "bytes": 16910,
-      "sha256": "0bda1bfea65985132df938b26f63ebf0ab92fceffcb7159a1ff010d2b70c3a8e"
-    },
-    {
-      "path": "code/snapshot/scripts/analyze_gfrp_umap_grid_v1.py",
-      "bytes": 14152,
-      "sha256": "2d27f63b6568db372c6e5464cc261464540279e9825e458591ec4464e2478ffd"
-    },
-    {
-      "path": "code/snapshot/scripts/analyze_macro_n28_all_profile_silhouette_v1.py",
-      "bytes": 14102,
-      "sha256": "5312b17e4ec1c29d4da0ad689cd3104983e669e1e577133f21fd098eeccb68de"
-    },
-    {
-      "path": "code/snapshot/scripts/analyze_macro_n28_representation_silhouette_v1.py",
-      "bytes": 12634,
-      "sha256": "ef41b01ef90ea997fe4ca44b76a1193b051c4fd566f720e7da3d347c622250ec"
-    },
-    {
-      "path": "code/snapshot/scripts/analyze_original_gfrp_quarter_c2_v1.py",
-      "bytes": 8479,
-      "sha256": "103256e0fe3cbb670ae143011714b84e9d55178c0db1d91bd4776e1712147cff"
-    },
-    {
-      "path": "code/snapshot/scripts/analyze_original_gfrp_reproduction_v1.py",
-      "bytes": 8249,
-      "sha256": "c7c0fde39656a6401433c78e49041f2a171ff2e4a5763b6a29ce2429a1f93fee"
-    },
-    {
-      "path": "code/snapshot/scripts/plot_dependency_mask_umap_v2.py",
-      "bytes": 5021,
-      "sha256": "04d5298a58511ac5eb889aa2c1362e0eb766cc83eca5307ef9be3041659db60a"
-    },
-    {
       "path": "code/snapshot/scripts/run_balanced_dependency_gfrp_second_pass_v1.py",
       "bytes": 15646,
       "sha256": "216f21ff785c9ac7de5cdf5cc69595e1938aa27a446240ab29e1d059adde216c"
@@ -111,16 +61,6 @@
       "sha256": "f6b9460adb7eefc3b000b0b1b7f4eebbea7eee8f6a8485294e6cf40a355b598d"
     },
     {
-      "path": "code/snapshot/src/foodcomp/foodex2_umap_v1.py",
-      "bytes": 10256,
-      "sha256": "69f891e4ec61de073ceabd67ac1b421bdc3768c00b807aefd0d05032ce56d5ec"
-    },
-    {
-      "path": "code/snapshot/src/foodcomp/foundation_representation_evidence_v1.py",
-      "bytes": 11546,
-      "sha256": "93072faa5ea6e39a469df4b89aea2381c7cfcb7949002b17adfc729caf8b00f7"
-    },
-    {
       "path": "code/snapshot/src/foodcomp/research_dependency_mask_v1.py",
       "bytes": 23456,
       "sha256": "685c12bc5d5a879004f9245997ce09ca308642b7a650495d014b3a586fc317a0"
@@ -147,58 +87,13 @@
     },
     {
       "path": "code/snapshot_manifest.json",
-      "bytes": 3760,
-      "sha256": "a3db3a2ab3d5530f9e24ac4d4a5e6c4356e5758c95232b7d8678cd29990b858a"
+      "bytes": 2212,
+      "sha256": "d1801a47ba0f223a38f8c9c4dd9c41e63090072d1fc873154200b9a288a702ed"
     },
     {
       "path": "comparison.csv",
-      "bytes": 295,
-      "sha256": "aad405f4c63033e91c5aa2670e9faf567de43380b6e6c9d0b699fd732aaf7a81"
-    },
-    {
-      "path": "figures/silhouette_comparison.png",
-      "bytes": 105032,
-      "sha256": "06ec88a1f500f28fa081e8b1601be8e1a23dd5a9638eab3b74e473ab7f50398a"
-    },
-    {
-      "path": "figures/umap_c2_first.png",
-      "bytes": 247489,
-      "sha256": "9fb08a7eeb54434158be97a813606fe410df8274830d13c8ed5a5afd95ed45c4"
-    },
-    {
-      "path": "figures/umap_c2_second.png",
-      "bytes": 259550,
-      "sha256": "a940c72c49f21b340f727b7c1b51bb1bd12c6d5519a12bb0d9c0af92088cf417"
-    },
-    {
-      "path": "figures/umap_controls.png",
-      "bytes": 544542,
-      "sha256": "fd032109e9c454af78c1e71e6aa54728dde555a2b15e33f6a4d569af52d87954"
-    },
-    {
-      "path": "figures/umap_controls.svg",
-      "bytes": 523045,
-      "sha256": "6048f03b08a190835f94a4e3715b1a21684df6988e7f1d2ab18d05cd1165383f"
-    },
-    {
-      "path": "figures/umap_loss_comparison.png",
-      "bytes": 827972,
-      "sha256": "21f913096b3aeeb7fe747a7aa434c50e5b3e76ea2293af04663c30eb187a1459"
-    },
-    {
-      "path": "figures/umap_loss_comparison.svg",
-      "bytes": 805112,
-      "sha256": "ac1961600c44913344cf462cbce4523daa6e226d8949bc9e7653edef92223713"
-    },
-    {
-      "path": "figures/umap_original_first.png",
-      "bytes": 284156,
-      "sha256": "443103ab3ad5371114969a79fd4854c7b36c2ae406549895d2c15f95bb24a318"
-    },
-    {
-      "path": "figures/umap_original_second.png",
-      "bytes": 327648,
-      "sha256": "188d80bd7cef90b7605323dd855198c484a39450ccc1105fb74b784231082e12"
+      "bytes": 205,
+      "sha256": "7501717a14a2d5e671b1217510a2c28ad7f2f58d128d0381c05a561160e79d0d"
     },
     {
       "path": "original_axis_metrics.csv",
@@ -207,8 +102,8 @@
     },
     {
       "path": "protocol.json",
-      "bytes": 1269,
-      "sha256": "0a1f1acf19c8e5588752743e56e6728337290ba0af35f7bd1b0a6bb7e4a9d458"
+      "bytes": 1110,
+      "sha256": "a99fdf51dec28a4064bbcf8e59845410b9c265b1538a7190dc69f8ea954f8b8c"
     },
     {
       "path": "quarter_c2_axis_metrics.csv",
@@ -217,52 +112,33 @@
     },
     {
       "path": "README.md",
-      "bytes": 5382,
-      "sha256": "a073f03533bb527537bdf1d4397808474981546a89c59c576703e0fcd1692623"
+      "bytes": 3488,
+      "sha256": "ca3fd9dfeb41f4bb9902bd5791c6a2a45977da560e7f7469ccf6dac263adc003"
     },
     {
       "path": "recent_experiments.csv",
-      "bytes": 2755,
-      "sha256": "c5dbcd219d9b97cd43d8e20d114ef0de75dade40af4574d6ca4df7d4fdf2df90"
+      "bytes": 2342,
+      "sha256": "adb04ac7c1f053c05d5c0341c842ef9e82fcf668de6fcc174d3585c9ae0a3796"
     },
     {
       "path": "release_verification.json",
-      "bytes": 529,
-      "sha256": "36b2674e65f2a1f66be3f695bef543e758f26c01b6e88ad5ff33a6e283a0cdae"
+      "bytes": 236,
+      "sha256": "4b9db867fd72f35a89fb59ae37ac0fe999ca0954e952860822e56490c9799f56"
     },
     {
       "path": "reproduction_verification.json",
-      "bytes": 1192,
-      "sha256": "7d2967ec66a998966dbc49b1d5a7d2148136fb0408ba5ca01c97d12732b38aaf"
+      "bytes": 1168,
+      "sha256": "687fe0b11b734017e7b66ac9a4bd06484f1a59ff260d868ef6869eeb6c12686c"
     },
     {
       "path": "results.json",
-      "bytes": 1736,
-      "sha256": "940d301da199fe739b0fd42f4ae38574b1aa92a113f651ce138f634065d08e14"
-    },
-    {
-      "path": "umap_coordinates.csv.gz",
-      "bytes": 132237,
-      "sha256": "d4f5bad2f01bf94789075f1d1ec65dec7ac368adb62f38e13a9bfe0de127f699"
-    },
-    {
-      "path": "umap_manifest.json",
-      "bytes": 2873,
-      "sha256": "97665bfc8d80a7f264c7262e8e0abef599323126250eacc3607d4e036ab69cf9"
+      "bytes": 1361,
+      "sha256": "e221d2b54a0545eec8179250f16e1043a441149d2be1d0a843b14e1f4f78c5f5"
     }
   ],
-  "total_bytes": 4423115,
+  "total_bytes": 227560,
   "verification": {
-    "matched_plot_count": 6,
-    "points_per_plot": 1634,
-    "no_profile_identifiers_in_coordinates": true,
-    "original_umap_max_absolute_difference": {
-      "original_first": 0.0,
-      "pca": 0.0,
-      "random": 0.0
-    },
-    "png_figures_reproduced_byte_for_byte_from_public_coordinates": true,
-    "source_snapshot_file_count": 25,
+    "source_snapshot_file_count": 15,
     "source_snapshot_hashes_match": true,
     "all_python_sources_parse": true,
     "both_training_entrypoints_import_and_show_help": true,

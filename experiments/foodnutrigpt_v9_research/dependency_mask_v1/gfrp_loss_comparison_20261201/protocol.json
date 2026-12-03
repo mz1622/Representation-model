@@ -5,8 +5,6 @@
   "internal_validation_profiles": 7431,
   "external_profiles": 7452,
   "external_jobs": 209930,
-  "representation_profiles": 1634,
-  "representation_dimensions": 192,
   "epochs": 20,
   "architecture": {
     "layers": 3,
@@ -33,6 +31,5 @@
   "data_sha256": "f2e492a7fc06256ce1aba2e9bb653019ecc7e29930138d650fb3080c94a4aece",
   "split_sha256": "0693e1202767c2faa884dda88b64d75f26e96e5bd627afe9254379040cda7f87",
   "mask_sha256": "28e859bc91c33ce22f40edb5160cf09f4662b6ccec2142c1376aff61db82e9b5",
-  "cohort_sha256": "8a89ce60b1de65f51315fc21635052d642154d69fa14c9f3a9e0717d254a1b8b",
   "parent_checkpoint_sha256": "a6e538cd0569e757b6583a93eee191482ca31515a79f434a935755b434316a39"
 }
